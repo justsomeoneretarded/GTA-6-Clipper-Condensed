@@ -1,172 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T12:40:37Z",
+  "generated_at": "2026-12-03T13:48:58Z",
   "scanned": {
-    "d6ad741c93b24bd1af50": "2026-11-21T13:40:33Z",
-    "d1793689f50f06c3b801": "2026-11-21T13:41:06Z",
-    "b9fe29d1295ed43e6e83": "2026-11-21T13:41:06Z",
-    "dd02b6b001556662963e": "2026-11-21T13:41:06Z",
-    "b997b176368058cd8e31": "2026-11-21T13:41:24Z",
-    "a49ebc0fe6a69886265f": "2026-11-21T13:42:18Z",
-    "ccb6c32291091aba0427": "2026-11-21T13:42:30Z",
-    "719d0423563a1a98305e": "2026-11-21T13:44:29Z",
-    "d9614862844ecd3e4962": "2026-11-21T13:44:44Z",
-    "d3f11525895d4e0a1c2e": "2026-11-21T13:45:53Z",
-    "2d5efb940ba4a0050c08": "2026-11-21T13:46:26Z",
-    "fc6b8bde9668bd55ed15": "2026-11-21T13:46:52Z",
-    "987d8549916ab414f59f": "2026-11-21T13:46:52Z",
-    "b9e080d229abbe3a8d9e": "2026-11-21T13:46:52Z",
-    "2e21ad456bf8f3fc48f3": "2026-11-21T13:47:03Z",
-    "295b676ce5a36ea1ba64": "2026-11-21T13:49:18Z",
-    "3e40e81305c4ce8527d1": "2026-11-21T13:50:01Z",
-    "9734a9a29fb71feacff3": "2026-11-21T13:52:14Z",
-    "5cd93c890e969dbe9d9e": "2026-11-21T13:52:27Z",
-    "f4f25c9fe4c1ed162c93": "2026-11-21T13:53:50Z",
-    "96e251a9b50a68286998": "2026-11-21T22:20:41Z",
-    "3728adf51f85e84549af": "2026-11-21T22:21:09Z",
-    "4c986a26d9dda7f73a3b": "2026-11-21T22:21:09Z",
-    "1f0d84edae23ad3597f3": "2026-11-21T22:21:09Z",
-    "df44037a000faa5cd3f0": "2026-11-21T22:21:16Z",
-    "8a9e6ca1db7234aff93c": "2026-11-21T22:22:36Z",
-    "10f923c0e6ea74998ea3": "2026-11-21T22:22:46Z",
-    "1b00b6476ed4cb25c6f9": "2026-11-21T22:23:52Z",
-    "c5388984f14266a78d7b": "2026-11-21T22:24:02Z",
-    "fbebf9db0970990d9dcc": "2026-11-21T22:25:25Z",
-    "a9387bf04dd3f0dc14fc": "2026-11-21T22:25:41Z",
-    "ed75c65d9bfde9901995": "2026-11-21T22:26:16Z",
-    "9ee129cfa4706c756dc5": "2026-11-21T22:26:16Z",
-    "ec20d256cacb6bf246ce": "2026-11-21T22:26:16Z",
-    "14d2907ad1dba7329d78": "2026-11-21T22:26:22Z",
-    "ca5b3f751043b81f1f11": "2026-11-21T22:27:32Z",
-    "876133c3836eb6a1c044": "2026-11-21T22:27:38Z",
-    "3b2bc90730f17e874bd5": "2026-11-21T22:28:42Z",
-    "cb5aa4b344712662d894": "2026-11-21T22:28:52Z",
-    "39eff6d532f865e9d89d": "2026-11-22T13:50:05Z",
-    "942adba2e4b61f706884": "2026-11-22T13:50:48Z",
-    "0d1e502bc46f45db9969": "2026-11-22T13:50:48Z",
-    "4d9541cc80e11f4268bf": "2026-11-22T13:50:48Z",
-    "58c520b4c19514713adc": "2026-11-22T13:50:53Z",
-    "ec6a974ea9d255039350": "2026-11-22T13:52:05Z",
-    "655177218874d07ab94c": "2026-11-22T13:52:11Z",
-    "43facc4b5d897549778f": "2026-11-22T13:54:19Z",
-    "9ea1569c83804c262133": "2026-11-22T13:54:35Z",
-    "c07d47b6744308b261f4": "2026-11-22T13:54:49Z",
-    "437d20f73f393084a2c2": "2026-11-22T13:55:57Z",
-    "24d905d02a6ef2d521be": "2026-11-22T13:56:21Z",
-    "c087948e7a13c05c9434": "2026-11-22T13:56:32Z",
-    "f061cb63ca6f516437ea": "2026-11-22T13:56:36Z",
-    "dbe7c9909761bcf3428f": "2026-11-22T13:56:50Z",
-    "1823d140344fde230af8": "2026-11-22T13:57:03Z",
-    "19f4ebdc2624793e075f": "2026-11-22T22:40:43Z",
-    "33a0881e19e73cc3e2af": "2026-11-22T22:41:05Z",
-    "b4ed8663c9dcdd49a80c": "2026-11-22T22:41:05Z",
-    "7f9035324dddc57e7049": "2026-11-22T22:41:05Z",
-    "0285e887805b9aef2e21": "2026-11-22T22:41:13Z",
-    "3d25e5fd8fa7c2c14468": "2026-11-22T22:42:15Z",
-    "45ca388553fd81ee59a2": "2026-11-22T22:42:24Z",
-    "290512257ede1c8d3956": "2026-11-22T22:43:29Z",
-    "6549c8986e710654ba5f": "2026-11-22T22:43:42Z",
-    "0d77183135a35c8e47f9": "2026-11-22T22:44:42Z",
-    "11bcc6f8d89be99720e6": "2026-11-22T22:44:52Z",
-    "31429f5a9a3bf7755e49": "2026-11-22T22:45:22Z",
-    "f234624f8eadee244b07": "2026-11-22T22:45:22Z",
-    "8f72bd90a3fba3cdc375": "2026-11-22T22:45:22Z",
-    "ebddc8a2d9f4746dfeb8": "2026-11-22T22:46:29Z",
-    "37f511534f9f39021ce3": "2026-11-22T22:46:38Z",
-    "0c22e9b2ad1a5cfde4e9": "2026-11-22T22:47:59Z",
-    "923cc269df6d817c1186": "2026-11-22T22:49:20Z",
-    "af4e751950009cb54332": "2026-11-23T07:06:36Z",
-    "6aad6a8078400b673918": "2026-11-23T07:07:10Z",
-    "6920fe9d817e75ee8c67": "2026-11-23T07:07:10Z",
-    "ea54d670609557602c94": "2026-11-23T07:07:10Z",
-    "5cf5e03676490c11a46c": "2026-11-23T07:07:29Z",
-    "fb18452dcba94049faa5": "2026-11-23T07:11:45Z",
-    "0708624a756c12cec2e1": "2026-11-23T07:11:52Z",
-    "fc33a26339b2e6887353": "2026-11-23T07:17:03Z",
-    "cfb193e2e3534857f3de": "2026-11-23T07:17:17Z",
-    "255171614529a1055851": "2026-11-23T07:22:21Z",
-    "65aa9f00c79609bd7b5d": "2026-11-23T07:22:27Z",
-    "a5cf6ac5cd4eac4682d0": "2026-11-23T07:23:19Z",
-    "90daa520557acfc38a3f": "2026-11-23T07:23:19Z",
-    "6c0be78650eb60fee0dd": "2026-11-23T07:23:19Z",
-    "3575a387cff954ce6435": "2026-11-23T07:32:51Z",
-    "23d22f84faf1c846ea39": "2026-11-23T07:33:29Z",
-    "b151c81b0a96b23b8121": "2026-11-23T07:37:42Z",
-    "81c6ae91cdd14e1722d1": "2026-11-23T07:43:18Z",
-    "13764244addb5eef5f13": "2026-11-23T07:43:39Z",
-    "d60f20172e075feb2ec1": "2026-11-23T08:34:02Z",
-    "5ef5f6beea9bfa7ce570": "2026-11-23T08:34:44Z",
-    "0aa271708f13365154c4": "2026-11-23T08:34:44Z",
-    "b7116f1ba4667bebc180": "2026-11-23T08:34:44Z",
-    "43098d5b2a7d44023f9d": "2026-11-23T08:34:48Z",
-    "ef3f11adaea1af0cf815": "2026-11-23T08:35:24Z",
-    "68b71bd9c3f8dac79fcd": "2026-11-23T08:35:24Z",
-    "8e5e188fe93c4942461b": "2026-11-23T08:35:24Z",
-    "ee0c6fb859205b3fc30c": "2026-11-23T08:35:29Z",
-    "12f0ca15c47e36562280": "2026-11-23T08:37:32Z",
-    "65a0ab930491fccebb33": "2026-11-23T08:37:38Z",
-    "f111b750432244f9abcf": "2026-11-23T08:38:01Z",
-    "e21008acc9e2b5626365": "2026-11-23T08:38:01Z",
-    "1f680130328d23580301": "2026-11-23T08:38:01Z",
-    "bb262161274d4c831eb2": "2026-11-23T08:38:06Z",
-    "8978df64e8e2061cc764": "2026-11-23T08:38:37Z",
-    "4843cfe7bbd48dfa101d": "2026-11-23T08:38:37Z",
-    "0aeb77742ed9fbc6a882": "2026-11-23T08:38:37Z",
-    "9d8f9f6f825e54489875": "2026-11-23T08:38:42Z",
-    "88cde0786cbaa2c59598": "2026-11-23T08:40:32Z",
-    "65b2f29cb5ab76d87884": "2026-11-23T08:40:38Z",
-    "993815cb87cc5d5ab90e": "2026-11-23T08:41:00Z",
-    "2921def59c341171920b": "2026-11-23T08:41:00Z",
-    "33f609cbb76a9019ce8e": "2026-11-23T08:41:00Z",
-    "5f56ffd7cc3304239082": "2026-11-23T08:41:05Z",
-    "f54ffdbb35f539ffe673": "2026-11-23T08:41:27Z",
-    "1a7ab6b9b3966b7bd853": "2026-11-23T08:41:27Z",
-    "e731de458fc222ccaf0d": "2026-11-23T08:41:27Z",
-    "57e43b75e3330fdae637": "2026-11-23T08:41:32Z",
-    "1ae860c8e3b01b951e50": "2026-11-23T08:42:46Z",
-    "986f099a1d099b4bf796": "2026-11-23T08:42:52Z",
-    "9034751ac24ec3eb85cf": "2026-11-23T08:43:25Z",
-    "f185e8748b7767214e4d": "2026-11-23T08:43:25Z",
-    "d7b5a3708ffccd45177f": "2026-11-23T08:43:25Z",
-    "cd4f9d2eb5dd0e5edf3f": "2026-11-23T11:02:13Z",
-    "de35716abebf61cd12ec": "2026-11-23T11:02:13Z",
-    "bb491f59f8457b1cd7d4": "2026-11-23T11:02:13Z",
-    "acfe9171a390725e3de4": "2026-11-23T11:02:50Z",
-    "de04f4cc0316abf81e52": "2026-11-23T11:02:50Z",
-    "69140ee37a27ecfe7282": "2026-11-23T11:02:50Z",
-    "e036af0d706ab33ab780": "2026-11-23T11:04:39Z",
-    "05243e48c8ff22509d29": "2026-11-23T11:05:05Z",
-    "b8ad4bd4af1c1805819d": "2026-11-23T11:05:05Z",
-    "8b66e91cd206b0a1b46d": "2026-11-23T11:05:05Z",
-    "6eea34f31eefb9588acb": "2026-11-23T11:05:32Z",
-    "c86604eadb5272569333": "2026-11-23T11:05:32Z",
-    "adb9e26ef98b36181f08": "2026-11-23T11:05:32Z",
-    "9c3ac4ec6c08a16eaf02": "2026-11-23T11:07:23Z",
-    "f2ec20daa44d70819b97": "2026-11-23T11:08:14Z",
-    "f4193c50bcb843973439": "2026-11-23T11:08:14Z",
-    "06420910b03333cd80be": "2026-11-23T11:08:14Z",
-    "804a46f908a0d18d4ca2": "2026-11-23T11:08:42Z",
-    "1df55772fe80d0fc27cf": "2026-11-23T11:08:42Z",
-    "abd34f4078b6185e6756": "2026-11-23T11:08:42Z",
-    "a5acb19c39d6c0fa9c69": "2026-11-23T11:10:22Z",
-    "0b83c0379e73e5c3c260": "2026-11-23T11:10:47Z",
-    "96e65c789aa127e98ed1": "2026-11-23T11:10:47Z",
-    "ca871dddd13bce6c6047": "2026-11-23T11:10:47Z",
-    "4dd29e5fb8f1da528bac": "2026-11-23T11:11:15Z",
-    "5f379851764418c03f98": "2026-11-23T11:11:15Z",
-    "c6407835752ab7d9b8da": "2026-11-23T11:11:15Z",
-    "9b8fc4593984d1634af8": "2026-11-23T11:12:17Z",
-    "14c5ab495e7aceb4c70b": "2026-11-23T11:12:36Z",
-    "353bd1fc2751e921fa4d": "2026-11-23T11:12:36Z",
-    "57c6a5c1a1eb36c332fb": "2026-11-23T11:12:36Z",
-    "ce433a7f3a6aa032e123": "2026-11-23T11:12:57Z",
-    "2eed10564d81df81c365": "2026-11-23T11:12:57Z",
-    "216426a3cf3b3cf5a537": "2026-11-23T11:14:22Z",
-    "23f1afa2dc7f99468460": "2026-11-23T11:16:13Z",
-    "a6f0f17fa33501829489": "2026-11-23T11:17:12Z",
-    "2e3f99a5a9b0ffb9076b": "2026-11-23T11:18:09Z",
-    "aadbb3473fe02bfe0a27": "2026-11-23T11:20:04Z",
-    "208a33d2c5b3e5334048": "2026-11-23T11:21:51Z",
     "64224c02b765aeff3b8d": "2026-11-23T16:23:44Z",
     "de7b7845b45b75196a54": "2026-11-23T16:23:48Z",
     "fdb42e5c33155d2dd0de": "2026-11-23T16:24:13Z",
@@ -677,86 +512,48 @@
     "7b1697eec786e697ffcc": "2026-12-01T08:11:14Z",
     "cc09a25e9a980c4ff3c5": "2026-12-01T08:11:14Z",
     "d27b5499fac5afd1a776": "2026-12-01T08:12:06Z",
-    "84ddc08c891e7a36af85": "2026-11-21T16:22:09Z",
-    "acc1cddffb8c08623ccd": "2026-11-21T16:22:19Z",
-    "a43c1d58a2aba3fe47ec": "2026-11-21T16:26:10Z",
-    "9b5a0aad291e3f533b2c": "2026-11-21T16:26:17Z",
-    "a6f49c25c9f8848e9112": "2026-11-21T16:27:59Z",
-    "3a42576fe404357818ff": "2026-11-21T16:31:34Z",
-    "4113562ca2758a5d0739": "2026-11-21T16:33:41Z",
-    "9cda9ecc6806053acc31": "2026-11-21T16:33:46Z",
-    "a4c05ac408e4e5b593a1": "2026-11-21T16:37:35Z",
-    "3dd7860d01c1d7e035cd": "2026-11-21T16:37:39Z",
-    "012e618145dec69b87b6": "2026-11-21T16:41:16Z",
-    "e07e23c8f268fae240e8": "2026-11-21T16:44:51Z",
-    "c0b5f80d019b53234165": "2026-11-21T16:45:11Z",
-    "cf4b0f075190268b69ad": "2026-11-22T02:00:43Z",
-    "0f4fc9c16af53d8dd525": "2026-11-22T02:01:45Z",
-    "d5a34b7994287e72d13b": "2026-11-22T02:02:57Z",
-    "509bf4e41600bc1b6321": "2026-11-22T02:04:05Z",
-    "d97650cb0b02af9bdb14": "2026-11-22T02:04:12Z",
-    "46cb1454a739addbd1b2": "2026-11-22T02:05:24Z",
-    "d7d5f9b511dfa0b75da6": "2026-11-22T02:05:30Z",
-    "37cdc887f0677bd8bb7c": "2026-11-22T02:06:39Z",
-    "bd356e242dfdd4dc828f": "2026-11-22T02:06:47Z",
-    "5516625eb766e3908837": "2026-11-22T02:07:52Z",
-    "5b9c3352ab13e71ecbde": "2026-11-22T02:07:56Z",
-    "1bf6b2ef8a131d118115": "2026-11-22T02:09:01Z",
-    "68fa9562001960bd91b3": "2026-11-22T02:10:13Z",
-    "31145c41d81c06a8df41": "2026-11-22T17:39:33Z",
-    "042184d9fad601de395b": "2026-11-22T17:41:38Z",
-    "ae8fdfa75efd82cf0029": "2026-11-22T17:43:20Z",
-    "04772d69ba53e3810c0c": "2026-11-22T17:44:25Z",
-    "0d2178a6d05486cc11c9": "2026-11-22T17:46:35Z",
-    "02a7ac1e0e67f894f0d2": "2026-11-22T17:47:40Z",
-    "7cd56efa3312a69707e4": "2026-11-22T17:48:41Z",
-    "368e42894dad9bd91b3f": "2026-11-22T17:53:35Z",
-    "ab22d1501b8450f1d654": "2026-11-22T17:56:42Z",
-    "20eaf51caa72b87fba2d": "2026-11-22T18:03:12Z",
-    "e38817845c906a9b478f": "2026-11-22T18:09:47Z",
-    "906f3870e98bd97bf348": "2026-11-22T18:13:27Z",
-    "1ff2550cc3a78ebfa140": "2026-11-22T18:14:38Z",
-    "b142501319d787abc95f": "2026-11-23T03:03:22Z",
-    "23c54898899b1b6cfc76": "2026-11-23T03:04:20Z",
-    "9e85a9ab2ef4d452c657": "2026-11-23T03:05:28Z",
-    "726c281f435fc050faba": "2026-11-23T03:05:36Z",
-    "c4fbb6065bff5c454484": "2026-11-23T03:07:51Z",
-    "c0a92a0d670d2edc7559": "2026-11-23T03:07:59Z",
-    "69c8c4fba344f4b44e70": "2026-11-23T03:10:14Z",
-    "d46e582eccd08b580321": "2026-11-23T03:10:26Z",
-    "37c2e3585bc8a40eff46": "2026-11-23T03:11:03Z",
-    "8cbd37947685a0e9a8fa": "2026-11-23T03:13:28Z",
-    "021d5a6d9de69f87052e": "2026-11-23T03:14:56Z",
-    "13a905956c2ce2688513": "2026-11-23T08:30:10Z",
-    "76baf40f939944c68b4b": "2026-11-23T08:34:33Z",
-    "9abc1e0d5e8b950d1c6a": "2026-11-23T08:39:22Z",
-    "81b80247f629e74ddfeb": "2026-11-23T08:44:27Z",
-    "ee928a2f6c36a382a520": "2026-11-23T08:48:47Z",
-    "b54e35f313865a3967cb": "2026-11-23T08:53:08Z",
-    "4c4436f5bce99b9f4373": "2026-11-23T08:57:27Z",
-    "3baa53710d7aa6f51a02": "2026-11-23T09:02:49Z",
-    "9b819abe0d79151a7799": "2026-11-23T09:02:58Z",
-    "c7d92296ce53d11b1af6": "2026-11-23T09:07:17Z",
-    "c99f7e84f014e9d71c16": "2026-11-23T09:10:50Z",
-    "d173bc30326bf2f6b746": "2026-11-23T09:10:59Z",
-    "4f7f37a74236ddb61d59": "2026-11-23T09:15:08Z",
-    "0874bbf895c20e74b242": "2026-11-23T09:15:19Z",
-    "a23299e71c5c5251e8f0": "2026-11-23T11:35:06Z",
-    "6e45c89372d87751b6ad": "2026-11-23T11:36:04Z",
-    "9f844dde192ec42ded62": "2026-11-23T11:36:57Z",
-    "7ea351ce79837eed8c0d": "2026-11-23T11:39:02Z",
-    "880fdcef2f7c6612c04e": "2026-11-23T11:40:54Z",
-    "eb2fb6a2f0f7d225f5ec": "2026-11-23T11:41:48Z",
-    "55d6df29b648bafa5eef": "2026-11-23T11:43:07Z",
-    "58bd30359c02c9661a6d": "2026-11-23T11:46:04Z",
-    "b06f63c7ed7c1c52b4ab": "2026-11-23T11:48:23Z",
-    "1dbaf97b781a63c106e6": "2026-11-23T11:49:33Z",
-    "62e73c684cef23b2dbdc": "2026-11-23T11:51:43Z",
-    "70998c9555995c10a4cc": "2026-11-23T11:53:48Z",
-    "3f24d281b41e96d68f94": "2026-11-23T11:55:28Z",
-    "4a79a3c89d2745339f60": "2026-11-23T11:57:19Z",
-    "36a88dfb9835a933f0de": "2026-11-23T11:58:17Z",
-    "b621cf7d2b8335265735": "2026-11-23T11:59:15Z",
+    "fbba01eb2491ccbfd24e": "2026-12-02T14:32:05Z",
+    "b8e833daf2cc712abe91": "2026-12-02T14:32:05Z",
+    "4d7ae03286d38472c4c4": "2026-12-02T14:32:05Z",
+    "004eac50568201d799c0": "2026-12-02T14:32:27Z",
+    "6cb265502e366607f59a": "2026-12-02T14:32:27Z",
+    "2c39ca0be4fd0ffb4171": "2026-12-02T14:32:27Z",
+    "7ed5c07abd0fef326bb0": "2026-12-02T14:33:16Z",
+    "bfea25c564b68e0b5835": "2026-12-02T14:33:33Z",
+    "a26635319abafe2ef30e": "2026-12-02T14:33:33Z",
+    "6e2196483d11654d429c": "2026-12-02T14:33:33Z",
+    "54d695b0fb6de9f63541": "2026-12-02T14:33:57Z",
+    "bd46a0d90c99cbe2a56d": "2026-12-02T14:33:57Z",
+    "7996aced651c1673b1ca": "2026-12-02T14:33:57Z",
+    "5202ddd59c42ddafc47d": "2026-12-02T14:34:37Z",
+    "a092800615d30a3cb9fc": "2026-12-02T14:34:53Z",
+    "e669c4f2ff5e4be9fc4f": "2026-12-02T14:34:53Z",
+    "bdf88d482c9c3d0befaa": "2026-12-02T14:34:53Z",
+    "2942662fabf315b72d8b": "2026-12-02T14:35:24Z",
+    "6f6f29bf7f46a2ccbb9d": "2026-12-02T14:35:24Z",
+    "c3d4eb4db49f4a405fcb": "2026-12-02T14:35:24Z",
+    "02b4127d459899dea6e9": "2026-12-02T14:36:07Z",
+    "d7438bdca01b002147f3": "2026-12-02T14:36:29Z",
+    "fb96b039176400191729": "2026-12-02T14:36:29Z",
+    "aeab676808ee5dbbe740": "2026-12-02T14:36:29Z",
+    "99105408de083b007410": "2026-12-02T14:36:45Z",
+    "db6cd849ea5b8fa32ba1": "2026-12-02T14:36:45Z",
+    "185d36c27319a21e299c": "2026-12-02T14:36:45Z",
+    "2614aea3fbf03ac62714": "2026-12-02T14:37:27Z",
+    "b5cfea8d638714da1f44": "2026-12-02T14:37:45Z",
+    "fa1cef0818fe580f45fb": "2026-12-02T14:37:45Z",
+    "fd110b5758df9ee31dc5": "2026-12-02T14:37:45Z",
+    "ea0f9c967ec8d0e006d9": "2026-12-02T14:38:09Z",
+    "2507e0e46e5d775fdfd0": "2026-12-02T14:38:09Z",
+    "fdad4d4064ce290d7199": "2026-12-02T14:38:09Z",
+    "61c2cd6de5f766a42e92": "2026-12-02T14:38:38Z",
+    "29e93b1d51211f5c5468": "2026-12-02T14:39:08Z",
+    "eeee097bdc2e89088a1b": "2026-12-02T14:39:08Z",
+    "a31f8c2adfe279a4e6cd": "2026-12-02T14:39:08Z",
+    "4e6dd08782502f3d5523": "2026-12-02T14:39:16Z",
+    "4a286e3a0a30711b1d20": "2026-12-02T14:39:43Z",
+    "b3bc6a13ac0057a20e52": "2026-12-02T14:40:06Z",
+    "a2b85ac351fc0d7fa768": "2026-12-02T14:40:28Z",
     "37acb40375ff3d67d272": "2026-11-24T00:16:14Z",
     "f6f79c526315b8d60620": "2026-11-24T00:21:19Z",
     "b5be138460a1223db9ba": "2026-11-24T00:25:48Z",
@@ -1005,7 +802,23 @@
     "3857e480e8203cdb118b": "2026-12-01T12:34:39Z",
     "1baae84693818c175eb1": "2026-12-01T12:36:41Z",
     "7e7a475989513b10ef0b": "2026-12-01T12:38:35Z",
-    "2d0c6443e76806ed2584": "2026-12-01T12:40:37Z"
+    "2d0c6443e76806ed2584": "2026-12-01T12:40:37Z",
+    "fc77344b054c408c92d1": "2026-12-03T13:19:36Z",
+    "e3ec341ba86e9949d00c": "2026-12-03T13:22:00Z",
+    "bb72126440aecc06d088": "2026-12-03T13:24:12Z",
+    "c00caef26fd69ba7d591": "2026-12-03T13:25:27Z",
+    "6bf7756ffd3d6e19bf61": "2026-12-03T13:26:41Z",
+    "7181808671cd8b1724c5": "2026-12-03T13:27:55Z",
+    "d39008dad273d4fc658b": "2026-12-03T13:29:31Z",
+    "79ea54702ebcac267b05": "2026-12-03T13:30:52Z",
+    "8643e387c8c2adf5c84b": "2026-12-03T13:33:13Z",
+    "c0d84536be84e346e39d": "2026-12-03T13:35:53Z",
+    "0e45d38e3ba9a2093853": "2026-12-03T13:38:12Z",
+    "4a34c9b93bba3096e22d": "2026-12-03T13:40:31Z",
+    "764a49b6eb76a6be5872": "2026-12-03T13:42:55Z",
+    "f3f48eb2cb6124f8542d": "2026-12-03T13:45:00Z",
+    "6b39468db416ff096e00": "2026-12-03T13:46:56Z",
+    "9078e0b473fed045dddd": "2026-12-03T13:48:58Z"
   },
   "sources": {
     "twitch-vod:2933538555": {
@@ -1393,24 +1206,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2943427718": {
-      "key": "twitch-vod:2943427718",
-      "url": "https://www.twitch.tv/videos/2943427718",
-      "platform": "twitch-vod",
-      "title": "GTA GRIND CONTINUES 65% DONE JOIN JOIN JOIN",
-      "creator": "Joe_Bartolozzi",
-      "duration": 22080.0,
-      "views": 487392,
-      "published": "2026-11-28T17:28:16Z",
-      "rights": "unspecified",
-      "anchors": [
-        12535.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2943964249": {
       "key": "twitch-vod:2943964249",
       "url": "https://www.twitch.tv/videos/2943964249",
@@ -1423,6 +1218,45 @@
       "rights": "unspecified",
       "anchors": [
         14633.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2947078955": {
+      "key": "twitch-vod:2947078955",
+      "url": "https://www.twitch.tv/videos/2947078955",
+      "platform": "twitch-vod",
+      "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH (95% PROGRESS)🔴",
+      "creator": "ohnePixel",
+      "duration": 24580.0,
+      "views": 721487,
+      "published": "2026-12-02T13:54:00Z",
+      "rights": "unspecified",
+      "anchors": [
+        1370.0,
+        23314.0,
+        13840.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2947224361": {
+      "key": "twitch-vod:2947224361",
+      "url": "https://www.twitch.tv/videos/2947224361",
+      "platform": "twitch-vod",
+      "title": "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARRUECOS 🙏🏻 - Grand Theft Auto VI #8",
+      "creator": "IlloJuan",
+      "duration": 29970.0,
+      "views": 1133711,
+      "published": "2026-12-02T17:26:07Z",
+      "rights": "unspecified",
+      "anchors": [
+        14280.0,
+        22602.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1993,12 +1827,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2943416430",
-        "start": 20923.0,
-        "end": 21183.0
+        "source": "twitch-vod:2947224361",
+        "start": 14136.0,
+        "end": 14401.0
       },
-      "theme": "discovery",
-      "story": "Jason explores a dark warehouse filled with interactive robot mannequins, examining them, equipping a hammer, and fighting off the hostile robots.",
+      "theme": "driving",
+      "story": "Lucia calls Jason, meets him on the street, and they ride a motorcycle through Vice City traffic while interacting with quirky pedestrians.",
       "score": 90.0
     },
     {
@@ -2013,12 +1847,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2942366082",
-        "start": 21061.0,
-        "end": 21326.0
+        "source": "twitch-vod:2947078955",
+        "start": 16622.08,
+        "end": 16887.08
       },
-      "theme": "mission",
-      "story": "The players pilot a drone into an apartment building to observe occupants, place bugs around rooms while avoiding detection, and listen in on interrogations and conversations.",
+      "theme": "driving",
+      "story": "Jason drives a sports car through downtown city streets, visits a Pay 'N' Spray garage to sell the vehicle, switches to Lucia, and embarks on a high-speed highway drive navigating traffic before eventually crashing into the water.",
       "score": 90.0
     },
     {
@@ -2033,12 +1867,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941672677",
-        "start": 17055.0,
-        "end": 17315.0
+        "source": "twitch-vod:2943416430",
+        "start": 20923.0,
+        "end": 21183.0
       },
-      "theme": "mission",
-      "story": "Lucia and Jason converse about their son Tomás inside a luxury apartment before moving to the balcony to admire the view and share intimate moments.",
+      "theme": "discovery",
+      "story": "Jason explores a dark warehouse filled with interactive robot mannequins, examining them, equipping a hammer, and fighting off the hostile robots.",
       "score": 90.0
     },
     {
@@ -2053,12 +1887,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941507793",
-        "start": 28168.0,
-        "end": 28458.0
+        "source": "twitch-vod:2942366082",
+        "start": 21061.0,
+        "end": 21326.0
       },
-      "theme": "discovery",
-      "story": "Jason investigates an underground alien facility, carries a grey alien body to the surface, witnesses a UFO light show, encounters guards, and eventually finds a Duster plane.",
+      "theme": "mission",
+      "story": "The players pilot a drone into an apartment building to observe occupants, place bugs around rooms while avoiding detection, and listen in on interrogations and conversations.",
       "score": 90.0
     },
     {
@@ -2073,12 +1907,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941461420",
-        "start": 9982.0,
-        "end": 10242.0
+        "source": "twitch-vod:2941672677",
+        "start": 17055.0,
+        "end": 17315.0
       },
       "theme": "mission",
-      "story": "Jason and Lucia prepare to infiltrate the Jagua Club, navigate the interior to find a target, steal a custom car from the parking garage, and make a high-speed escape through the streets of Vice City while pursued by enemies clinging to the vehicle.",
+      "story": "Lucia and Jason converse about their son Tomás inside a luxury apartment before moving to the balcony to admire the view and share intimate moments.",
       "score": 90.0
     },
     {
@@ -2093,12 +1927,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2940963580",
-        "start": 13110.0,
-        "end": 13380.0
+        "source": "twitch-vod:2941507793",
+        "start": 28168.0,
+        "end": 28458.0
       },
-      "theme": "mission",
-      "story": "Jason starts by standing next to his supercar in Vice City, drives through highway traffic and construction zones, performs a massive bridge jump, and engages in physical altercations with construction workers on Waxman Island.",
+      "theme": "discovery",
+      "story": "Jason investigates an underground alien facility, carries a grey alien body to the surface, witnesses a UFO light show, encounters guards, and eventually finds a Duster plane.",
       "score": 90.0
     },
     {
@@ -2113,12 +1947,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2939866004",
-        "start": 23450.0,
-        "end": 23730.0
+        "source": "twitch-vod:2941461420",
+        "start": 9982.0,
+        "end": 10242.0
       },
       "theme": "mission",
-      "story": "The player evades police in a truck, infiltrates the airport, steals a private jet, and takes off under heavy pursuit.",
+      "story": "Jason and Lucia prepare to infiltrate the Jagua Club, navigate the interior to find a target, steal a custom car from the parking garage, and make a high-speed escape through the streets of Vice City while pursued by enemies clinging to the vehicle.",
       "score": 90.0
     },
     {
@@ -2133,12 +1967,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2940424560",
-        "start": 19546.0,
-        "end": 19856.0
+        "source": "twitch-vod:2940963580",
+        "start": 13110.0,
+        "end": 13380.0
       },
       "theme": "mission",
-      "story": "The player and Lucia execute a jewelry store heist, search for a safe code, evade police, steal a car, and perform a rooftop stunt jump to escape.",
+      "story": "Jason starts by standing next to his supercar in Vice City, drives through highway traffic and construction zones, performs a massive bridge jump, and engages in physical altercations with construction workers on Waxman Island.",
       "score": 90.0
     },
     {
@@ -2153,12 +1987,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2939324211",
-        "start": 22700.5,
-        "end": 22965.5
+        "source": "twitch-vod:2939866004",
+        "start": 23450.0,
+        "end": 23730.0
       },
       "theme": "mission",
-      "story": "The player drives a red truck through Vice City, checks the map for ATM robbery locations, receives messages and phone notifications from contacts like Yasmani, and successfully locates an ATM to perform a winch robbery.",
+      "story": "The player evades police in a truck, infiltrates the airport, steals a private jet, and takes off under heavy pursuit.",
       "score": 90.0
     },
     {
@@ -2173,12 +2007,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2939324211",
-        "start": 9627.2,
-        "end": 9887.2
+        "source": "twitch-vod:2940424560",
+        "start": 19546.0,
+        "end": 19856.0
       },
-      "theme": "driving",
-      "story": "Jason and Lucia drive through Vice City, navigating bridges and highways with in-car conversations.",
+      "theme": "mission",
+      "story": "The player and Lucia execute a jewelry store heist, search for a safe code, evade police, steal a car, and perform a rooftop stunt jump to escape.",
       "score": 90.0
     },
     {
@@ -2193,12 +2027,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2938844374",
-        "start": 17946.0,
-        "end": 18206.0
+        "source": "twitch-vod:2939324211",
+        "start": 22700.5,
+        "end": 22965.5
       },
       "theme": "mission",
-      "story": "Jason and Lucia enter the Jack of Hearts nightclub, walk through the crowd, interact with dancers and security, and navigate the club's interior spaces.",
+      "story": "The player drives a red truck through Vice City, checks the map for ATM robbery locations, receives messages and phone notifications from contacts like Yasmani, and successfully locates an ATM to perform a winch robbery.",
       "score": 90.0
     },
     {
@@ -2213,12 +2047,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2938655753",
-        "start": 28701.0,
-        "end": 28966.0
+        "source": "twitch-vod:2939324211",
+        "start": 9627.2,
+        "end": 9887.2
       },
-      "theme": "mission",
-      "story": "The sequence starts with a frantic shootout in a rural swamp settlement where Jason is heavily targeted, leading to his death and respawn at a dock. From there, the player navigates the in-game map, opens phone apps to review bank locations and plan robberies, and uses 'RydeMe' to get picked up by Lucia.",
+      "theme": "driving",
+      "story": "Jason and Lucia drive through Vice City, navigating bridges and highways with in-car conversations.",
       "score": 90.0
     },
     {
@@ -2233,12 +2067,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2938342600",
-        "start": 13158.0,
-        "end": 13423.0
+        "source": "twitch-vod:2938844374",
+        "start": 17946.0,
+        "end": 18206.0
       },
       "theme": "mission",
-      "story": "Jason and Lucia confront a motel resident, Benedict Halifax, accusing him of taking a missing statue. They enter his room and discover another woman inside with him, leading to a tense interrogation about stolen credit cards and the missing piece.",
+      "story": "Jason and Lucia enter the Jack of Hearts nightclub, walk through the crowd, interact with dancers and security, and navigate the club's interior spaces.",
       "score": 90.0
     },
     {
@@ -2253,12 +2087,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2937666104",
-        "start": 2417.0,
-        "end": 2697.0
+        "source": "twitch-vod:2938655753",
+        "start": 28701.0,
+        "end": 28966.0
       },
-      "theme": "chase",
-      "story": "Jason starts driving a red sports car, accepts a highway race, crashes, gets into a gunfight, steals an opponent's green car, and escapes the police.",
+      "theme": "mission",
+      "story": "The sequence starts with a frantic shootout in a rural swamp settlement where Jason is heavily targeted, leading to his death and respawn at a dock. From there, the player navigates the in-game map, opens phone apps to review bank locations and plan robberies, and uses 'RydeMe' to get picked up by Lucia.",
       "score": 90.0
     },
     {
@@ -2273,12 +2107,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2933884560",
-        "start": 25597.2,
-        "end": 25857.2
+        "source": "twitch-vod:2938342600",
+        "start": 13158.0,
+        "end": 13423.0
       },
       "theme": "mission",
-      "story": "Lucia navigates the motel complex, checks on her boyfriend Jason in room 06, visits Vicki in room 10 to negotiate for pain medication, smokes from a bong, pays Vicki money, and returns the pills to Jason.",
+      "story": "Jason and Lucia confront a motel resident, Benedict Halifax, accusing him of taking a missing statue. They enter his room and discover another woman inside with him, leading to a tense interrogation about stolen credit cards and the missing piece.",
       "score": 90.0
     },
     {
@@ -2293,13 +2127,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2943964249",
-        "start": 14488.0,
-        "end": 14748.0
+        "source": "twitch-vod:2937666104",
+        "start": 2417.0,
+        "end": 2697.0
       },
-      "theme": "mission",
-      "story": "Lucia and Jason infiltrate the antique store through an open window, search the dark rooms for a missing statue, examine various antique items and historical descriptions, and discuss the peculiar items and potential scams.",
-      "score": 88.0
+      "theme": "chase",
+      "story": "Jason starts driving a red sports car, accepts a highway race, crashes, gets into a gunfight, steals an opponent's green car, and escapes the police.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2313,13 +2147,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2943252066",
-        "start": 7625.0,
-        "end": 7905.0
+        "source": "twitch-vod:2933884560",
+        "start": 25597.2,
+        "end": 25857.2
       },
-      "theme": "stunt",
-      "story": "Jason explores tall structures, attempts base jumping from extreme heights, and navigates parachuting challenges across Vice-Dale County.",
-      "score": 88.0
+      "theme": "mission",
+      "story": "Lucia navigates the motel complex, checks on her boyfriend Jason in room 06, visits Vicki in room 10 to negotiate for pain medication, smokes from a bong, pays Vicki money, and returns the pills to Jason.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2333,12 +2167,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2943427718",
-        "start": 12390.0,
-        "end": 12655.0
+        "source": "twitch-vod:2943964249",
+        "start": 14488.0,
+        "end": 14748.0
       },
       "theme": "mission",
-      "story": "Jason and Lucia navigate through hotel corridors, interact with hotel staff, and explore various rooms of their luxury suite.",
+      "story": "Lucia and Jason infiltrate the antique store through an open window, search the dark rooms for a missing statue, examine various antique items and historical descriptions, and discuss the peculiar items and potential scams.",
       "score": 88.0
     },
     {
