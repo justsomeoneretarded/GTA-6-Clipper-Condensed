@@ -57,6 +57,48 @@
       ],
       "fingerprints": [],
       "date": "2026-11-24T01:01:48Z"
+    },
+    {
+      "id": "9c906416c7abaa377eb5",
+      "ranges": [
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 13987.333,
+          "end": 14049.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14049.0,
+          "end": 14074.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14074.0,
+          "end": 14109.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14109.0,
+          "end": 14155.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14155.0,
+          "end": 14196.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14221.667,
+          "end": 14286.0
+        },
+        {
+          "source": "twitch-vod:2943252066",
+          "start": 14315.0,
+          "end": 14327.0
+        }
+      ],
+      "fingerprints": [],
+      "date": "2026-12-05T16:55:56Z"
     }
   ],
   "rejected": [
