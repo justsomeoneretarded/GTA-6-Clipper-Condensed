@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T04:11:56Z",
+  "generated_at": "2026-12-06T21:53:47Z",
   "scanned": {
-    "04d3bb02b05b9ea6d53d": "2026-11-26T15:30:16Z",
-    "b074328a04dafe64424e": "2026-11-26T15:30:16Z",
-    "9d7103c7502d95e4098c": "2026-11-26T15:30:16Z",
-    "b5f512490a1a3a28ea85": "2026-11-26T15:30:55Z",
-    "f33d83896905431ea10d": "2026-11-26T15:30:55Z",
-    "5a96c51a836f801c3734": "2026-11-26T15:30:55Z",
-    "79fcbb47440504722539": "2026-11-26T15:31:59Z",
-    "dca5c3b4ccfab77118d1": "2026-11-26T15:32:28Z",
-    "7d44d805f61f47720ac0": "2026-11-26T15:32:28Z",
-    "40d7b9e4ad6249502505": "2026-11-26T15:32:28Z",
-    "646df9fc48d4f262ed87": "2026-11-26T15:33:07Z",
-    "b24086f55e27d53669aa": "2026-11-26T15:33:07Z",
-    "3109a70d553946ca69f3": "2026-11-26T15:33:07Z",
-    "a0a32a28223171ee9920": "2026-11-26T15:34:11Z",
-    "c9622a6303bf55e4a590": "2026-11-26T15:34:58Z",
-    "a4e64c5a088286a3bbed": "2026-11-26T15:34:58Z",
-    "d29046f377283649833f": "2026-11-26T15:34:58Z",
-    "804030e8876e42ad2732": "2026-11-26T15:35:24Z",
-    "97c59400e08ad92f756b": "2026-11-26T15:35:24Z",
-    "33cea3eb5565e9b6e326": "2026-11-26T15:35:24Z",
-    "819940b3e46724a1ed07": "2026-11-26T15:36:48Z",
-    "9930d2687f0b6bbf6e59": "2026-11-26T15:37:16Z",
-    "0258ba4bc305dc2387d5": "2026-11-26T15:37:16Z",
-    "23355522e86226deff75": "2026-11-26T15:37:16Z",
-    "6a945eac2061ac276f03": "2026-11-26T15:37:50Z",
-    "e3e4fbd125c12fcedc83": "2026-11-26T15:37:50Z",
-    "4a8081ff6504edb1e39a": "2026-11-26T15:37:50Z",
-    "8295c1843182989a8d50": "2026-11-26T15:39:03Z",
-    "f4f15958ce7d2e488701": "2026-11-26T15:39:36Z",
-    "d27cde5f204db9239776": "2026-11-26T15:39:36Z",
-    "824ad3b8ed9884365b70": "2026-11-26T15:39:36Z",
-    "78b3ead68f577101441f": "2026-11-26T15:40:08Z",
-    "40b91686e5233936f7d7": "2026-11-26T15:40:08Z",
-    "67ff4fac622c3842c342": "2026-11-26T15:40:08Z",
-    "27e23d264edc3ae67158": "2026-11-26T15:40:46Z",
-    "cef2db3b27146086d3c8": "2026-11-26T15:41:11Z",
-    "f33fc6489f3cf2c5b7b7": "2026-11-26T15:41:11Z",
-    "d5b4ce96bc1675fa01ca": "2026-11-26T15:41:11Z",
-    "84fcb2402c144a7d2eac": "2026-11-26T15:41:18Z",
-    "7dd31d8b1539051d6bf4": "2026-11-26T15:42:06Z",
-    "05892fd3bac0fec2b285": "2026-11-26T15:42:47Z",
-    "6980fccbafc83fdc4203": "2026-11-26T15:46:26Z",
     "808ac518e22d83499f83": "2026-11-27T01:05:25Z",
     "e5cc15097bf752718b50": "2026-11-27T01:05:25Z",
     "5e1b05781fa89da19292": "2026-11-27T01:05:25Z",
@@ -647,22 +605,46 @@
     "711cb10fe6d1b7db1930": "2026-12-05T23:28:06Z",
     "0d0067aa12b8563f5a1e": "2026-12-05T23:28:29Z",
     "98166220b7bf61c5285b": "2026-12-05T23:28:53Z",
-    "478e624dcfe582863f84": "2026-11-26T04:32:37Z",
-    "54fd08b0d1db6cc20bea": "2026-11-26T04:34:17Z",
-    "31afd2d5f43330738a98": "2026-11-26T04:36:17Z",
-    "3fde6fe6aaf85fb6cda5": "2026-11-26T04:38:08Z",
-    "04063934c75a6854caff": "2026-11-26T04:39:31Z",
-    "a5d01174152cddbfca58": "2026-11-26T04:40:40Z",
-    "2d35c6659daf9e3d9dbb": "2026-11-26T04:41:49Z",
-    "444025e2c1ba324ab73b": "2026-11-26T04:44:29Z",
-    "353ebc6da37ece0bc426": "2026-11-26T04:46:42Z",
-    "4c6e494c384bf951835c": "2026-11-26T04:49:05Z",
-    "137b570113119d2ae343": "2026-11-26T04:50:50Z",
-    "51ab37c3770717188db9": "2026-11-26T04:53:42Z",
-    "fee77170edc40be2437b": "2026-11-26T04:55:47Z",
-    "6c5a402e6c9fbe2a44b5": "2026-11-26T04:57:37Z",
-    "d13a88831bb94a45d628": "2026-11-26T04:59:35Z",
-    "14c573090b16272e7074": "2026-11-26T05:01:33Z",
+    "e440559df3cd45cf54a6": "2026-12-06T14:34:21Z",
+    "867558eb60df6dcd9c97": "2026-12-06T14:34:21Z",
+    "40eb3219b170b34dffc2": "2026-12-06T14:34:21Z",
+    "53a313fef1b5d1b4dd4f": "2026-12-06T14:34:35Z",
+    "16b36736c7acf80c3779": "2026-12-06T14:34:35Z",
+    "e9fd9881b9ab068c05e6": "2026-12-06T14:34:35Z",
+    "4b789558fed30bfa853f": "2026-12-06T14:35:24Z",
+    "24a6f059181fba62c4de": "2026-12-06T14:35:39Z",
+    "62a0cae3e564e6b6fd7b": "2026-12-06T14:35:39Z",
+    "393155f52f16296b625f": "2026-12-06T14:35:39Z",
+    "31f0ba31e354c23822cb": "2026-12-06T14:36:05Z",
+    "a86b053292d01a888f23": "2026-12-06T14:36:05Z",
+    "f1da8b7913478234f4ce": "2026-12-06T14:36:05Z",
+    "dde06866892ce6cdbe94": "2026-12-06T14:36:33Z",
+    "5b4c056744b4827d6620": "2026-12-06T14:37:05Z",
+    "efe027a204e5ac5864db": "2026-12-06T14:37:05Z",
+    "899a99451eb887a06570": "2026-12-06T14:37:05Z",
+    "c860f45fdbbf0e84f00a": "2026-12-06T14:37:31Z",
+    "71adf0d4694615c628db": "2026-12-06T14:37:31Z",
+    "e72946454bc03d2ab884": "2026-12-06T14:37:31Z",
+    "f7749c14e85ade26e66f": "2026-12-06T14:38:00Z",
+    "f6d822df32ed65d11a5e": "2026-12-06T14:38:23Z",
+    "4bdcfc806b6a5fe0ad48": "2026-12-06T14:38:23Z",
+    "68d586228217676f8055": "2026-12-06T14:38:23Z",
+    "07d6d606c7b43a94904a": "2026-12-06T14:38:35Z",
+    "91dd266c90912fb6e1af": "2026-12-06T14:38:35Z",
+    "59033437b9e7888e93b6": "2026-12-06T14:38:35Z",
+    "051a6d2dfa34733bb184": "2026-12-06T14:39:02Z",
+    "76808efc05816dc6c671": "2026-12-06T14:39:33Z",
+    "5ab158432252fba448a8": "2026-12-06T14:39:33Z",
+    "31a1e84ae50f73e3d1bf": "2026-12-06T14:39:33Z",
+    "c887ce0dbbb301f660c2": "2026-12-06T14:39:57Z",
+    "d2798f1b8f1d8d772e28": "2026-12-06T14:39:57Z",
+    "9276115e8e066794092d": "2026-12-06T14:39:57Z",
+    "7154f2d5ba3618e58c2e": "2026-12-06T14:40:51Z",
+    "f5255e3c2a008f9d796f": "2026-12-06T14:41:03Z",
+    "baeb0f04f14ddd994ad1": "2026-12-06T14:41:55Z",
+    "5ccb2a81a4271e6bc719": "2026-12-06T14:42:19Z",
+    "dbe76f905f6f06a50aad": "2026-12-06T14:42:50Z",
+    "e38afe4ae2d4ff13f778": "2026-12-06T14:43:41Z",
     "abdb87bf570a156d3962": "2026-11-26T23:21:35Z",
     "0589a8fbeafd04e46d2f": "2026-11-26T23:24:17Z",
     "9e55996045b8e3e62113": "2026-11-26T23:26:47Z",
@@ -918,7 +900,23 @@
     "88d186e0c599fcced1fe": "2026-12-06T04:08:25Z",
     "7939bc7b884ff88cca5d": "2026-12-06T04:09:37Z",
     "3336963d6cbed1d9211a": "2026-12-06T04:10:35Z",
-    "5c19c548fdb88a6a1aad": "2026-12-06T04:11:56Z"
+    "5c19c548fdb88a6a1aad": "2026-12-06T04:11:56Z",
+    "8fd92f5c9066e053c3e6": "2026-12-06T21:29:19Z",
+    "dd4b88eb045c3f1b5edd": "2026-12-06T21:30:59Z",
+    "801600fbcd760cb7c2c3": "2026-12-06T21:31:39Z",
+    "7b91d1a9b3de30041b1f": "2026-12-06T21:34:09Z",
+    "fdb44853fbbb3bf5223a": "2026-12-06T21:35:45Z",
+    "a60828ca7feafd8f4dfa": "2026-12-06T21:36:59Z",
+    "a397ff5dac9b58cb07c7": "2026-12-06T21:38:25Z",
+    "4eb7b165e1002120a70b": "2026-12-06T21:42:27Z",
+    "97853ad67305334a7483": "2026-12-06T21:43:51Z",
+    "569c897b7f6e52a8af48": "2026-12-06T21:45:35Z",
+    "c9000f13d581568c9e20": "2026-12-06T21:47:20Z",
+    "f8aa61422b46c6eaff3d": "2026-12-06T21:48:16Z",
+    "0874366b1cb746602cd4": "2026-12-06T21:49:56Z",
+    "e642dae89408e0d5557b": "2026-12-06T21:51:54Z",
+    "d058bf9ffb468e28d6f5": "2026-12-06T21:52:53Z",
+    "23ce2d340f395d9436a7": "2026-12-06T21:53:47Z"
   },
   "sources": {
     "twitch-vod:2933538555": {
@@ -1017,26 +1015,6 @@
       "rights": "unspecified",
       "anchors": [
         11850.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2940424560": {
-      "key": "twitch-vod:2940424560",
-      "url": "https://www.twitch.tv/videos/2940424560",
-      "platform": "twitch-vod",
-      "title": "RUSHEADA 🗣️ CUIDAO QUE TE LO PASAS 🗣️ NO CORRAS 🗣️ MÁS LENTO JUAN 🗣️ - Grand Theft Auto VI #6",
-      "creator": "IlloJuan",
-      "duration": 35480.0,
-      "views": 1696922,
-      "published": "2026-11-25T16:06:56Z",
-      "rights": "unspecified",
-      "anchors": [
-        28064.0,
-        28404.0,
-        25563.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1229,13 +1207,10 @@
       "title": "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARRUECOS 🙏🏻 - Grand Theft Auto VI #8",
       "creator": "IlloJuan",
       "duration": 29970.0,
-      "views": 1133711,
+      "views": 1223341,
       "published": "2026-12-02T17:26:07Z",
       "rights": "unspecified",
-      "anchors": [
-        14280.0,
-        22602.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1343,14 +1318,10 @@
       "title": "Grand Theft Auto VI - 4th December 2026",
       "creator": "MissMikkaa",
       "duration": 31830.0,
-      "views": 217485,
+      "views": 217840,
       "published": "2026-12-04T14:30:48Z",
       "rights": "unspecified",
-      "anchors": [
-        21944.0,
-        17012.0,
-        28067.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1383,11 +1354,27 @@
       "title": "GTA VI [Part 5] - unmuted vod on the !vods channel",
       "creator": "vei",
       "duration": 12061.0,
-      "views": 87230,
+      "views": 88236,
       "published": "2026-12-05T17:00:36Z",
       "rights": "unspecified",
+      "anchors": [],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2950264581": {
+      "key": "twitch-vod:2950264581",
+      "url": "https://www.twitch.tv/videos/2950264581",
+      "platform": "twitch-vod",
+      "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "duration": 19513.0,
+      "views": 175734,
+      "published": "2026-12-05T19:21:48Z",
+      "rights": "unspecified",
       "anchors": [
-        9744.0
+        15653.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2038,12 +2025,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2949496936",
-        "start": 15409.39,
-        "end": 15677.89
+        "source": "twitch-vod:2950264581",
+        "start": 15508.0,
+        "end": 15773.0
       },
       "theme": "mission",
-      "story": "Lucia checks her phone messages, changes her outfit in the wardrobe, converses with Jason in the apartment, and they exit the building to get into a customized vehicle and drive off.",
+      "story": "Jason and Lucia prepare a jewelry store heist, equip masks, and confront staff and security, but chaos ensues as police arrive during a phone call, leading to a shootout and a chaotic van getaway.",
       "score": 90.0
     },
     {
@@ -2058,12 +2045,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2948916539",
-        "start": 2893.0,
-        "end": 3224.334
+        "source": "twitch-vod:2949496936",
+        "start": 15409.39,
+        "end": 15677.89
       },
       "theme": "mission",
-      "story": "The streamer infiltrates a security office, cracks the safe to steal marked bills, navigates the building to loot items, escapes on foot, steals a helicopter, crashes it, and flees in a van.",
+      "story": "Lucia checks her phone messages, changes her outfit in the wardrobe, converses with Jason in the apartment, and they exit the building to get into a customized vehicle and drive off.",
       "score": 90.0
     },
     {
@@ -2078,12 +2065,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2948628422",
-        "start": 20453.0,
-        "end": 20713.0
+        "source": "twitch-vod:2948916539",
+        "start": 2893.0,
+        "end": 3224.334
       },
       "theme": "mission",
-      "story": "Lucia drives an SUV through suburban streets, arrives at a residence to deliver a Cellerica product to a backyard party, interacts with women by the hot tub while engaging in humorous dialogue, and gets knocked down by a police car outside before getting back up.",
+      "story": "The streamer infiltrates a security office, cracks the safe to steal marked bills, navigates the building to loot items, escapes on foot, steals a helicopter, crashes it, and flees in a van.",
       "score": 90.0
     },
     {
@@ -2094,6 +2081,26 @@
       },
       "theme": "mission",
       "story": "The player navigates through various missions, evades police, steals vehicles, and completes objectives across the map.",
+      "score": 90.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2948628422",
+        "start": 20453.0,
+        "end": 20713.0
+      },
+      "theme": "mission",
+      "story": "Lucia drives an SUV through suburban streets, arrives at a residence to deliver a Cellerica product to a backyard party, interacts with women by the hot tub while engaging in humorous dialogue, and gets knocked down by a police car outside before getting back up.",
+      "score": 90.0
+    },
+    {
+      "span": {
+        "source": "youtube:yX4DH_msPkI",
+        "start": 34212.6,
+        "end": 34482.6
+      },
+      "theme": "mission",
+      "story": "Lucia and Jason infiltrate a Vice City tanning salon, distract the front desk, sneak into the back rooms, trap a target inside a tanning bed, and hack his phone to uncover reservation details.",
       "score": 90.0
     },
     {
@@ -2109,11 +2116,11 @@
     {
       "span": {
         "source": "youtube:yX4DH_msPkI",
-        "start": 34212.6,
-        "end": 34482.6
+        "start": 29060.1,
+        "end": 29320.1
       },
       "theme": "mission",
-      "story": "Lucia and Jason infiltrate a Vice City tanning salon, distract the front desk, sneak into the back rooms, trap a target inside a tanning bed, and hack his phone to uncover reservation details.",
+      "story": "Jason navigates through Vice City, completes mission objectives, engages in shootouts at a lab, manages phone messages regarding relationship status, and explores apartment buildings.",
       "score": 90.0
     },
     {
@@ -2128,12 +2135,12 @@
     },
     {
       "span": {
-        "source": "youtube:yX4DH_msPkI",
-        "start": 29060.1,
-        "end": 29320.1
+        "source": "youtube:XUQ7qoZjNBA",
+        "start": 24735.19,
+        "end": 25001.19
       },
-      "theme": "mission",
-      "story": "Jason navigates through Vice City, completes mission objectives, engages in shootouts at a lab, manages phone messages regarding relationship status, and explores apartment buildings.",
+      "theme": "driving",
+      "story": "A complete street race sequence featuring high speeds, traffic dodging, dramatic crashes, and vehicle flips.",
       "score": 90.0
     },
     {
@@ -2148,26 +2155,6 @@
     },
     {
       "span": {
-        "source": "youtube:XUQ7qoZjNBA",
-        "start": 24735.19,
-        "end": 25001.19
-      },
-      "theme": "driving",
-      "story": "A complete street race sequence featuring high speeds, traffic dodging, dramatic crashes, and vehicle flips.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2943416430",
-        "start": 20923.0,
-        "end": 21183.0
-      },
-      "theme": "discovery",
-      "story": "Jason explores a dark warehouse filled with interactive robot mannequins, examining them, equipping a hammer, and fighting off the hostile robots.",
-      "score": 90.0
-    },
-    {
-      "span": {
         "source": "youtube:SctVkyVR2IA",
         "start": 58.44,
         "end": 318.44
@@ -2178,12 +2165,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2942366082",
-        "start": 21061.0,
-        "end": 21326.0
+        "source": "twitch-vod:2943416430",
+        "start": 20923.0,
+        "end": 21183.0
       },
-      "theme": "mission",
-      "story": "The players pilot a drone into an apartment building to observe occupants, place bugs around rooms while avoiding detection, and listen in on interrogations and conversations.",
+      "theme": "discovery",
+      "story": "Jason explores a dark warehouse filled with interactive robot mannequins, examining them, equipping a hammer, and fighting off the hostile robots.",
       "score": 90.0
     },
     {
@@ -2198,12 +2185,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941672677",
-        "start": 17055.0,
-        "end": 17315.0
+        "source": "twitch-vod:2942366082",
+        "start": 21061.0,
+        "end": 21326.0
       },
       "theme": "mission",
-      "story": "Lucia and Jason converse about their son Tomás inside a luxury apartment before moving to the balcony to admire the view and share intimate moments.",
+      "story": "The players pilot a drone into an apartment building to observe occupants, place bugs around rooms while avoiding detection, and listen in on interrogations and conversations.",
       "score": 90.0
     },
     {
@@ -2218,12 +2205,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941507793",
-        "start": 28168.0,
-        "end": 28458.0
+        "source": "twitch-vod:2941672677",
+        "start": 17055.0,
+        "end": 17315.0
       },
-      "theme": "discovery",
-      "story": "Jason investigates an underground alien facility, carries a grey alien body to the surface, witnesses a UFO light show, encounters guards, and eventually finds a Duster plane.",
+      "theme": "mission",
+      "story": "Lucia and Jason converse about their son Tomás inside a luxury apartment before moving to the balcony to admire the view and share intimate moments.",
       "score": 90.0
     },
     {
@@ -2238,12 +2225,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2941461420",
-        "start": 9982.0,
-        "end": 10242.0
+        "source": "twitch-vod:2941507793",
+        "start": 28168.0,
+        "end": 28458.0
       },
-      "theme": "mission",
-      "story": "Jason and Lucia prepare to infiltrate the Jagua Club, navigate the interior to find a target, steal a custom car from the parking garage, and make a high-speed escape through the streets of Vice City while pursued by enemies clinging to the vehicle.",
+      "theme": "discovery",
+      "story": "Jason investigates an underground alien facility, carries a grey alien body to the surface, witnesses a UFO light show, encounters guards, and eventually finds a Duster plane.",
       "score": 90.0
     },
     {
@@ -2258,12 +2245,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2940963580",
-        "start": 13110.0,
-        "end": 13380.0
+        "source": "twitch-vod:2941461420",
+        "start": 9982.0,
+        "end": 10242.0
       },
       "theme": "mission",
-      "story": "Jason starts by standing next to his supercar in Vice City, drives through highway traffic and construction zones, performs a massive bridge jump, and engages in physical altercations with construction workers on Waxman Island.",
+      "story": "Jason and Lucia prepare to infiltrate the Jagua Club, navigate the interior to find a target, steal a custom car from the parking garage, and make a high-speed escape through the streets of Vice City while pursued by enemies clinging to the vehicle.",
       "score": 90.0
     },
     {
@@ -2278,12 +2265,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2939866004",
-        "start": 23450.0,
-        "end": 23730.0
+        "source": "twitch-vod:2940963580",
+        "start": 13110.0,
+        "end": 13380.0
       },
       "theme": "mission",
-      "story": "The player evades police in a truck, infiltrates the airport, steals a private jet, and takes off under heavy pursuit.",
+      "story": "Jason starts by standing next to his supercar in Vice City, drives through highway traffic and construction zones, performs a massive bridge jump, and engages in physical altercations with construction workers on Waxman Island.",
       "score": 90.0
     },
     {
@@ -2298,12 +2285,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2940424560",
-        "start": 19546.0,
-        "end": 19856.0
+        "source": "twitch-vod:2939866004",
+        "start": 23450.0,
+        "end": 23730.0
       },
       "theme": "mission",
-      "story": "The player and Lucia execute a jewelry store heist, search for a safe code, evade police, steal a car, and perform a rooftop stunt jump to escape.",
+      "story": "The player evades police in a truck, infiltrates the airport, steals a private jet, and takes off under heavy pursuit.",
       "score": 90.0
     },
     {
