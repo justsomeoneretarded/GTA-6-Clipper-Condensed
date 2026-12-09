@@ -103,16 +103,6 @@
   ],
   "rejected": [
     {
-      "id": "246f714b0f57b8545d24",
-      "date": "2026-11-24T21:05:11Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video utilizes Grand Theft Auto V mods styled to look like Grand Theft Auto VI rather than actual game footage."
-    },
-    {
-      "id": "cabf797d1845e35e2a4c",
-      "date": "2026-11-24T21:23:15Z",
-      "reason": "Final opening takes too long to establish the hook."
-    },
-    {
       "id": "1fb43f0e5cf7940df168",
       "date": "2026-11-27T00:09:43Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage relies on mods running within Grand Theft Auto V, which does not meet the scope requirement for genuine GTA VI content."
@@ -161,6 +151,11 @@
       "id": "2c7efd77ceecdec9be78",
       "date": "2026-12-08T14:18:15Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The edit consists of modded GTA V gameplay and custom machinima scenes rather than verified Grand Theft Auto VI content."
+    },
+    {
+      "id": "1ff41d6516ad87eb79d2",
+      "date": "2026-12-09T12:23:08Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses modified or fan-made GTA V gameplay rather than confirmed Grand Theft Auto VI footage, violating the core scope."
     }
   ]
 }
