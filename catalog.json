@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T01:46:45Z",
+  "generated_at": "2026-12-13T06:28:03Z",
   "scanned": {
-    "fbba01eb2491ccbfd24e": "2026-12-02T14:32:05Z",
-    "b8e833daf2cc712abe91": "2026-12-02T14:32:05Z",
-    "4d7ae03286d38472c4c4": "2026-12-02T14:32:05Z",
-    "004eac50568201d799c0": "2026-12-02T14:32:27Z",
-    "6cb265502e366607f59a": "2026-12-02T14:32:27Z",
-    "2c39ca0be4fd0ffb4171": "2026-12-02T14:32:27Z",
-    "7ed5c07abd0fef326bb0": "2026-12-02T14:33:16Z",
-    "bfea25c564b68e0b5835": "2026-12-02T14:33:33Z",
-    "a26635319abafe2ef30e": "2026-12-02T14:33:33Z",
-    "6e2196483d11654d429c": "2026-12-02T14:33:33Z",
-    "54d695b0fb6de9f63541": "2026-12-02T14:33:57Z",
-    "bd46a0d90c99cbe2a56d": "2026-12-02T14:33:57Z",
-    "7996aced651c1673b1ca": "2026-12-02T14:33:57Z",
-    "5202ddd59c42ddafc47d": "2026-12-02T14:34:37Z",
-    "a092800615d30a3cb9fc": "2026-12-02T14:34:53Z",
-    "e669c4f2ff5e4be9fc4f": "2026-12-02T14:34:53Z",
-    "bdf88d482c9c3d0befaa": "2026-12-02T14:34:53Z",
-    "2942662fabf315b72d8b": "2026-12-02T14:35:24Z",
-    "6f6f29bf7f46a2ccbb9d": "2026-12-02T14:35:24Z",
-    "c3d4eb4db49f4a405fcb": "2026-12-02T14:35:24Z",
-    "02b4127d459899dea6e9": "2026-12-02T14:36:07Z",
-    "d7438bdca01b002147f3": "2026-12-02T14:36:29Z",
-    "fb96b039176400191729": "2026-12-02T14:36:29Z",
-    "aeab676808ee5dbbe740": "2026-12-02T14:36:29Z",
-    "99105408de083b007410": "2026-12-02T14:36:45Z",
-    "db6cd849ea5b8fa32ba1": "2026-12-02T14:36:45Z",
-    "185d36c27319a21e299c": "2026-12-02T14:36:45Z",
-    "2614aea3fbf03ac62714": "2026-12-02T14:37:27Z",
-    "b5cfea8d638714da1f44": "2026-12-02T14:37:45Z",
-    "fa1cef0818fe580f45fb": "2026-12-02T14:37:45Z",
-    "fd110b5758df9ee31dc5": "2026-12-02T14:37:45Z",
-    "ea0f9c967ec8d0e006d9": "2026-12-02T14:38:09Z",
-    "2507e0e46e5d775fdfd0": "2026-12-02T14:38:09Z",
-    "fdad4d4064ce290d7199": "2026-12-02T14:38:09Z",
-    "61c2cd6de5f766a42e92": "2026-12-02T14:38:38Z",
-    "29e93b1d51211f5c5468": "2026-12-02T14:39:08Z",
-    "eeee097bdc2e89088a1b": "2026-12-02T14:39:08Z",
-    "a31f8c2adfe279a4e6cd": "2026-12-02T14:39:08Z",
-    "4e6dd08782502f3d5523": "2026-12-02T14:39:16Z",
-    "4a286e3a0a30711b1d20": "2026-12-02T14:39:43Z",
-    "b3bc6a13ac0057a20e52": "2026-12-02T14:40:06Z",
-    "a2b85ac351fc0d7fa768": "2026-12-02T14:40:28Z",
     "3e432b9c9fd6961421be": "2026-12-03T18:56:58Z",
     "0f14d27150be7d4472ad": "2026-12-03T18:56:58Z",
     "4341c1b0206b285d8531": "2026-12-03T18:56:58Z",
@@ -541,6 +499,54 @@
     "a5c6db6a6c68068fc65c": "2026-12-11T22:21:52Z",
     "8aa481da689c5c203eb0": "2026-12-11T22:21:52Z",
     "14023d2b02ed6ae00dcc": "2026-12-11T22:22:23Z",
+    "daee31366de8a8cf7da6": "2026-12-12T20:54:46Z",
+    "1beaf2e52fd2e0ff9cb2": "2026-12-12T20:54:46Z",
+    "c491a680fd94ed3d3815": "2026-12-12T20:54:46Z",
+    "d96f3ccff4cae3af2e0e": "2026-12-12T20:55:15Z",
+    "5a75af6d8b03bdfdd206": "2026-12-12T20:55:15Z",
+    "aa8ba91f12581a92c065": "2026-12-12T20:55:15Z",
+    "85bc5a7f300f116b95dc": "2026-12-12T20:56:12Z",
+    "6297eb90a2ffb1663a6b": "2026-12-12T20:56:35Z",
+    "c9078ea0233e117205fb": "2026-12-12T20:56:35Z",
+    "7146d99f7c9b115ad327": "2026-12-12T20:56:35Z",
+    "69917c64c6929dea8210": "2026-12-12T20:57:00Z",
+    "bbe3579001b8c9e4111b": "2026-12-12T20:57:00Z",
+    "45789c418eac0d3deacf": "2026-12-12T20:57:00Z",
+    "3755b1756be04df52d53": "2026-12-12T20:57:36Z",
+    "6a73058896c51fddaa17": "2026-12-12T20:58:00Z",
+    "6963677676a8012821d4": "2026-12-12T20:58:00Z",
+    "d1edcf2d66f703aeb0ee": "2026-12-12T20:58:00Z",
+    "d22957204f19f8378dd2": "2026-12-12T20:58:30Z",
+    "267c40683499d9342f2b": "2026-12-12T20:58:30Z",
+    "51d86a33a933e7cc1f44": "2026-12-12T20:58:30Z",
+    "a01560d058547518e572": "2026-12-12T20:59:04Z",
+    "aec7076fbb1e69881044": "2026-12-12T20:59:41Z",
+    "b5a8f6576683b2e75554": "2026-12-12T20:59:41Z",
+    "04aca50527a312122e6c": "2026-12-12T20:59:41Z",
+    "5f37ca3006dcf1f5c5eb": "2026-12-12T21:00:14Z",
+    "aad20d2272d6d5dde3e0": "2026-12-12T21:00:14Z",
+    "e64fcef0d09df9eafb74": "2026-12-12T21:00:14Z",
+    "904dadc728a178ff7618": "2026-12-12T21:00:47Z",
+    "827e9792c284a9585235": "2026-12-12T21:01:12Z",
+    "1381e8d630d14133f59a": "2026-12-12T21:01:12Z",
+    "3025ca6fe748ac49130c": "2026-12-12T21:01:12Z",
+    "b87d71e0dcf20b945996": "2026-12-12T21:01:35Z",
+    "7748d5453f18617db265": "2026-12-12T21:01:35Z",
+    "66796471a6baa198d372": "2026-12-12T21:01:35Z",
+    "19ca8a8e7acd578f12f7": "2026-12-12T21:02:08Z",
+    "80f8717d197ae798579f": "2026-12-12T21:02:37Z",
+    "f7b61fd68c8078c80648": "2026-12-12T21:02:37Z",
+    "df29eaf4312038d7079c": "2026-12-12T21:02:37Z",
+    "e09fdf0f6d333fb5f347": "2026-12-12T21:03:10Z",
+    "f0bffbabe29c38320da3": "2026-12-12T21:03:10Z",
+    "5e291296d6a52a91b1f4": "2026-12-12T21:03:10Z",
+    "1c1c24bd7c1ff0df5503": "2026-12-12T21:03:39Z",
+    "e6d0c16df60a3edd89bc": "2026-12-12T21:04:11Z",
+    "68c448d2f7de41b22ba8": "2026-12-12T21:04:11Z",
+    "e5cf689c97720b689bd7": "2026-12-12T21:04:11Z",
+    "e28f63c448d11fa892b7": "2026-12-12T21:04:49Z",
+    "775f9f081b583b03be75": "2026-12-12T21:04:49Z",
+    "e44de38eff08c9733ff0": "2026-12-12T21:04:49Z",
     "fc77344b054c408c92d1": "2026-12-03T13:19:36Z",
     "e3ec341ba86e9949d00c": "2026-12-03T13:22:00Z",
     "bb72126440aecc06d088": "2026-12-03T13:24:12Z",
@@ -764,41 +770,25 @@
     "a395af9f73e9493da7c6": "2026-12-12T01:42:36Z",
     "30eb4c968b62dcf07a6b": "2026-12-12T01:44:10Z",
     "356f7b51621e6433f45a": "2026-12-12T01:45:30Z",
-    "11f2f4b368258766c3e3": "2026-12-12T01:46:45Z"
+    "11f2f4b368258766c3e3": "2026-12-12T01:46:45Z",
+    "620923d0fa886972b3fe": "2026-12-13T06:08:33Z",
+    "e897cc45563ee6b1fb02": "2026-12-13T06:09:43Z",
+    "1d54b00d2227edcb0d80": "2026-12-13T06:10:51Z",
+    "a8471628e2a6b6ceb82b": "2026-12-13T06:12:14Z",
+    "7ac7791e698b93d63784": "2026-12-13T06:13:23Z",
+    "65b7e0116c7a0f0a662c": "2026-12-13T06:15:55Z",
+    "85fb178aac1163811f40": "2026-12-13T06:17:06Z",
+    "51ade009f0182cc638d4": "2026-12-13T06:18:25Z",
+    "040d5964757e5413d254": "2026-12-13T06:19:33Z",
+    "64c7a928d8792f74dff2": "2026-12-13T06:20:43Z",
+    "c5e9c07779059ce3167e": "2026-12-13T06:21:55Z",
+    "e46746133e4cbb597aee": "2026-12-13T06:23:00Z",
+    "5d7843c4c028dd2dcd85": "2026-12-13T06:24:22Z",
+    "dcc4e0cdcd636e92ae5b": "2026-12-13T06:25:42Z",
+    "74841405bf4045000895": "2026-12-13T06:26:52Z",
+    "cbf23571eea44ae1dc4d": "2026-12-13T06:28:03Z"
   },
   "sources": {
-    "twitch-vod:2935805716": {
-      "key": "twitch-vod:2935805716",
-      "url": "https://www.twitch.tv/videos/2935805716",
-      "platform": "twitch-vod",
-      "title": "[SUBATHON MIAMI] On découvre Vice City sur GTA VI | !subathon !holy !free !submiami",
-      "creator": "JLTomy",
-      "duration": 53090.0,
-      "views": 437283,
-      "published": "2026-11-21T04:45:34Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2936967569": {
-      "key": "twitch-vod:2936967569",
-      "url": "https://www.twitch.tv/videos/2936967569",
-      "platform": "twitch-vod",
-      "title": "GTA6 そろそろデカい山に関わらせてください ネタバレ禁",
-      "creator": "sasatikk",
-      "duration": 24333.0,
-      "views": 242854,
-      "published": "2026-11-22T04:14:17Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2937957915": {
       "key": "twitch-vod:2937957915",
       "url": "https://www.twitch.tv/videos/2937957915",
@@ -1164,6 +1154,25 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2952391742": {
+      "key": "twitch-vod:2952391742",
+      "url": "https://www.twitch.tv/videos/2952391742",
+      "platform": "twitch-vod",
+      "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
+      "creator": "Emiru",
+      "duration": 19500.0,
+      "views": 514491,
+      "published": "2026-12-07T23:09:06Z",
+      "rights": "unspecified",
+      "anchors": [
+        18467.0,
+        18340.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2952981224": {
       "key": "twitch-vod:2952981224",
       "url": "https://www.twitch.tv/videos/2952981224",
@@ -1216,6 +1225,26 @@
       "rights": "unspecified",
       "anchors": [
         16622.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2953382294": {
+      "key": "twitch-vod:2953382294",
+      "url": "https://www.twitch.tv/videos/2953382294",
+      "platform": "twitch-vod",
+      "title": "🌴 COSPLAY DE LUCIA DE GTA 6 🌴 + ⭐ UNBOXING DE LA LAPTOP GAMING ⭐ + 💥 SORTEO DE LAPTOP GAMING 💥 !SORTEO !ESTRELLAS !CLIPVIRAL",
+      "creator": "Staryuuki",
+      "duration": 22177.0,
+      "views": 80877,
+      "published": "2026-12-09T00:46:45Z",
+      "rights": "unspecified",
+      "anchors": [
+        11061.0,
+        13322.0,
+        17406.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1423,6 +1452,121 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2956030634": {
+      "key": "twitch-vod:2956030634",
+      "url": "https://www.twitch.tv/videos/2956030634",
+      "platform": "twitch-vod",
+      "title": "🦃🦅 BIRD COLLECTOR . 🦅🦃 🗨️Yapping -> 🌴GTA VI",
+      "creator": "hanner",
+      "duration": 34280.0,
+      "views": 39386,
+      "published": "2026-12-11T22:23:54Z",
+      "rights": "unspecified",
+      "anchors": [
+        30256.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956142352": {
+      "key": "twitch-vod:2956142352",
+      "url": "https://www.twitch.tv/videos/2956142352",
+      "platform": "twitch-vod",
+      "title": "🌴 GTA 6: VICIO POTENTE 🌴 + 💥 SORTEO DE LAPTOP GAMING 💥 + 💖 ASMR NOCHE DE PAZ 💖 !SORTEO !ESTRELLAS !CLIPVIRAL",
+      "creator": "Staryuuki",
+      "duration": 21767.0,
+      "views": 78512,
+      "published": "2026-12-12T00:36:16Z",
+      "rights": "unspecified",
+      "anchors": [
+        11049.0,
+        14759.0,
+        13707.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956248537": {
+      "key": "twitch-vod:2956248537",
+      "url": "https://www.twitch.tv/videos/2956248537",
+      "platform": "twitch-vod",
+      "title": "CATCHING UP ON GAME AWARDS | DAY 7 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
+      "creator": "AdrianaChechik_",
+      "duration": 13140.0,
+      "views": 60773,
+      "published": "2026-12-12T02:39:12Z",
+      "rights": "unspecified",
+      "anchors": [
+        12558.0,
+        12888.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956347495": {
+      "key": "twitch-vod:2956347495",
+      "url": "https://www.twitch.tv/videos/2956347495",
+      "platform": "twitch-vod",
+      "title": "ルシアマッチョ化計画",
+      "creator": "stylishnoob4",
+      "duration": 38184.0,
+      "views": 381792,
+      "published": "2026-12-12T04:56:51Z",
+      "rights": "unspecified",
+      "anchors": [
+        14954.0,
+        25160.0,
+        24405.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956349937": {
+      "key": "twitch-vod:2956349937",
+      "url": "https://www.twitch.tv/videos/2956349937",
+      "platform": "twitch-vod",
+      "title": "GRAND THEFT AUTO 6: FIRST TIME PLAYTHROUGH PART 22!!! (PRESIDENT EASTER EGG PART 1 + MORE!!!)",
+      "creator": "twaimzzz",
+      "duration": 9505.0,
+      "views": 11913,
+      "published": "2026-12-12T05:00:39Z",
+      "rights": "unspecified",
+      "anchors": [
+        4744.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956680886": {
+      "key": "twitch-vod:2956680886",
+      "url": "https://www.twitch.tv/videos/2956680886",
+      "platform": "twitch-vod",
+      "title": "GTA VI [Part 8] - unmuted vod on the !vods channel",
+      "creator": "vei",
+      "duration": 11312.0,
+      "views": 41719,
+      "published": "2026-12-12T15:25:13Z",
+      "rights": "unspecified",
+      "anchors": [
+        9690.0,
+        11194.0,
+        10924.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "youtube:MqFGfn22BmY": {
       "key": "youtube:MqFGfn22BmY",
       "url": "https://www.youtube.com/watch?v=MqFGfn22BmY",
@@ -1464,38 +1608,6 @@
       "duration": 104381.0,
       "views": 1858532,
       "published": "2026-11-22T06:42:11Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:SctVkyVR2IA": {
-      "key": "youtube:SctVkyVR2IA",
-      "url": "https://www.youtube.com/watch?v=SctVkyVR2IA",
-      "platform": "youtube",
-      "title": "Modders Aren't Waiting for GTA 6's Missing .EXE",
-      "creator": "Undocumented Behavior",
-      "duration": 632.0,
-      "views": 452178,
-      "published": "2026-11-21T12:35:49Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:dMfN68hBoc8": {
-      "key": "youtube:dMfN68hBoc8",
-      "url": "https://www.youtube.com/watch?v=dMfN68hBoc8",
-      "platform": "youtube",
-      "title": "TOP 250 WTF & Funny Moments In GTA 6",
-      "creator": "Red Arcade",
-      "duration": 3014.0,
-      "views": 1723138,
-      "published": "2026-11-21T15:33:25Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -1545,26 +1657,6 @@
     },
     {
       "span": {
-        "source": "youtube:SctVkyVR2IA",
-        "start": 229.96,
-        "end": 524.96
-      },
-      "theme": "podcast",
-      "story": "A chronological breakdown of modders attempting to run GTA VI assets on PC without the missing .exe, detailing the creation of open-source emulators like ScarlettX and Leonida, analyzing code commits, and examining the challenges of unencrypted asset files versus encrypted archive indexes.",
-      "score": 94.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2936967569",
-        "start": 7806.307,
-        "end": 8145.64
-      },
-      "theme": "chase",
-      "story": "Lucia and Jason attempt to evade a high-level police pursuit through the streets of Vice City, shooting at police cars from the car roof, navigating heavy traffic, executing a major drawbridge jump, and regrouping at a parking garage.",
-      "score": 95.0
-    },
-    {
-      "span": {
         "source": "youtube:MqFGfn22BmY",
         "start": 180.0,
         "end": 490
@@ -1605,13 +1697,13 @@
     },
     {
       "span": {
-        "source": "youtube:SctVkyVR2IA",
-        "start": 58.44,
-        "end": 318.44
+        "source": "youtube:izXcd-bU72k",
+        "start": 14745.44,
+        "end": 15050.51
       },
       "theme": "discovery",
-      "story": "An analysis of the GitHub activity following the GTA VI leak, tracking the rapid emergence of emulator projects, the realization that Xbox Series X games use standard x86-64 executables, and the realization that 16 support files were missing.",
-      "score": 88.0
+      "story": "Lucia explores the beach, gets into multiple fist fights with NPCs, calls a taxi that refuses to skip travel due to a crime, and eventually takes a boat ride through the swamp.",
+      "score": 85.0
     },
     {
       "span": {
@@ -1625,16 +1717,6 @@
     },
     {
       "span": {
-        "source": "youtube:izXcd-bU72k",
-        "start": 14745.44,
-        "end": 15050.51
-      },
-      "theme": "discovery",
-      "story": "Lucia explores the beach, gets into multiple fist fights with NPCs, calls a taxi that refuses to skip travel due to a crime, and eventually takes a boat ride through the swamp.",
-      "score": 85.0
-    },
-    {
-      "span": {
         "source": "twitch-vod:2952981224",
         "start": 8952.85,
         "end": 9212.85
@@ -1642,16 +1724,6 @@
       "theme": "discovery",
       "story": "The player explores nighttime convenience store locations, orders a rideshare across the map to Mariana County, climbs a radio tower, and activates a power switch in a control room.",
       "score": 92.0
-    },
-    {
-      "span": {
-        "source": "youtube:dMfN68hBoc8",
-        "start": 2190.02,
-        "end": 2503.02
-      },
-      "theme": "comedy",
-      "story": "A collection of chaotic open-world interactions, including vehicle thefts, animal attacks, and hilarious physics glitches.",
-      "score": 85.0
     },
     {
       "span": {
@@ -1742,6 +1814,16 @@
       "theme": "mission",
       "story": "Lucia meets Kordell at a gym, gets into a car together, drives through the streets of Vice City while discussing contacts, and arrives at the warehouse.",
       "score": 91.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956248537",
+        "start": 12413.0,
+        "end": 12678.0
+      },
+      "theme": "mission",
+      "story": "Lucia transports a caged chimp named Clive on a forklift to a dock meeting spot with Jeremy, leading to an amusing rescue interaction and a chaotic escape.",
+      "score": 90.0
     },
     {
       "span": {
@@ -1885,13 +1967,83 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2935805716",
-        "start": 126.0,
-        "end": 420.0
+        "source": "twitch-vod:2956349937",
+        "start": 4601.0,
+        "end": 4869.0
       },
       "theme": "mission",
-      "story": "Jason and Lucia drive through Vice City, stop at a gas station, and explore the interior store and backrooms.",
+      "story": "Jason infiltrates the Transport Security Services building disguised as a food delivery courier. After finding the initial reception desk computer ineffective, he heads to the second-floor offices to access employee workstations. Confronted by angry staff members, Jason engages in a physical fight, triggering alarms and pressure from incoming police before retreating through the office spaces.",
       "score": 88.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 14809.0,
+        "end": 15074.0
+      },
+      "theme": "mission",
+      "story": "The sequence follows the character inside the nightclub setting where various interactions and dance performances occur, followed by dialogue and movement through the rooms.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956030634",
+        "start": 30111.0,
+        "end": 30371.0
+      },
+      "theme": "chase",
+      "story": "Jason competes in a dirt bike race at the Thrillbilly Mud Club track, navigating jumps, crashing, and recovering while interacting with other racers.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2952391742",
+        "start": 18322.0,
+        "end": 18587.0
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia navigate a mansion pool area during a film shoot, leading to a fight, investigating an office with a camera, and initiating a safe heist before fleeing.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2953382294",
+        "start": 13177.0,
+        "end": 13437.0
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia navigate the Jack of Hearts strip club, throwing cash, meeting with associates Dre Quan and Boobie, and managing phone notifications.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 25015.0,
+        "end": 25275.0
+      },
+      "theme": "party",
+      "story": "Jason and Lucia arrive at the Jack of Hearts nightclub, enter the venue, navigate through the dance floor to meet with the club security and staff, interact with dancers, throw money onto the stage, and converse with management.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 27620.813,
+        "end": 27885.48
+      },
+      "theme": "mission",
+      "story": "Jason drives through Vice City, arrives at the Jack of Hearts club, enters and navigates the interior to meet characters upstairs, initiating a discussion on music recording and missions.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 14616.0,
+        "end": 14879.0
+      },
+      "theme": "driving",
+      "story": "The player discovers her car is missing, checks her phone apps and map for vehicle recovery, drives the pink Tulip across the highway, and reacts to traffic while navigating toward downtown Vice City.",
+      "score": 85.0
     },
     {
       "span": {
@@ -1952,6 +2104,16 @@
       "theme": "mission",
       "story": "The player explores the nightclub interior during the 'Adventures in Babysitting' mission, interacting with club patrons, ordering drinks at the bar, and observing partygoers.",
       "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 9545.0,
+        "end": 9805.0
+      },
+      "theme": "driving",
+      "story": "The player navigates the green sports car through busy Vice City traffic, discussing character dynamics with Lucia, checking map coordinates, dealing with vehicle damage and repair costs via phone app, and experiencing erratic city driving events.",
+      "score": 80.0
     },
     {
       "span": {
