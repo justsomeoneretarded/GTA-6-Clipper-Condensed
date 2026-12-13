@@ -103,21 +103,6 @@
   ],
   "rejected": [
     {
-      "id": "6840038aed351cd50c99",
-      "date": "2026-11-29T03:18:50Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V modded footage rather than authentic Grand Theft Auto VI gameplay."
-    },
-    {
-      "id": "85c6780bacfcc656a55d",
-      "date": "2026-11-29T19:44:29Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage uses Grand Theft Auto V mods and custom roleplay elements instead of genuine Grand Theft Auto VI game assets or official material."
-    },
-    {
-      "id": "c67a0c91d3fb422a5a8e",
-      "date": "2026-11-29T19:53:51Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video features modded Grand Theft Auto V gameplay rather than genuine Grand Theft Auto VI content, violating the scope requirements."
-    },
-    {
       "id": "d86d779eb4a8056fd42b",
       "date": "2026-11-30T02:21:16Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V roleplay/mods instead of genuine GTA VI gameplay."
@@ -156,6 +141,11 @@
       "id": "81181a339a3f3439784e",
       "date": "2026-12-11T08:38:09Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains unofficial modded or fan-made footage mimicking GTA VI rather than authentic source material from the game."
+    },
+    {
+      "id": "92d6bbde938e7c3a6d14",
+      "date": "2026-12-13T22:01:21Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video consists of unverified modded/roleplay content rather than official Grand Theft Auto VI gameplay."
     }
   ]
 }
