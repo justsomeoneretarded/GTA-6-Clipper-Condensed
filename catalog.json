@@ -1,47 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T03:22:50Z",
+  "generated_at": "2026-12-16T22:40:30Z",
   "scanned": {
-    "e440559df3cd45cf54a6": "2026-12-06T14:34:21Z",
-    "867558eb60df6dcd9c97": "2026-12-06T14:34:21Z",
-    "40eb3219b170b34dffc2": "2026-12-06T14:34:21Z",
-    "53a313fef1b5d1b4dd4f": "2026-12-06T14:34:35Z",
-    "16b36736c7acf80c3779": "2026-12-06T14:34:35Z",
-    "e9fd9881b9ab068c05e6": "2026-12-06T14:34:35Z",
-    "4b789558fed30bfa853f": "2026-12-06T14:35:24Z",
-    "24a6f059181fba62c4de": "2026-12-06T14:35:39Z",
-    "62a0cae3e564e6b6fd7b": "2026-12-06T14:35:39Z",
-    "393155f52f16296b625f": "2026-12-06T14:35:39Z",
-    "31f0ba31e354c23822cb": "2026-12-06T14:36:05Z",
-    "a86b053292d01a888f23": "2026-12-06T14:36:05Z",
-    "f1da8b7913478234f4ce": "2026-12-06T14:36:05Z",
-    "dde06866892ce6cdbe94": "2026-12-06T14:36:33Z",
-    "5b4c056744b4827d6620": "2026-12-06T14:37:05Z",
-    "efe027a204e5ac5864db": "2026-12-06T14:37:05Z",
-    "899a99451eb887a06570": "2026-12-06T14:37:05Z",
-    "c860f45fdbbf0e84f00a": "2026-12-06T14:37:31Z",
-    "71adf0d4694615c628db": "2026-12-06T14:37:31Z",
-    "e72946454bc03d2ab884": "2026-12-06T14:37:31Z",
-    "f7749c14e85ade26e66f": "2026-12-06T14:38:00Z",
-    "f6d822df32ed65d11a5e": "2026-12-06T14:38:23Z",
-    "4bdcfc806b6a5fe0ad48": "2026-12-06T14:38:23Z",
-    "68d586228217676f8055": "2026-12-06T14:38:23Z",
-    "07d6d606c7b43a94904a": "2026-12-06T14:38:35Z",
-    "91dd266c90912fb6e1af": "2026-12-06T14:38:35Z",
-    "59033437b9e7888e93b6": "2026-12-06T14:38:35Z",
-    "051a6d2dfa34733bb184": "2026-12-06T14:39:02Z",
-    "76808efc05816dc6c671": "2026-12-06T14:39:33Z",
-    "5ab158432252fba448a8": "2026-12-06T14:39:33Z",
-    "31a1e84ae50f73e3d1bf": "2026-12-06T14:39:33Z",
-    "c887ce0dbbb301f660c2": "2026-12-06T14:39:57Z",
-    "d2798f1b8f1d8d772e28": "2026-12-06T14:39:57Z",
-    "9276115e8e066794092d": "2026-12-06T14:39:57Z",
-    "7154f2d5ba3618e58c2e": "2026-12-06T14:40:51Z",
-    "f5255e3c2a008f9d796f": "2026-12-06T14:41:03Z",
-    "baeb0f04f14ddd994ad1": "2026-12-06T14:41:55Z",
-    "5ccb2a81a4271e6bc719": "2026-12-06T14:42:19Z",
-    "dbe76f905f6f06a50aad": "2026-12-06T14:42:50Z",
-    "e38afe4ae2d4ff13f778": "2026-12-06T14:43:41Z",
     "a1b8f7ade6477f104f14": "2026-12-06T23:30:17Z",
     "bb5ad3f6d456effedd48": "2026-12-06T23:30:17Z",
     "edba8bd26a2878438482": "2026-12-06T23:30:17Z",
@@ -482,38 +442,39 @@
     "e1c59be3b915a55b8794": "2026-12-16T01:36:58Z",
     "fecb4b5e58b2d4681967": "2026-12-16T01:36:58Z",
     "d31446855f6c4b773e0d": "2026-12-16T01:38:04Z",
-    "5a187d01fced9b7132fd": "2026-12-06T03:54:01Z",
-    "cbf59a7494bd23e8e826": "2026-12-06T03:54:48Z",
-    "cdbe89a6cf1ab4ebed77": "2026-12-06T03:55:42Z",
-    "083944214ecd58901082": "2026-12-06T03:56:42Z",
-    "458c2114e368419299d2": "2026-12-06T03:57:38Z",
-    "8ece33e05325b64c4258": "2026-12-06T03:58:36Z",
-    "35d78dac8f2b365a7224": "2026-12-06T03:59:18Z",
-    "a3527c6013136560b769": "2026-12-06T04:00:22Z",
-    "5bebf700b422aac221ea": "2026-12-06T04:02:48Z",
-    "fb2fdb0bff2d40034ed6": "2026-12-06T04:04:59Z",
-    "47030caa42158bc26207": "2026-12-06T04:05:55Z",
-    "1ce8df8f2a4ced9d9439": "2026-12-06T04:07:01Z",
-    "88d186e0c599fcced1fe": "2026-12-06T04:08:25Z",
-    "7939bc7b884ff88cca5d": "2026-12-06T04:09:37Z",
-    "3336963d6cbed1d9211a": "2026-12-06T04:10:35Z",
-    "5c19c548fdb88a6a1aad": "2026-12-06T04:11:56Z",
-    "8fd92f5c9066e053c3e6": "2026-12-06T21:29:19Z",
-    "dd4b88eb045c3f1b5edd": "2026-12-06T21:30:59Z",
-    "801600fbcd760cb7c2c3": "2026-12-06T21:31:39Z",
-    "7b91d1a9b3de30041b1f": "2026-12-06T21:34:09Z",
-    "fdb44853fbbb3bf5223a": "2026-12-06T21:35:45Z",
-    "a60828ca7feafd8f4dfa": "2026-12-06T21:36:59Z",
-    "a397ff5dac9b58cb07c7": "2026-12-06T21:38:25Z",
-    "4eb7b165e1002120a70b": "2026-12-06T21:42:27Z",
-    "97853ad67305334a7483": "2026-12-06T21:43:51Z",
-    "569c897b7f6e52a8af48": "2026-12-06T21:45:35Z",
-    "c9000f13d581568c9e20": "2026-12-06T21:47:20Z",
-    "f8aa61422b46c6eaff3d": "2026-12-06T21:48:16Z",
-    "0874366b1cb746602cd4": "2026-12-06T21:49:56Z",
-    "e642dae89408e0d5557b": "2026-12-06T21:51:54Z",
-    "d058bf9ffb468e28d6f5": "2026-12-06T21:52:53Z",
-    "23ce2d340f395d9436a7": "2026-12-06T21:53:47Z",
+    "275495743256471891bd": "2026-12-16T16:11:15Z",
+    "f603162fa3fe8810c702": "2026-12-16T16:11:15Z",
+    "372be0fa6b447700b50b": "2026-12-16T16:11:15Z",
+    "6c8d8c459fcf60909b38": "2026-12-16T16:12:22Z",
+    "c530d235a6108164cf34": "2026-12-16T16:12:22Z",
+    "d90e6ccb1bd79699e4b2": "2026-12-16T16:12:22Z",
+    "7d6fd22a7ebeffce8f60": "2026-12-16T16:13:11Z",
+    "89a73cf5a292f62dfbd4": "2026-12-16T16:13:42Z",
+    "18421a09a4eec569b841": "2026-12-16T16:13:42Z",
+    "61526a28f3431eb95c93": "2026-12-16T16:13:42Z",
+    "4c496da14bfe131d611e": "2026-12-16T16:14:13Z",
+    "d13d9294d9e156176d3f": "2026-12-16T16:14:13Z",
+    "fad883a2d89b2f590662": "2026-12-16T16:14:13Z",
+    "67f76925bfe7a83d4ae8": "2026-12-16T16:14:43Z",
+    "36e750668b019bd3eb87": "2026-12-16T16:15:04Z",
+    "a0f86ac300b348d67755": "2026-12-16T16:15:04Z",
+    "9ae7bfa631ab686e43f2": "2026-12-16T16:15:04Z",
+    "23c90fb30fbf20a2a64c": "2026-12-16T16:15:30Z",
+    "b4fd80eb75d72bf5a61f": "2026-12-16T16:15:30Z",
+    "c8a4610ba72ed7af4567": "2026-12-16T16:15:30Z",
+    "526277943e58ca53ecfa": "2026-12-16T16:16:19Z",
+    "cdcc7a1b51f854f115f3": "2026-12-16T16:16:52Z",
+    "b294e659d87e19334ad8": "2026-12-16T16:16:52Z",
+    "67e6bbc0af6cb4b69800": "2026-12-16T16:16:52Z",
+    "b4fd7a5d69a70354c2a0": "2026-12-16T16:17:20Z",
+    "95655b7887025a572d2a": "2026-12-16T16:17:20Z",
+    "194584ea13f68a96ba40": "2026-12-16T16:17:20Z",
+    "3466b2d5888c9ce9a4c1": "2026-12-16T16:18:21Z",
+    "58d595f6786ae5db1d9c": "2026-12-16T16:18:55Z",
+    "5eb271dc66cb69b84841": "2026-12-16T16:18:55Z",
+    "ce732a67ea2696be9559": "2026-12-16T16:18:55Z",
+    "24d1a412d905f931b5f8": "2026-12-16T16:19:23Z",
+    "655bb3f3191f8f0fb821": "2026-12-16T16:20:03Z",
     "98be6a5e4ab724755ba0": "2026-12-07T02:43:55Z",
     "6331f82522b6c0259a00": "2026-12-07T02:47:10Z",
     "e2747fe41513abb21867": "2026-12-07T02:48:48Z",
@@ -689,27 +650,25 @@
     "9f8906df8f78b4cc0524": "2026-12-16T03:18:13Z",
     "51efebff3aa863dcb2c1": "2026-12-16T03:20:05Z",
     "5d18e7b3ec8d46685de3": "2026-12-16T03:21:55Z",
-    "135b4d9f6ae1b31abb22": "2026-12-16T03:22:50Z"
+    "135b4d9f6ae1b31abb22": "2026-12-16T03:22:50Z",
+    "4b721abb6281086cf61e": "2026-12-16T22:19:06Z",
+    "f71f627e665faffdccd6": "2026-12-16T22:20:32Z",
+    "cfcf58a778b7faac51e7": "2026-12-16T22:22:45Z",
+    "552605f51dc593c9a0b5": "2026-12-16T22:24:48Z",
+    "f0fc20e77bbf78e73d52": "2026-12-16T22:26:53Z",
+    "246e9971a468adb476a2": "2026-12-16T22:29:03Z",
+    "8c32eb5f12ea9e66d390": "2026-12-16T22:30:08Z",
+    "d0bf9b1ae015d63e5ff3": "2026-12-16T22:30:59Z",
+    "515915ae63b35ea6faca": "2026-12-16T22:31:46Z",
+    "c168615a74987bccd14e": "2026-12-16T22:32:36Z",
+    "1329efdfb067e9409d1a": "2026-12-16T22:33:37Z",
+    "7a4852fc860be7f6920d": "2026-12-16T22:34:42Z",
+    "462c05005f3d2333e8f4": "2026-12-16T22:36:40Z",
+    "ef27e11e9b85c309867a": "2026-12-16T22:38:32Z",
+    "7bd2d06b8dc0d54f7447": "2026-12-16T22:39:30Z",
+    "65ea732a5531d7280cef": "2026-12-16T22:40:30Z"
   },
   "sources": {
-    "twitch-vod:2940385615": {
-      "key": "twitch-vod:2940385615",
-      "url": "https://www.twitch.tv/videos/2940385615",
-      "platform": "twitch-vod",
-      "title": "Погружение в GTA 6🤩🌴| 60 FPS - PS 5 PRO | !Тг 🌄",
-      "creator": "LRU_ROSE",
-      "duration": 23743.0,
-      "views": 152551,
-      "published": "2026-11-25T15:13:43Z",
-      "rights": "unspecified",
-      "anchors": [
-        11850.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2940864084": {
       "key": "twitch-vod:2940864084",
       "url": "https://www.twitch.tv/videos/2940864084",
@@ -1039,25 +998,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2952391742": {
-      "key": "twitch-vod:2952391742",
-      "url": "https://www.twitch.tv/videos/2952391742",
-      "platform": "twitch-vod",
-      "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
-      "creator": "Emiru",
-      "duration": 19500.0,
-      "views": 514582,
-      "published": "2026-12-07T23:09:06Z",
-      "rights": "unspecified",
-      "anchors": [
-        18467.0,
-        18571.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2952981224": {
       "key": "twitch-vod:2952981224",
       "url": "https://www.twitch.tv/videos/2952981224",
@@ -1116,26 +1056,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2953382294": {
-      "key": "twitch-vod:2953382294",
-      "url": "https://www.twitch.tv/videos/2953382294",
-      "platform": "twitch-vod",
-      "title": "🌴 COSPLAY DE LUCIA DE GTA 6 🌴 + ⭐ UNBOXING DE LA LAPTOP GAMING ⭐ + 💥 SORTEO DE LAPTOP GAMING 💥 !SORTEO !ESTRELLAS !CLIPVIRAL",
-      "creator": "Staryuuki",
-      "duration": 22177.0,
-      "views": 80877,
-      "published": "2026-12-09T00:46:45Z",
-      "rights": "unspecified",
-      "anchors": [
-        11061.0,
-        13322.0,
-        17406.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2953518313": {
       "key": "twitch-vod:2953518313",
       "url": "https://www.twitch.tv/videos/2953518313",
@@ -1147,6 +1067,24 @@
       "published": "2026-12-09T03:35:12Z",
       "rights": "unspecified",
       "anchors": [],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2954185626": {
+      "key": "twitch-vod:2954185626",
+      "url": "https://www.twitch.tv/videos/2954185626",
+      "platform": "twitch-vod",
+      "title": "9 dec, ATTACHINGBOY SUR GTA 6",
+      "creator": "attachingboy",
+      "duration": 10646.0,
+      "views": 26245,
+      "published": "2026-12-09T22:27:00Z",
+      "rights": "unspecified",
+      "anchors": [
+        6990.0
+      ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1609,6 +1547,64 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2959500435": {
+      "key": "twitch-vod:2959500435",
+      "url": "https://www.twitch.tv/videos/2959500435",
+      "platform": "twitch-vod",
+      "title": "REACTION, GTA VI STORY",
+      "creator": "SCHRADIN",
+      "duration": 28262.0,
+      "views": 111517,
+      "published": "2026-12-15T15:30:56Z",
+      "rights": "unspecified",
+      "anchors": [
+        24001.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2959628773": {
+      "key": "twitch-vod:2959628773",
+      "url": "https://www.twitch.tv/videos/2959628773",
+      "platform": "twitch-vod",
+      "title": "I AM HOME :D ❄️⛄ HANGING -> REACTS -> SILVER PALACE -> GTA VI -> POE2 ❄️⛄ VARIETY GAMER HOLY MOLY ❄️⛄ IT'S ALMOST CHRISTMAS ❄️⛄ @EMIRU247",
+      "creator": "Emiru",
+      "duration": 31371.0,
+      "views": 961554,
+      "published": "2026-12-15T18:21:14Z",
+      "rights": "unspecified",
+      "anchors": [
+        16739.0,
+        19813.0,
+        21811.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2959823737": {
+      "key": "twitch-vod:2959823737",
+      "url": "https://www.twitch.tv/videos/2959823737",
+      "platform": "twitch-vod",
+      "title": "Obtaining the best 10 cars to register in GTA 6",
+      "creator": "DarkViperAU",
+      "duration": 16962.0,
+      "views": 27264,
+      "published": "2026-12-15T22:21:28Z",
+      "rights": "unspecified",
+      "anchors": [
+        13302.0,
+        15689.0,
+        6502.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [],
@@ -1752,16 +1748,6 @@
       },
       "theme": "mission",
       "story": "Lucia and Jason encounter police in an apartment building elevator, leading to a tense exchange, an unexpected shootout in the lobby, a frantic escape, and a fatal rooftop jump.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2940385615",
-        "start": 11705.0,
-        "end": 12040.0
-      },
-      "theme": "mission",
-      "story": "Lucia and Jason navigate a luxury party in Vice City, dance together, escape a private room after being caught by security, and eventually make a dramatic escape by jumping into a pool.",
       "score": 92.0
     },
     {
@@ -1946,6 +1932,16 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2959500435",
+        "start": 23856.0,
+        "end": 24206.0
+      },
+      "theme": "mission",
+      "story": "The player navigates night time highway driving, switches to a cutscene involving an interrogation at a construction site pool with an excavator, and executes a mission sequence.",
+      "score": 88.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2959456642",
         "start": 16969.0,
         "end": 17299.0
@@ -1983,6 +1979,46 @@
       "theme": "mission",
       "story": "Jason infiltrates the Transport Security Services building disguised as a food delivery courier. After finding the initial reception desk computer ineffective, he heads to the second-floor offices to access employee workstations. Confronted by angry staff members, Jason engages in a physical fight, triggering alarms and pressure from incoming police before retreating through the office spaces.",
       "score": 88.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2959628773",
+        "start": 16594.0,
+        "end": 16859.0
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia enter a convenience store in Vice City where they explore the backrooms, find collectible cards, interact with store employees and animals, and manage finances before heading back out.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2959823737",
+        "start": 13157.0,
+        "end": 13417.0
+      },
+      "theme": "mission",
+      "story": "The player character Lucia navigates around the Gelhorn Raceway paddock, calls Jason for assistance, explores the garage areas, interacts with race organizers, and encounters combat and chaos.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2954185626",
+        "start": 6845.0,
+        "end": 7105.0
+      },
+      "theme": "mission",
+      "story": "The player undergoes Chapter 3: Le Chainon Manquant, managing the interrogation of Monty using a crane over a pool, failing repeatedly when Monty dies before giving info.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2959628773",
+        "start": 19668.0,
+        "end": 19978.0
+      },
+      "theme": "mission",
+      "story": "Lucia and Jason walk through the hallways of a hotel in Vice City, guided by an NPC named Valentina to their new luxury suite, room 701, where they explore the rooms, admire the ocean view from the balcony, and test out the wardrobe.",
+      "score": 85.0
     },
     {
       "span": {
@@ -2122,46 +2158,6 @@
       },
       "theme": "chase",
       "story": "Jason competes in a dirt bike race at the Thrillbilly Mud Club track, navigating jumps, crashing, and recovering while interacting with other racers.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2952391742",
-        "start": 18322.0,
-        "end": 18587.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia navigate a mansion pool area during a film shoot, leading to a fight, investigating an office with a camera, and initiating a safe heist before fleeing.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2953382294",
-        "start": 13177.0,
-        "end": 13437.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia navigate the Jack of Hearts strip club, throwing cash, meeting with associates Dre Quan and Boobie, and managing phone notifications.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2956347495",
-        "start": 25015.0,
-        "end": 25275.0
-      },
-      "theme": "party",
-      "story": "Jason and Lucia arrive at the Jack of Hearts nightclub, enter the venue, navigate through the dance floor to meet with the club security and staff, interact with dancers, throw money onto the stage, and converse with management.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2956347495",
-        "start": 27620.813,
-        "end": 27885.48
-      },
-      "theme": "mission",
-      "story": "Jason drives through Vice City, arrives at the Jack of Hearts club, enters and navigates the interior to meet characters upstairs, initiating a discussion on music recording and missions.",
       "score": 85.0
     }
   ]
