@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T16:05:22Z",
+  "generated_at": "2026-12-18T23:56:32Z",
   "scanned": {
     "bc8abf166ee84392d361": "2026-12-09T02:48:55Z",
     "bd0518c7a913a3daad37": "2026-12-09T02:48:55Z",
@@ -534,6 +534,47 @@
     "ce54559b9b94800232c7": "2026-12-18T11:36:41Z",
     "737691b198f12a9b2f9d": "2026-12-18T11:36:51Z",
     "81919365c7261792605a": "2026-12-18T11:37:21Z",
+    "e933db83a363c3cafaeb": "2026-12-18T21:15:41Z",
+    "39fb51c950ad83be0fd7": "2026-12-18T21:15:41Z",
+    "319d54abbc88a015e953": "2026-12-18T21:15:41Z",
+    "e931a30ba4acb6aa1449": "2026-12-18T21:16:13Z",
+    "c0984387ad5406ddc81a": "2026-12-18T21:16:13Z",
+    "14249ea40c5734e20fb9": "2026-12-18T21:16:13Z",
+    "9987caf34fd5790dbbf8": "2026-12-18T21:17:17Z",
+    "657fc93502c65477b9e8": "2026-12-18T21:17:38Z",
+    "30daab30ab1499d504b5": "2026-12-18T21:17:38Z",
+    "4029e9c60b4db42e58dc": "2026-12-18T21:17:38Z",
+    "705cbaddc923ad6c84b1": "2026-12-18T21:18:08Z",
+    "4a13bf6b1560558cee31": "2026-12-18T21:18:08Z",
+    "4a586ae95f5a9267d78d": "2026-12-18T21:18:08Z",
+    "5033bdebe390fc71d4af": "2026-12-18T21:18:41Z",
+    "c8beb0a39e225683ec89": "2026-12-18T21:19:13Z",
+    "0ce680b74a95739a6099": "2026-12-18T21:19:13Z",
+    "508b20ca9e5c33a09a84": "2026-12-18T21:19:13Z",
+    "756d136e3f1901aafe7c": "2026-12-18T21:20:01Z",
+    "7c13f45df3dd39c0d470": "2026-12-18T21:20:01Z",
+    "87e5562c8973a0f602fa": "2026-12-18T21:20:01Z",
+    "73fe3d4cc4ff27413f0b": "2026-12-18T21:21:05Z",
+    "6af4ebffd236e1ef67cd": "2026-12-18T21:21:47Z",
+    "b6087a4322f8ff968799": "2026-12-18T21:21:47Z",
+    "3d481aad27acb33dbd10": "2026-12-18T21:21:47Z",
+    "d5556a30653071cdc60c": "2026-12-18T21:22:20Z",
+    "387acb5fa01e1f044fea": "2026-12-18T21:22:20Z",
+    "2aa971d981e099aaa6ad": "2026-12-18T21:22:20Z",
+    "507e6d1b716f69626fdd": "2026-12-18T21:22:39Z",
+    "601be61218e9422556f9": "2026-12-18T21:23:03Z",
+    "719b145be9a4106d55d6": "2026-12-18T21:23:03Z",
+    "6cda6e3f22216fdd43d4": "2026-12-18T21:23:03Z",
+    "34e3a201cc943e7fa328": "2026-12-18T21:23:53Z",
+    "23c86a7644729fdc2dc5": "2026-12-18T21:23:53Z",
+    "652b41afc42ce1ee8e6d": "2026-12-18T21:23:53Z",
+    "66bb5b8abb28d072ede6": "2026-12-18T21:24:24Z",
+    "6a97fecf79eb58e723c3": "2026-12-18T21:24:56Z",
+    "c98913df6df822f5a28a": "2026-12-18T21:24:56Z",
+    "f1343757794586c05230": "2026-12-18T21:25:20Z",
+    "060bb9f5c9ba92b9fa97": "2026-12-18T21:25:40Z",
+    "d1ffb8565b06ac7bed5c": "2026-12-18T21:26:12Z",
+    "58133cb20de6478a59d2": "2026-12-18T21:27:22Z",
     "972596f0dc362dc7e88d": "2026-12-09T11:47:38Z",
     "858665367abab5f83a1b": "2026-12-09T11:48:48Z",
     "388e33a3e91d371d16d0": "2026-12-09T11:50:03Z",
@@ -734,25 +775,25 @@
     "360f70abc1383a1ec8e5": "2026-12-18T15:59:29Z",
     "381d39844ded86d9c474": "2026-12-18T16:01:12Z",
     "f6367024b10ef9a1b58f": "2026-12-18T16:03:02Z",
-    "0bbf75a65c4af95e5efb": "2026-12-18T16:03:57Z"
+    "0bbf75a65c4af95e5efb": "2026-12-18T16:03:57Z",
+    "35caf0661fe1be40ab3e": "2026-12-18T23:38:27Z",
+    "a97cd3a5e83fcf8eb099": "2026-12-18T23:39:25Z",
+    "90afbba0afe80f9dcb16": "2026-12-18T23:41:16Z",
+    "37de0e0589c234d4ebe0": "2026-12-18T23:42:03Z",
+    "cb91cdb8b0fb59c0bc4c": "2026-12-18T23:42:34Z",
+    "a752e131ad0b19dc6bff": "2026-12-18T23:43:31Z",
+    "d7422f9682446fee5f51": "2026-12-18T23:44:17Z",
+    "e2598b42a45af559f105": "2026-12-18T23:45:16Z",
+    "1f0d8f207c2ff8d7c82a": "2026-12-18T23:47:09Z",
+    "74da420c7b6dbc36e37e": "2026-12-18T23:48:00Z",
+    "30490a9d7160c5e2bade": "2026-12-18T23:50:01Z",
+    "0153d1d0e6a87f2314b8": "2026-12-18T23:50:51Z",
+    "b5e61d02a10fd8cff6b0": "2026-12-18T23:52:48Z",
+    "32c76f74deb793ce1005": "2026-12-18T23:53:46Z",
+    "a757aab455fcb20f59a6": "2026-12-18T23:54:40Z",
+    "fc7e0324968a308d9abd": "2026-12-18T23:56:32Z"
   },
   "sources": {
-    "twitch-vod:2942448177": {
-      "key": "twitch-vod:2942448177",
-      "url": "https://www.twitch.tv/videos/2942448177",
-      "platform": "twitch-vod",
-      "title": "FREAKY FRIDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉CENKSGIVING!!!!🚉BLACK FRIDAY🗽CHIRLA AND NILC🗽 !donate",
-      "creator": "HasanAbi",
-      "duration": 28033.0,
-      "views": 464128,
-      "published": "2026-11-27T18:35:28Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2943252066": {
       "key": "twitch-vod:2943252066",
       "url": "https://www.twitch.tv/videos/2943252066",
@@ -1234,7 +1275,7 @@
       "title": "[+18] ON AIR GANG - GTA VI  - VICE CITY ALL DAY -  !mbway !youtube !9miller !discord !instagram !tiktok !bones",
       "creator": "9miller_thereal1",
       "duration": 45954.0,
-      "views": 8535,
+      "views": 8574,
       "published": "2026-12-12T17:06:58Z",
       "rights": "unspecified",
       "anchors": [
@@ -1353,42 +1394,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2959194369": {
-      "key": "twitch-vod:2959194369",
-      "url": "https://www.twitch.tv/videos/2959194369",
-      "platform": "twitch-vod",
-      "title": "Grand Theft Auto VI (Part 15)",
-      "creator": "catsen",
-      "duration": 13979.0,
-      "views": 22990,
-      "published": "2026-12-15T04:00:52Z",
-      "rights": "unspecified",
-      "anchors": [
-        9702.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2959348480": {
-      "key": "twitch-vod:2959348480",
-      "url": "https://www.twitch.tv/videos/2959348480",
-      "platform": "twitch-vod",
-      "title": "STREAM TARDE 💖GTA VI💖",
-      "creator": "DanielaAzuaje_",
-      "duration": 9960.0,
-      "views": 7455,
-      "published": "2026-12-15T10:30:05Z",
-      "rights": "unspecified",
-      "anchors": [
-        4712.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2959456642": {
       "key": "twitch-vod:2959456642",
       "url": "https://www.twitch.tv/videos/2959456642",
@@ -1464,7 +1469,7 @@
       "title": "Obtaining the best 10 cars to register in GTA 6",
       "creator": "DarkViperAU",
       "duration": 16962.0,
-      "views": 27329,
+      "views": 27362,
       "published": "2026-12-15T22:21:28Z",
       "rights": "unspecified",
       "anchors": [],
@@ -1645,13 +1650,51 @@
       "title": "RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12",
       "creator": "IlloJuan",
       "duration": 32150.0,
-      "views": 847210,
+      "views": 870943,
       "published": "2026-12-17T17:02:21Z",
       "rights": "unspecified",
       "anchors": [
         25466.0,
         23282.0,
         25690.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2961546519": {
+      "key": "twitch-vod:2961546519",
+      "url": "https://www.twitch.tv/videos/2961546519",
+      "platform": "twitch-vod",
+      "title": "(lancement live a 20H30 !!!) JE NE SORS PAS DE CETTE PIÈCE TANT QUE JE N'AI PAS PLATINE GTA 6",
+      "creator": "Michou",
+      "duration": 49160.0,
+      "views": 360697,
+      "published": "2026-12-17T21:11:32Z",
+      "rights": "unspecified",
+      "anchors": [
+        7500.0,
+        18369.0,
+        7600.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2961867573": {
+      "key": "twitch-vod:2961867573",
+      "url": "https://www.twitch.tv/videos/2961867573",
+      "platform": "twitch-vod",
+      "title": "Grand Theft Auto VI (Part 16)",
+      "creator": "catsen",
+      "duration": 16857.0,
+      "views": 23838,
+      "published": "2026-12-18T04:35:36Z",
+      "rights": "unspecified",
+      "anchors": [
+        3514.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1790,16 +1833,6 @@
       },
       "theme": "mission",
       "story": "A narrative sequence following Lucia and Jason in a vehicle with passengers, escalating arguments, and a violent confrontation in the street.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2942448177",
-        "start": 13230.0,
-        "end": 13490.0
-      },
-      "theme": "mission",
-      "story": "Jason drives through Vice City, discovers an animal rights protest holding up a Leonida Animal Services truck carrying a polar bear, confronts the participants, watches them open the doors, and records a selfie while the polar bear mauls people.",
       "score": 92.0
     },
     {
@@ -2075,6 +2108,36 @@
     {
       "span": {
         "source": "twitch-vod:2961347166",
+        "start": 26335.9,
+        "end": 26595.9
+      },
+      "theme": "mission",
+      "story": "The player manages car locator messages from Randy, walks around Vice City inspecting vehicles, books a RydeMe taxi, and rides in the car while browsing social media feeds on the phone.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2961546519",
+        "start": 40454.2,
+        "end": 40714.2
+      },
+      "theme": "mission",
+      "story": "The player breaks into the Royal jewelry store, takes hostages, opens the safe with a code, and systematically smashes glass display cases to collect loot while managing alert levels and police pursuit.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2961867573",
+        "start": 11785.33,
+        "end": 12050.33
+      },
+      "theme": "mission",
+      "story": "Jason flies a helicopter over Vice City, lands and switches characters to Lucia, navigates menus on the map, and deals with random encounters in the city streets.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2961347166",
         "start": 25321.0,
         "end": 25586.0
       },
@@ -2190,26 +2253,6 @@
       },
       "theme": "mission",
       "story": "Lucia and Jason walk through the hallways of a hotel in Vice City, guided by an NPC named Valentina to their new luxury suite, room 701, where they explore the rooms, admire the ocean view from the balcony, and test out the wardrobe.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2959194369",
-        "start": 9557.0,
-        "end": 9817.0
-      },
-      "theme": "mission",
-      "story": "The player navigates through mission cutscenes, uses the in-game phone to request a vehicle, drives through the city streets, and experiences a high-speed car crash.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2959348480",
-        "start": 4567.0,
-        "end": 4867.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia navigate their apartment in the evening, interact with characters and objects, converse about sleeping arrangements, go to bed, wake up the next morning, and have coffee.",
       "score": 85.0
     }
   ]
