@@ -265,6 +265,16 @@
       "id": "3b95b10cae2e9ac59da7",
       "date": "2026-12-19T15:14:11Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses GTA V modded content rather than actual confirmed Grand Theft Auto VI gameplay, which violates the core scope requirement."
+    },
+    {
+      "id": "a93afe956da3c6ca257a",
+      "date": "2026-12-19T22:26:59Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The submitted gameplay is from Grand Theft Auto V using mods rather than Grand Theft Auto VI, failing the strict scope requirement."
+    },
+    {
+      "id": "def035a19ff3172c4a59",
+      "date": "2026-12-19T22:50:04Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The submitted edit features fan-made or modded content masquerading as Grand Theft Auto VI, which violates the core scope requirement."
     }
   ]
 }
