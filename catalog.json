@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T02:15:26Z",
+  "generated_at": "2026-12-22T16:42:56Z",
   "scanned": {
     "daee31366de8a8cf7da6": "2026-12-12T20:54:46Z",
     "1beaf2e52fd2e0ff9cb2": "2026-12-12T20:54:46Z",
@@ -611,6 +611,47 @@
     "5483f9fb267f0651f37a": "2026-12-21T23:51:52Z",
     "71ef1a7bbf6a2f4ce4c8": "2026-12-21T23:51:52Z",
     "0ee06a8fd63540e6aff4": "2026-12-21T23:52:07Z",
+    "496a6594023e1686c01e": "2026-12-22T12:51:54Z",
+    "f48842fee769358d5919": "2026-12-22T12:51:54Z",
+    "de8022e49e1171257895": "2026-12-22T12:51:54Z",
+    "37b26b120d33089eb336": "2026-12-22T12:52:18Z",
+    "1e4734e8d1abb45485c6": "2026-12-22T12:52:18Z",
+    "ad5f96576216eb93c4a0": "2026-12-22T12:52:18Z",
+    "6866136abb165983e6e8": "2026-12-22T12:52:49Z",
+    "c33f27d4c76270ce46f8": "2026-12-22T12:53:18Z",
+    "aa52303a682245c5d2c4": "2026-12-22T12:53:18Z",
+    "ba3f7edd174c22d879f5": "2026-12-22T12:53:18Z",
+    "497f063988704403e171": "2026-12-22T12:53:54Z",
+    "ab46f566780b4ade59a8": "2026-12-22T12:53:54Z",
+    "a8afa621eec72132c247": "2026-12-22T12:53:54Z",
+    "6e233fa670b34d0b579f": "2026-12-22T12:54:24Z",
+    "122115b06063cd7c021a": "2026-12-22T12:55:01Z",
+    "65f684e4f655e7d8a577": "2026-12-22T12:55:01Z",
+    "bfb3381c0533f53523e2": "2026-12-22T12:55:01Z",
+    "8cdcb5a39cf6f26f5e05": "2026-12-22T12:55:39Z",
+    "f34e177d082667d89b5e": "2026-12-22T12:55:39Z",
+    "4d5ed897b17a031809e6": "2026-12-22T12:55:39Z",
+    "4bc840a2857a7add509a": "2026-12-22T12:56:05Z",
+    "87e3b328da9177c6d4eb": "2026-12-22T12:56:39Z",
+    "0fdb918f8986ae9cb746": "2026-12-22T12:56:39Z",
+    "172e60c381c2f211ac33": "2026-12-22T12:56:39Z",
+    "fbae34fccb3e38ac8713": "2026-12-22T12:57:07Z",
+    "7706967e7fd33bf3483a": "2026-12-22T12:57:07Z",
+    "18ce9528e282d2b3907c": "2026-12-22T12:57:07Z",
+    "33b099bde80958e24bec": "2026-12-22T12:57:39Z",
+    "92be46c580c412dc51cb": "2026-12-22T12:58:32Z",
+    "3236d50d2993250b9015": "2026-12-22T12:58:32Z",
+    "273325222efeed2e313e": "2026-12-22T12:58:32Z",
+    "8f9c62b1e1f9a2a27204": "2026-12-22T12:59:22Z",
+    "d2387c95367b446237a4": "2026-12-22T12:59:22Z",
+    "a5f0c7fb43f0a73b1b09": "2026-12-22T12:59:22Z",
+    "b794720990e17e63c0e8": "2026-12-22T13:00:31Z",
+    "44c313280623bd7ba2c2": "2026-12-22T13:01:02Z",
+    "8388ca3468f8c55c8afb": "2026-12-22T13:01:02Z",
+    "add6cb0deffee644b1b8": "2026-12-22T13:01:41Z",
+    "961bfe8c075a62013b20": "2026-12-22T13:02:48Z",
+    "44c3acf89eac92e8090b": "2026-12-22T13:03:51Z",
+    "7b2f40d4ef00909e9060": "2026-12-22T13:05:01Z",
     "620923d0fa886972b3fe": "2026-12-13T06:08:33Z",
     "e897cc45563ee6b1fb02": "2026-12-13T06:09:43Z",
     "1d54b00d2227edcb0d80": "2026-12-13T06:10:51Z",
@@ -843,7 +884,23 @@
     "af84d0509254d73c1e5b": "2026-12-22T02:12:03Z",
     "768ddd1e141ce3964685": "2026-12-22T02:13:13Z",
     "3e8385ac782968d98f2a": "2026-12-22T02:14:13Z",
-    "ce5ac2bcfa31ef876b95": "2026-12-22T02:15:26Z"
+    "ce5ac2bcfa31ef876b95": "2026-12-22T02:15:26Z",
+    "6b8d8533abd667c25f04": "2026-12-22T16:13:33Z",
+    "5774ed4c71136e1d1d11": "2026-12-22T16:15:03Z",
+    "7e6291e39ad0b2677272": "2026-12-22T16:16:13Z",
+    "3cde098d572a51bf6c9e": "2026-12-22T16:17:51Z",
+    "2c94de4b9c284ac61e96": "2026-12-22T16:21:01Z",
+    "543b1e270c8716fdb3bf": "2026-12-22T16:22:56Z",
+    "f0e3ce5fd59b4a38bac8": "2026-12-22T16:26:14Z",
+    "1cd3d8809aa8bd34ef52": "2026-12-22T16:27:28Z",
+    "3b82f1c9c55ad3e9a5b0": "2026-12-22T16:30:19Z",
+    "c0ba1d1ec9ad3d6cf54a": "2026-12-22T16:32:00Z",
+    "831f4e020b06f8edf2db": "2026-12-22T16:35:18Z",
+    "af5c13f404a977d75074": "2026-12-22T16:36:50Z",
+    "dc599215e586da041c66": "2026-12-22T16:38:31Z",
+    "7c356802e7b5b53d0f14": "2026-12-22T16:40:02Z",
+    "82eef7b525dd4b68d833": "2026-12-22T16:41:29Z",
+    "0a737300e1f230624697": "2026-12-22T16:42:56Z"
   },
   "sources": {
     "twitch-vod:2947224361": {
@@ -1557,7 +1614,7 @@
       "title": "Je reste enfermé le temps que je n'ai pas PLATINE GTA VI ! (JOUR 2)",
       "creator": "Michou",
       "duration": 83980.0,
-      "views": 617074,
+      "views": 617095,
       "published": "2026-12-18T11:28:25Z",
       "rights": "unspecified",
       "anchors": [],
@@ -1618,22 +1675,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2962958627": {
-      "key": "twitch-vod:2962958627",
-      "url": "https://www.twitch.tv/videos/2962958627",
-      "platform": "twitch-vod",
-      "title": "Je reste enfermé le temps que je n'ai pas PLATINE GTA VI ! (JOUR 3)",
-      "creator": "Michou",
-      "duration": 81891.0,
-      "views": 609933,
-      "published": "2026-12-19T11:20:45Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2963055647": {
       "key": "twitch-vod:2963055647",
       "url": "https://www.twitch.tv/videos/2963055647",
@@ -1667,57 +1708,6 @@
       "anchors": [
         10659.0
       ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2963401484": {
-      "key": "twitch-vod:2963401484",
-      "url": "https://www.twitch.tv/videos/2963401484",
-      "platform": "twitch-vod",
-      "title": "GTA VI | LIVE GTA VI (Stream",
-      "creator": "factualbeast",
-      "duration": 17125.0,
-      "views": 5221,
-      "published": "2026-12-19T21:02:43Z",
-      "rights": "unspecified",
-      "anchors": [
-        16706.0,
-        14073.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2963468525": {
-      "key": "twitch-vod:2963468525",
-      "url": "https://www.twitch.tv/videos/2963468525",
-      "platform": "twitch-vod",
-      "title": "GTA VI #11 🦩 GTA 6 🦩 ¿UN POCO DE MISIONEO PRINCIPAL? 🦩",
-      "creator": "Roier",
-      "duration": 18465.0,
-      "views": 51120,
-      "published": "2026-12-19T22:26:31Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2963560866": {
-      "key": "twitch-vod:2963560866",
-      "url": "https://www.twitch.tv/videos/2963560866",
-      "platform": "twitch-vod",
-      "title": "GTA 6🔥🔥🔥",
-      "creator": "doggikrazynba",
-      "duration": 27793.0,
-      "views": 29966,
-      "published": "2026-12-20T00:29:11Z",
-      "rights": "unspecified",
-      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1796,11 +1786,115 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2964805713": {
+      "key": "twitch-vod:2964805713",
+      "url": "https://www.twitch.tv/videos/2964805713",
+      "platform": "twitch-vod",
+      "title": "🎅MISSION MAN🎅❄️ GTA VI [Chapter III] ❄️ Happy Holidays ❄️!deadline",
+      "creator": "Peter",
+      "duration": 33319.0,
+      "views": 66002,
+      "published": "2026-12-21T10:16:15Z",
+      "rights": "unspecified",
+      "anchors": [
+        30293.0,
+        23319.0,
+        33254.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2964816417": {
+      "key": "twitch-vod:2964816417",
+      "url": "https://www.twitch.tv/videos/2964816417",
+      "platform": "twitch-vod",
+      "title": "Je reste enfermé le temps que je n'ai pas PLATINE GTA VI ! (Jour 4)",
+      "creator": "Michou",
+      "duration": 85349.0,
+      "views": 688537,
+      "published": "2026-12-21T10:44:27Z",
+      "rights": "unspecified",
+      "anchors": [
+        59137.0,
+        57956.0,
+        26824.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2965170062": {
+      "key": "twitch-vod:2965170062",
+      "url": "https://www.twitch.tv/videos/2965170062",
+      "platform": "twitch-vod",
+      "title": "GETTING BEST ENDING IN GTA 6 | 4/4 RELATIONSHIP, HARDENED CRIMINAL, 1.5 MIL",
+      "creator": "Stormfall33",
+      "duration": 25050.0,
+      "views": 81741,
+      "published": "2026-12-21T19:36:05Z",
+      "rights": "unspecified",
+      "anchors": [
+        2994.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2965179981": {
+      "key": "twitch-vod:2965179981",
+      "url": "https://www.twitch.tv/videos/2965179981",
+      "platform": "twitch-vod",
+      "title": "🦐 GTA 6 TIME! CHAPTER 4 - LIFE IS FINALLY GOOD! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "duration": 17688.0,
+      "views": 138137,
+      "published": "2026-12-21T19:48:18Z",
+      "rights": "unspecified",
+      "anchors": [
+        9840.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2965290810": {
+      "key": "twitch-vod:2965290810",
+      "url": "https://www.twitch.tv/videos/2965290810",
+      "platform": "twitch-vod",
+      "title": "Discussing The Features GTA 6 Removed",
+      "creator": "DarkViperAU",
+      "duration": 10644.0,
+      "views": 16773,
+      "published": "2026-12-21T22:01:59Z",
+      "rights": "unspecified",
+      "anchors": [
+        8902.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [],
   "pending": [],
   "sequences": [
+    {
+      "span": {
+        "source": "twitch-vod:2964816417",
+        "start": 57811.0,
+        "end": 58071.0
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia execute a bank heist, crack safes, fight off security guards, loot cash, escape from police in a stolen cruiser, and navigate a high-speed pursuit through Vice City.",
+      "score": 95.0
+    },
     {
       "span": {
         "source": "twitch-vod:2957079070",
@@ -2273,6 +2367,56 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2965179981",
+        "start": 9695.0,
+        "end": 9995.0
+      },
+      "theme": "mission",
+      "story": "Lucia establishes a vantage point on a rooftop to survey a motel room where Jason is involved in a bizarre and intense encounter.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2965170062",
+        "start": 2849.0,
+        "end": 3109.0
+      },
+      "theme": "driving",
+      "story": "The player drives through Vice City streets in a black sports car while chatting with viewers about the game's story, navigating map menus to locate clothing stores and missions, and discussing the character dynamics between Jason and Lucia.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2964805713",
+        "start": 30148.0,
+        "end": 30413.0
+      },
+      "theme": "driving",
+      "story": "Jason attempts to navigate the off-road dirt track on a dirt bike with Lucia riding behind, leading to several crashes into track barriers and cones while trying to beat the track time.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2965290810",
+        "start": 8757.0,
+        "end": 9177.0
+      },
+      "theme": "podcast",
+      "story": "DarkViperAU breaks down design decisions, mission pacing, character interactions, and open-world features in GTA VI versus GTA V and GTA IV.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2964816417",
+        "start": 36774.26,
+        "end": 37034.26
+      },
+      "theme": "driving",
+      "story": "The player rides a motorcycle across Vice City, navigating parking structures, rooftops, and city streets while managing fuel levels and reacting to police encounters.",
+      "score": 85.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2964408208",
         "start": 14531.0,
         "end": 14811.0
@@ -2289,66 +2433,6 @@
       },
       "theme": "mission",
       "story": "Jason and Lucia wake up in a dumpster after a job gone wrong, discover their bank accounts have been frozen, and talk on their phones to plan their next move.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2964254141",
-        "start": 28699.0,
-        "end": 28959.0
-      },
-      "theme": "mission",
-      "story": "Jason discovers an intoxicated stranger sleeping in his car, engages in a bizarre dialogue about needing a hotdog, pulls him out of the vehicle, and subsequently runs him over while maneuvering away.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2963560866",
-        "start": 70.0,
-        "end": 335.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia coordinate their location using the map, call a RydeMe rideshare service to travel together to Pegassi Residences, and navigate to the penthouse elevator while talking.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2963401484",
-        "start": 16561.0,
-        "end": 16826.0
-      },
-      "theme": "discovery",
-      "story": "The player explores safehouse activities, including interacting with the refrigerator, watching television broadcasts about local news and advertisements, checking smartphone apps and messages, and changing outfits in the wardrobe.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2962958627",
-        "start": 47461.0,
-        "end": 47726.0
-      },
-      "theme": "discovery",
-      "story": "The player explores Southside in Vice City, collecting trading cards from rooftops and storefronts, discussing the depth and activities available in the game while navigating through the map.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2963468525",
-        "start": 9112.73,
-        "end": 9439.397
-      },
-      "theme": "mission",
-      "story": "Jason sells wild game carcasses at a provison store, orders a ride using his phone app, travels by vehicle to his Vice City apartment, and spends considerable time trying to customize his outfit in the wardrobe to match Arthur Morgan.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2963055647",
-        "start": 19278.0,
-        "end": 19588.0
-      },
-      "theme": "mission",
-      "story": "The player drives through Vice City, crashes, carjacks other vehicles, investigates an ATM robbery mechanic using a pickup truck with a winch, and handles in-game phone messages.",
       "score": 85.0
     }
   ]
