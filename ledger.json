@@ -229,16 +229,6 @@
   ],
   "rejected": [
     {
-      "id": "848f065a6ad659926bfc",
-      "date": "2026-12-08T02:55:23Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit consists of modded GTA V footage presented under the guise of GTA VI, failing the authenticity check."
-    },
-    {
-      "id": "2c7efd77ceecdec9be78",
-      "date": "2026-12-08T14:18:15Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit consists of modded GTA V gameplay and custom machinima scenes rather than verified Grand Theft Auto VI content."
-    },
-    {
       "id": "1ff41d6516ad87eb79d2",
       "date": "2026-12-09T12:23:08Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses modified or fan-made GTA V gameplay rather than confirmed Grand Theft Auto VI footage, violating the core scope."
@@ -317,6 +307,11 @@
       "id": "7fe7a8d42a90f2101137",
       "date": "2026-12-20T16:58:50Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The edit utilizes GTA V mods or roleplay instead of official Grand Theft Auto VI footage."
+    },
+    {
+      "id": "cb676dc89cfb141c92f1",
+      "date": "2026-12-23T02:28:03Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features Grand Theft Auto V modified to look like GTA VI rather than authentic GTA VI material."
     }
   ]
 }
