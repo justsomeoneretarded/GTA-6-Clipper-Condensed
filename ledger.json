@@ -229,11 +229,6 @@
   ],
   "rejected": [
     {
-      "id": "1ff41d6516ad87eb79d2",
-      "date": "2026-12-09T12:23:08Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses modified or fan-made GTA V gameplay rather than confirmed Grand Theft Auto VI footage, violating the core scope."
-    },
-    {
       "id": "aa485b13406f2a7e3b47",
       "date": "2026-12-10T02:25:01Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The edit consists of modded GTA V footage mimicking a GTA VI scenario rather than authentic GTA VI gameplay or substantive discussion, violating the primary verification scope."
@@ -312,6 +307,11 @@
       "id": "cb676dc89cfb141c92f1",
       "date": "2026-12-23T02:28:03Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage features Grand Theft Auto V modified to look like GTA VI rather than authentic GTA VI material."
+    },
+    {
+      "id": "d5cdb6f16842a2bf3368",
+      "date": "2026-12-23T16:16:03Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The video uses uncertain or fan-made footage rather than confirmed Grand Theft Auto VI gameplay."
     }
   ]
 }
