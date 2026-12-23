@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T02:09:33Z",
+  "generated_at": "2026-12-23T16:08:31Z",
   "scanned": {
     "45f4f72694832fc3a25c": "2026-12-13T20:07:47Z",
     "918a909537d6fc838d26": "2026-12-13T20:07:47Z",
@@ -646,22 +646,27 @@
     "9626d1d1b2d9811b6bdc": "2026-12-22T22:20:18Z",
     "266f798c69d2cc356d74": "2026-12-22T22:20:46Z",
     "39d25507a150524579ca": "2026-12-22T22:21:27Z",
-    "620923d0fa886972b3fe": "2026-12-13T06:08:33Z",
-    "e897cc45563ee6b1fb02": "2026-12-13T06:09:43Z",
-    "1d54b00d2227edcb0d80": "2026-12-13T06:10:51Z",
-    "a8471628e2a6b6ceb82b": "2026-12-13T06:12:14Z",
-    "7ac7791e698b93d63784": "2026-12-13T06:13:23Z",
-    "65b7e0116c7a0f0a662c": "2026-12-13T06:15:55Z",
-    "85fb178aac1163811f40": "2026-12-13T06:17:06Z",
-    "51ade009f0182cc638d4": "2026-12-13T06:18:25Z",
-    "040d5964757e5413d254": "2026-12-13T06:19:33Z",
-    "64c7a928d8792f74dff2": "2026-12-13T06:20:43Z",
-    "c5e9c07779059ce3167e": "2026-12-13T06:21:55Z",
-    "e46746133e4cbb597aee": "2026-12-13T06:23:00Z",
-    "5d7843c4c028dd2dcd85": "2026-12-13T06:24:22Z",
-    "dcc4e0cdcd636e92ae5b": "2026-12-13T06:25:42Z",
-    "74841405bf4045000895": "2026-12-13T06:26:52Z",
-    "cbf23571eea44ae1dc4d": "2026-12-13T06:28:03Z",
+    "847a8b4b6239fc5e5777": "2026-12-23T12:31:13Z",
+    "d0a36710f18b942c7b74": "2026-12-23T12:31:13Z",
+    "f798a0dadbb9db3670ac": "2026-12-23T12:31:13Z",
+    "0d2c14969aad997fc64f": "2026-12-23T12:32:26Z",
+    "38b5cb7b7cdc50e2ed46": "2026-12-23T12:32:41Z",
+    "e281735836f68824a18a": "2026-12-23T12:32:56Z",
+    "e0f1ba7d1a2dc569be53": "2026-12-23T12:34:19Z",
+    "b5645120941c5c85a4fe": "2026-12-23T12:34:26Z",
+    "013d2a892cd50b7bca28": "2026-12-23T12:34:52Z",
+    "6ff3cddb7fb331e654ae": "2026-12-23T12:34:59Z",
+    "db911310093adfc7daa1": "2026-12-23T12:35:13Z",
+    "c42bf10cd7f0fcebdfd7": "2026-12-23T12:35:23Z",
+    "66c32ec7b9b339a5833f": "2026-12-23T12:35:43Z",
+    "966d8e271ef905fa3147": "2026-12-23T12:36:30Z",
+    "7abd6bf5d0f811916a4c": "2026-12-23T12:36:43Z",
+    "4e94f766a3c561666390": "2026-12-23T12:37:09Z",
+    "3528295d3668a19dbc4f": "2026-12-23T12:37:27Z",
+    "d00680ed73ca27740e08": "2026-12-23T12:37:41Z",
+    "f2aeb56136d2b49f6b09": "2026-12-23T12:37:59Z",
+    "30ef76256f04ebd84b98": "2026-12-23T12:38:16Z",
+    "8ee28230a8101591b94b": "2026-12-23T12:38:58Z",
     "016b8b91df5263782081": "2026-12-13T21:24:51Z",
     "c47e83ec5c4cd518faaf": "2026-12-13T21:25:52Z",
     "f375b5cad56800138483": "2026-12-13T21:26:45Z",
@@ -910,7 +915,23 @@
     "469480f08dbd4f78c65a": "2026-12-23T02:05:38Z",
     "fd00dd7859682273c40b": "2026-12-23T02:06:38Z",
     "476d80d4037f2c5b1956": "2026-12-23T02:07:35Z",
-    "5e465fa2cf7e21b43be1": "2026-12-23T02:09:33Z"
+    "5e465fa2cf7e21b43be1": "2026-12-23T02:09:33Z",
+    "79ee58e6a31cdb18eabd": "2026-12-23T15:45:00Z",
+    "d3ed5566a30304ad8726": "2026-12-23T15:46:14Z",
+    "30c00f61fa3364e4c7fe": "2026-12-23T15:47:20Z",
+    "3112979ed7997440345a": "2026-12-23T15:48:27Z",
+    "e60679657d5b5cc3fdbe": "2026-12-23T15:49:39Z",
+    "589a9a4f5526000d8d83": "2026-12-23T15:51:55Z",
+    "e28aec3fefa38b8a3124": "2026-12-23T15:54:33Z",
+    "76a25d1e8274af89dea4": "2026-12-23T15:55:46Z",
+    "8cb5d99d03a4166a62e4": "2026-12-23T15:56:59Z",
+    "8ef7c15b498456d65b26": "2026-12-23T15:57:57Z",
+    "b54f7945728df944f0d6": "2026-12-23T15:59:20Z",
+    "ea8a57bb87f57dd026d8": "2026-12-23T16:01:00Z",
+    "4710c83d0bb45ba1994c": "2026-12-23T16:03:00Z",
+    "b42acc768c0def2d9f80": "2026-12-23T16:05:26Z",
+    "5c1bbc3b89262126d3af": "2026-12-23T16:07:14Z",
+    "3fd8853eafe4687c9dde": "2026-12-23T16:08:31Z"
   },
   "sources": {
     "twitch-vod:2947224361": {
@@ -1710,12 +1731,10 @@
       "title": "GTA 6 - Tag 13 - Kapitel 3 gegen Ende (Chillig durchspielen, PS5 PRO)",
       "creator": "Zombey",
       "duration": 13655.0,
-      "views": 15037,
+      "views": 16357,
       "published": "2026-12-19T19:04:58Z",
       "rights": "unspecified",
-      "anchors": [
-        10659.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1797,24 +1816,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2965297152": {
-      "key": "twitch-vod:2965297152",
-      "url": "https://www.twitch.tv/videos/2965297152",
-      "platform": "twitch-vod",
-      "title": "TORRE E FAINA ALLA CONQUISTA DI GTA 6 ODDIOOOO A PELLE DOCAAAAAA",
-      "creator": "ControCalcio__",
-      "duration": 6631.0,
-      "views": 23687,
-      "published": "2026-12-21T22:09:41Z",
-      "rights": "unspecified",
-      "anchors": [
-        100.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2965548848": {
       "key": "twitch-vod:2965548848",
       "url": "https://www.twitch.tv/videos/2965548848",
@@ -1834,20 +1835,20 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2965854080": {
-      "key": "twitch-vod:2965854080",
-      "url": "https://www.twitch.tv/videos/2965854080",
+    "twitch-vod:2965733311": {
+      "key": "twitch-vod:2965733311",
+      "url": "https://www.twitch.tv/videos/2965733311",
       "platform": "twitch-vod",
-      "title": "🏝️ GTA 6 sur Switch 2 😀 (Slow Runner - 150h - Chap 3) 🏝️ | !Appli !LT #260",
-      "creator": "MasterSnakou",
-      "duration": 14660.0,
-      "views": 20028,
-      "published": "2026-12-22T14:39:17Z",
+      "title": "Je reste enfermé le temps que je n'ai pas PLATINE GTA VI ! (Jour 6)",
+      "creator": "Michou",
+      "duration": 76072.0,
+      "views": 629823,
+      "published": "2026-12-22T10:44:40Z",
       "rights": "unspecified",
       "anchors": [
-        10362.0,
-        11730.0,
-        7550.0
+        75401.0,
+        75529.0,
+        75752.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1861,7 +1862,7 @@
       "title": "🔴CH3 BLIND PLAYTHROUGH GTA 6 PART SOMETHING, PICO PARK LATER | Subathon Day 47 | Nolarck on all socials |",
       "creator": "Arckon",
       "duration": 9549.0,
-      "views": 12405,
+      "views": 12564,
       "published": "2026-12-22T15:27:04Z",
       "rights": "unspecified",
       "anchors": [
@@ -1879,11 +1880,13 @@
       "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
       "creator": "IlloJuan",
       "duration": 29820.0,
-      "views": 23968,
+      "views": 697143,
       "published": "2026-12-22T17:09:01Z",
       "rights": "unspecified",
       "anchors": [
-        15229.0
+        15229.0,
+        14652.0,
+        6326.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2053,6 +2056,26 @@
       "theme": "mission",
       "story": "Lucia meets Kordell at a gym, gets into a car together, drives through the streets of Vice City while discussing contacts, and arrives at the warehouse.",
       "score": 91.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2965733311",
+        "start": 75256.0,
+        "end": 75516.0
+      },
+      "theme": "driving",
+      "story": "The streamer drives a Porsche through rural roads and highways in GTA VI, navigating turns while talking, ultimately crashing near a shop before checking the trophies menu and celebrating achieving the 100% platinum trophy.",
+      "score": 90.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2965733311",
+        "start": 48911.54,
+        "end": 49215.54
+      },
+      "theme": "mission",
+      "story": "Lucia travels through the forest on a motorcycle, stumbles upon wounded hunters involved in a deer disguise accident, explores a nearby underground bunker, and ultimately decides to rescue the injured hunters by packing them into a truck.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2306,6 +2329,16 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2965961011",
+        "start": 24402.0,
+        "end": 24662.0
+      },
+      "theme": "mission",
+      "story": "The characters plan a mission in the bank lobby, walk outside, drive a van to a residential area, sneak around a house, and find a target.",
+      "score": 88.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2964274841",
         "start": 10678.0,
         "end": 10938.0
@@ -2413,36 +2446,6 @@
       "theme": "mission",
       "story": "Jason infiltrates the Transport Security Services building disguised as a food delivery courier. After finding the initial reception desk computer ineffective, he heads to the second-floor offices to access employee workstations. Confronted by angry staff members, Jason engages in a physical fight, triggering alarms and pressure from incoming police before retreating through the office spaces.",
       "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2965961011",
-        "start": 15084.0,
-        "end": 15349.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia enter a private room at a strip club in Vice City, interacting with dancers Lacey and Destiny through interactive prompts and dialogue, ending when Jason finishes the private dance session.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2965297152",
-        "start": 2.0,
-        "end": 419.0
-      },
-      "theme": "discovery",
-      "story": "The streamer reacts to the Grand Theft Auto VI trailer footage, watching the cutscenes unfold in Vice City while discussing characters and gameplay details with his chat.",
-      "score": 85.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2965854080",
-        "start": 10217.0,
-        "end": 10477.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia navigate around the Black Eagle warehouse, exploring rooftops, managing inventory, interacting with guards, and investigating crates.",
-      "score": 85.0
     }
   ]
 }
