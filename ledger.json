@@ -225,14 +225,56 @@
       ],
       "fingerprints": [],
       "date": "2026-12-21T00:07:07Z"
+    },
+    {
+      "id": "8c19e814d956a79344e6",
+      "ranges": [
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18200.333,
+          "end": 18213.0
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18213.0,
+          "end": 18240.333
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18240.333,
+          "end": 18262.333
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18262.333,
+          "end": 18295.0
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18295.0,
+          "end": 18326.333
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18326.333,
+          "end": 18359.0
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18359.0,
+          "end": 18416.0
+        },
+        {
+          "source": "twitch-vod:2964254141",
+          "start": 18416.0,
+          "end": 18447.0
+        }
+      ],
+      "fingerprints": [],
+      "date": "2026-12-24T15:56:37Z"
     }
   ],
   "rejected": [
-    {
-      "id": "aa485b13406f2a7e3b47",
-      "date": "2026-12-10T02:25:01Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit consists of modded GTA V footage mimicking a GTA VI scenario rather than authentic GTA VI gameplay or substantive discussion, violating the primary verification scope."
-    },
     {
       "id": "81181a339a3f3439784e",
       "date": "2026-12-11T08:38:09Z",
