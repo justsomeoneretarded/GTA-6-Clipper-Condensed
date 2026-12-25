@@ -272,6 +272,58 @@
       ],
       "fingerprints": [],
       "date": "2026-12-24T15:56:37Z"
+    },
+    {
+      "id": "b4405c180fa1d46d4e0f",
+      "ranges": [
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12730.22,
+          "end": 12753.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12756.22,
+          "end": 12807.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12821.22,
+          "end": 12854.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12861.22,
+          "end": 12901.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12901.22,
+          "end": 12964.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 12966.22,
+          "end": 12999.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 13000.22,
+          "end": 13044.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 13056.22,
+          "end": 13087.22
+        },
+        {
+          "source": "twitch-vod:2967720350",
+          "start": 13091.22,
+          "end": 13145.22
+        }
+      ],
+      "fingerprints": [],
+      "date": "2026-12-25T01:30:01Z"
     }
   ],
   "rejected": [
@@ -359,6 +411,11 @@
       "id": "3052f54142266540d148",
       "date": "2026-12-24T01:50:27Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains modded or fan-made roleplay content instead of confirmed official Grand Theft Auto VI gameplay."
+    },
+    {
+      "id": "cef071bc69e5bf26a6d3",
+      "date": "2026-12-25T01:18:55Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features GTA V roleplay mods and custom servers rather than verified Grand Theft Auto VI gameplay."
     }
   ]
 }
