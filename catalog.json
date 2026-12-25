@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T15:45:39Z",
+  "generated_at": "2026-12-25T01:11:59Z",
   "scanned": {
-    "005ecc6521084e08673d": "2026-12-14T23:00:26Z",
-    "7aefa849ad9182f4c9ac": "2026-12-14T23:00:26Z",
-    "69e7aa36a784a22f253a": "2026-12-14T23:00:26Z",
-    "245e7544a7bbdaab6e5d": "2026-12-14T23:00:48Z",
-    "9081e9701aeb982c10be": "2026-12-14T23:00:48Z",
-    "c92255a0d4d2e280c57c": "2026-12-14T23:00:48Z",
-    "10ccd5a319bb0a362234": "2026-12-14T23:01:15Z",
-    "69b26e89d5822ab64b6e": "2026-12-14T23:01:36Z",
-    "72deba37212ace571fb2": "2026-12-14T23:01:36Z",
-    "fe8c093a8360ca6edc57": "2026-12-14T23:01:36Z",
-    "3f593026df421f7bfd4b": "2026-12-14T23:01:48Z",
-    "80bb0ea8f79fc321251a": "2026-12-14T23:01:48Z",
-    "5705dbd21bce9a79344e": "2026-12-14T23:01:48Z",
-    "faf8e39414b016867d01": "2026-12-14T23:02:35Z",
-    "b0ff711aca29f5b19ea2": "2026-12-14T23:02:55Z",
-    "7ee2db5594500688ac09": "2026-12-14T23:02:55Z",
-    "d0dbd8307bf736270274": "2026-12-14T23:02:55Z",
-    "ccc7153468f914d98941": "2026-12-14T23:03:19Z",
-    "e7db0050551ed9063494": "2026-12-14T23:03:19Z",
-    "951c62905215d849a49f": "2026-12-14T23:03:19Z",
-    "b1db6c85f1317d89b580": "2026-12-14T23:03:45Z",
-    "a9aac9b2d97206e7dfed": "2026-12-14T23:04:06Z",
-    "a762f049b9bd334e94df": "2026-12-14T23:04:06Z",
-    "019de52d12858e339cb7": "2026-12-14T23:04:06Z",
-    "3d3d5ae9b198023e6194": "2026-12-14T23:04:22Z",
-    "5a68de023b31f2d14af0": "2026-12-14T23:04:22Z",
-    "f34fb7fe8b0b037e2821": "2026-12-14T23:04:22Z",
-    "accabbbad0118d0bb3cc": "2026-12-14T23:05:12Z",
-    "56414da83eff5bb52ae3": "2026-12-14T23:05:34Z",
-    "d6142f420a3567e1e08c": "2026-12-14T23:05:34Z",
-    "e48a97da21cb02a072c1": "2026-12-14T23:05:34Z",
-    "88f1905258598c6a19a9": "2026-12-14T23:06:02Z",
-    "961bcb76300e32331041": "2026-12-14T23:06:02Z",
-    "e1e99d4fc12fad20b855": "2026-12-14T23:06:02Z",
-    "c940d1881e08a37c5a45": "2026-12-14T23:06:35Z",
-    "5dac0313f61a75e0f52c": "2026-12-14T23:06:48Z",
-    "35d59706e71215808e66": "2026-12-14T23:06:48Z",
-    "2e19a404a850f1eb5153": "2026-12-14T23:06:48Z",
-    "0fe6cab6a4c470a83392": "2026-12-14T23:07:21Z",
-    "342e97f8bbb760e0bdd6": "2026-12-14T23:07:21Z",
-    "24394b90b4083bd7f4dd": "2026-12-14T23:07:21Z",
-    "eaa9719ca93ca06c5aae": "2026-12-14T23:07:46Z",
-    "231b4e6a102df93adfd8": "2026-12-14T23:08:05Z",
-    "ec041a43f5f9d110054c": "2026-12-14T23:08:05Z",
-    "c07d6eb9cdfe0008723b": "2026-12-14T23:08:05Z",
-    "bbdbcc86207e059d963c": "2026-12-14T23:08:26Z",
-    "38b60de103ec3ae0c22e": "2026-12-14T23:08:26Z",
-    "ccc7c04b7f665467173d": "2026-12-14T23:08:26Z",
     "ede4a9dc7f68bc96c500": "2026-12-16T01:24:51Z",
     "ba17309d2a8e66e7b9a9": "2026-12-16T01:24:51Z",
     "9986d8cfac2be9b5d839": "2026-12-16T01:24:51Z",
@@ -712,6 +664,53 @@
     "937733c9f2f8be46078e": "2026-12-24T12:48:15Z",
     "0a7fb1c6125def01ade0": "2026-12-24T12:50:52Z",
     "5ef78df98c435c78a806": "2026-12-24T12:51:25Z",
+    "c907de9b6acdba1be9f6": "2026-12-24T22:05:40Z",
+    "0f09f1408fc5e8925769": "2026-12-24T22:05:40Z",
+    "698903c034ec46fb6d81": "2026-12-24T22:05:40Z",
+    "78ec0ecb400858be5fb4": "2026-12-24T22:06:04Z",
+    "455385b35d56f0f68ec8": "2026-12-24T22:06:04Z",
+    "62f6568371cb231ee454": "2026-12-24T22:06:04Z",
+    "9213a42550416474dd5d": "2026-12-24T22:06:26Z",
+    "1c4449814c3b6f931b4b": "2026-12-24T22:06:49Z",
+    "474916d8d045dbbe29a5": "2026-12-24T22:06:49Z",
+    "32cd1518aadbcb787145": "2026-12-24T22:06:49Z",
+    "1ecf5fcd07806ac9fa71": "2026-12-24T22:07:15Z",
+    "b3cf6a58c43d3cb665bc": "2026-12-24T22:07:15Z",
+    "bd754a9ac7a2aaa001bf": "2026-12-24T22:07:15Z",
+    "5eff62b017c1f986ff55": "2026-12-24T22:08:05Z",
+    "6affc5718d984ff901f8": "2026-12-24T22:08:21Z",
+    "ca44ceec356a636f3fb4": "2026-12-24T22:08:21Z",
+    "8fc7fc015e670ff7610c": "2026-12-24T22:08:21Z",
+    "a596f09b1d852e5520cd": "2026-12-24T22:08:36Z",
+    "3ccb1a08293a479136e6": "2026-12-24T22:08:36Z",
+    "38671cd7674136bf7101": "2026-12-24T22:08:36Z",
+    "0bece08d9ff5c27c93f6": "2026-12-24T22:09:23Z",
+    "443b995004c7c35cdee8": "2026-12-24T22:09:41Z",
+    "84bdb40e533c561bc6a2": "2026-12-24T22:09:41Z",
+    "3a3cfedeeaf74f86c2d9": "2026-12-24T22:09:41Z",
+    "d8ad748e313cc24efde8": "2026-12-24T22:10:07Z",
+    "7e1fa16e0f83e77a07c3": "2026-12-24T22:10:07Z",
+    "a3c5fb8df884e7a5f58b": "2026-12-24T22:10:07Z",
+    "6210c5ae7e1c65d29f3c": "2026-12-24T22:10:56Z",
+    "a80e880a729a2c227372": "2026-12-24T22:11:13Z",
+    "561b166094f762673a91": "2026-12-24T22:11:13Z",
+    "8ddea9118d2555f255c8": "2026-12-24T22:11:13Z",
+    "f56d5c9d0c3e03955a96": "2026-12-24T22:11:34Z",
+    "4a7e648d536f3802b427": "2026-12-24T22:11:34Z",
+    "ad8c5d9981bfa1616897": "2026-12-24T22:11:34Z",
+    "f0ec9790a99f83c52475": "2026-12-24T22:12:04Z",
+    "23717ac91b25e4d387fc": "2026-12-24T22:12:28Z",
+    "39bb56ea09ddd84fddee": "2026-12-24T22:12:28Z",
+    "37fb7e382d740a4c7812": "2026-12-24T22:12:28Z",
+    "823890096a1fa4105463": "2026-12-24T22:13:04Z",
+    "7c8fdd5b8396e3c17f41": "2026-12-24T22:13:04Z",
+    "e2dc72bd2e0453078152": "2026-12-24T22:13:04Z",
+    "00ed56dd351505f91142": "2026-12-24T22:13:24Z",
+    "bc760b0f6b5a6b7a9764": "2026-12-24T22:13:52Z",
+    "45f742e5b23007ff397a": "2026-12-24T22:13:52Z",
+    "a09ede749cf2ab7c3979": "2026-12-24T22:13:52Z",
+    "85b0622bffb399c6d5d3": "2026-12-24T22:14:09Z",
+    "714e8656e4e314644f05": "2026-12-24T22:14:09Z",
     "55fa6a89652433ca8fa0": "2026-12-15T07:08:34Z",
     "84a08da31db966ce4be6": "2026-12-15T07:09:46Z",
     "e924b49583c4f6013e02": "2026-12-15T07:12:36Z",
@@ -992,27 +991,25 @@
     "c871b6d116aac6edf5c5": "2026-12-24T15:42:02Z",
     "c3dfcd10d05858bda3bc": "2026-12-24T15:43:54Z",
     "6f4401c76c97d3b0562a": "2026-12-24T15:44:51Z",
-    "23bfadf955a1b73cfcc2": "2026-12-24T15:45:39Z"
+    "23bfadf955a1b73cfcc2": "2026-12-24T15:45:39Z",
+    "0681943f2824dd6e2347": "2026-12-25T00:49:22Z",
+    "6a772f9e531076c48570": "2026-12-25T00:51:39Z",
+    "b67da83ab9a1fd76cb37": "2026-12-25T00:53:49Z",
+    "e4601bbe7fb5ccf099eb": "2026-12-25T00:54:56Z",
+    "67a5bab68e248f9d9b5c": "2026-12-25T00:57:11Z",
+    "2daee7a77920652f1e5a": "2026-12-25T00:58:25Z",
+    "c992374e3c2f0e5fbdaf": "2026-12-25T00:59:31Z",
+    "deecf08d9d601d1b4bb5": "2026-12-25T01:00:38Z",
+    "7863d636576bf067b311": "2026-12-25T01:01:21Z",
+    "d9c45a645647b4aa3c07": "2026-12-25T01:02:20Z",
+    "f22eca19d8ad2f01a790": "2026-12-25T01:03:21Z",
+    "7986656fd258147eb072": "2026-12-25T01:05:26Z",
+    "759f061ede115edb4254": "2026-12-25T01:06:30Z",
+    "383ea55ddf6cb54aa1a2": "2026-12-25T01:07:30Z",
+    "8436a1b8a945d9322d2a": "2026-12-25T01:09:25Z",
+    "7b897170cdd641be4f55": "2026-12-25T01:11:59Z"
   },
   "sources": {
-    "twitch-vod:2948475302": {
-      "key": "twitch-vod:2948475302",
-      "url": "https://www.twitch.tv/videos/2948475302",
-      "platform": "twitch-vod",
-      "title": "GTA6 3章のストーリーそろそろ動き出すか…⁉",
-      "creator": "かしわねこ",
-      "duration": 19247.0,
-      "views": 61946,
-      "published": "2026-12-04T00:34:36Z",
-      "rights": "unspecified",
-      "anchors": [
-        8279.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2948628422": {
       "key": "twitch-vod:2948628422",
       "url": "https://www.twitch.tv/videos/2948628422",
@@ -1356,22 +1353,6 @@
         12558.0,
         12888.0
       ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2956349937": {
-      "key": "twitch-vod:2956349937",
-      "url": "https://www.twitch.tv/videos/2956349937",
-      "platform": "twitch-vod",
-      "title": "GRAND THEFT AUTO 6: FIRST TIME PLAYTHROUGH PART 22!!! (PRESIDENT EASTER EGG PART 1 + MORE!!!)",
-      "creator": "twaimzzz",
-      "duration": 9505.0,
-      "views": 12074,
-      "published": "2026-12-12T05:00:39Z",
-      "rights": "unspecified",
-      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1887,13 +1868,12 @@
       "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
       "creator": "IlloJuan",
       "duration": 29820.0,
-      "views": 697143,
+      "views": 732206,
       "published": "2026-12-22T17:09:01Z",
       "rights": "unspecified",
       "anchors": [
-        15229.0,
-        14652.0,
-        6326.0
+        18347.0,
+        19567.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1956,6 +1936,42 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2967487996": {
+      "key": "twitch-vod:2967487996",
+      "url": "https://www.twitch.tv/videos/2967487996",
+      "platform": "twitch-vod",
+      "title": "🎄last stream before xmas! 🎄 GTA VI - ch 3 (57%)",
+      "creator": "lunity",
+      "duration": 19342.0,
+      "views": 20637,
+      "published": "2026-12-24T06:48:25Z",
+      "rights": "unspecified",
+      "anchors": [
+        16354.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2967720350": {
+      "key": "twitch-vod:2967720350",
+      "url": "https://www.twitch.tv/videos/2967720350",
+      "platform": "twitch-vod",
+      "title": "FINAL GTA VI ANTES DE NOCHEBUENA",
+      "creator": "Carola",
+      "duration": 15854.0,
+      "views": 77539,
+      "published": "2026-12-24T15:09:11Z",
+      "rights": "unspecified",
+      "anchors": [
+        3746.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [],
@@ -2000,6 +2016,16 @@
       "theme": "mission",
       "story": "A tense standoff with corrupt cops inside a building turns deadly, escalating into a chaotic shootout where characters are killed and the players must fight their way out to the parking lot.",
       "score": 94.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2967487996",
+        "start": 16334.0,
+        "end": 16599.0
+      },
+      "theme": "mission",
+      "story": "The players navigate underwater shipwreck dive sites in GTA VI, enduring sudden tiger shark attacks, panicking, using spear guns in defense, and returning to the surface.",
+      "score": 92.0
     },
     {
       "span": {
@@ -2110,6 +2136,16 @@
       "theme": "mission",
       "story": "Lucia meets Kordell at a gym, gets into a car together, drives through the streets of Vice City while discussing contacts, and arrives at the warehouse.",
       "score": 91.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2967720350",
+        "start": 12810.22,
+        "end": 13070.22
+      },
+      "theme": "chase",
+      "story": "Jason and Lucia navigate a high-speed boat chase through urban canals while evading police boats and helicopters, eventually escaping onto a garbage barge.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2373,16 +2409,6 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2948475302",
-        "start": 8134.0,
-        "end": 8399.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia navigate a film shoot set by a pool, interact with crew and actors, investigate a room with a camera and screen setup, and eventually use a pickup truck to rip a heavy safe out of a wall before driving off.",
-      "score": 90.0
-    },
-    {
-      "span": {
         "source": "twitch-vod:2966581902",
         "start": 28166.0,
         "end": 28435.0
@@ -2499,16 +2525,6 @@
       },
       "theme": "mission",
       "story": "Lucia and Jason explore the exterior and interior of the Vice City Oceanarium, receiving text messages and navigating tourist areas.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2956349937",
-        "start": 4601.0,
-        "end": 4869.0
-      },
-      "theme": "mission",
-      "story": "Jason infiltrates the Transport Security Services building disguised as a food delivery courier. After finding the initial reception desk computer ineffective, he heads to the second-floor offices to access employee workstations. Confronted by angry staff members, Jason engages in a physical fight, triggering alarms and pressure from incoming police before retreating through the office spaces.",
       "score": 88.0
     }
   ]
