@@ -1,68 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T00:02:11Z",
+  "generated_at": "2026-12-28T22:35:19Z",
   "scanned": {
-    "8792c5e3126340246704": "2026-12-18T11:29:55Z",
-    "842eb2e003e9500da40e": "2026-12-18T11:29:55Z",
-    "01dd151042899b795a04": "2026-12-18T11:29:55Z",
-    "9f4048bea6f1e61c1669": "2026-12-18T11:30:36Z",
-    "d185a3992a316862c86a": "2026-12-18T11:30:43Z",
-    "562616e841f9d3db2b4f": "2026-12-18T11:30:54Z",
-    "08f756dc54d67fbd6629": "2026-12-18T11:32:36Z",
-    "ae7e0352044c705f0696": "2026-12-18T11:33:03Z",
-    "53d9202abf68637e9de0": "2026-12-18T11:33:10Z",
-    "9408fa3f47b4c379c745": "2026-12-18T11:33:57Z",
-    "cc14ab5b6b56caa5fa90": "2026-12-18T11:34:03Z",
-    "cc2a1ecfac851a3cf07b": "2026-12-18T11:34:11Z",
-    "42babbcc1cb46cdd7b61": "2026-12-18T11:35:10Z",
-    "1c8a583179201002af7f": "2026-12-18T11:35:35Z",
-    "a512eee8f60e1e5866cd": "2026-12-18T11:35:43Z",
-    "a330a7b859bf29b7d017": "2026-12-18T11:35:51Z",
-    "bc721ab8d3c78e5aad43": "2026-12-18T11:36:29Z",
-    "ce54559b9b94800232c7": "2026-12-18T11:36:41Z",
-    "737691b198f12a9b2f9d": "2026-12-18T11:36:51Z",
-    "81919365c7261792605a": "2026-12-18T11:37:21Z",
-    "e933db83a363c3cafaeb": "2026-12-18T21:15:41Z",
-    "39fb51c950ad83be0fd7": "2026-12-18T21:15:41Z",
-    "319d54abbc88a015e953": "2026-12-18T21:15:41Z",
-    "e931a30ba4acb6aa1449": "2026-12-18T21:16:13Z",
-    "c0984387ad5406ddc81a": "2026-12-18T21:16:13Z",
-    "14249ea40c5734e20fb9": "2026-12-18T21:16:13Z",
-    "9987caf34fd5790dbbf8": "2026-12-18T21:17:17Z",
-    "657fc93502c65477b9e8": "2026-12-18T21:17:38Z",
-    "30daab30ab1499d504b5": "2026-12-18T21:17:38Z",
-    "4029e9c60b4db42e58dc": "2026-12-18T21:17:38Z",
-    "705cbaddc923ad6c84b1": "2026-12-18T21:18:08Z",
-    "4a13bf6b1560558cee31": "2026-12-18T21:18:08Z",
-    "4a586ae95f5a9267d78d": "2026-12-18T21:18:08Z",
-    "5033bdebe390fc71d4af": "2026-12-18T21:18:41Z",
-    "c8beb0a39e225683ec89": "2026-12-18T21:19:13Z",
-    "0ce680b74a95739a6099": "2026-12-18T21:19:13Z",
-    "508b20ca9e5c33a09a84": "2026-12-18T21:19:13Z",
-    "756d136e3f1901aafe7c": "2026-12-18T21:20:01Z",
-    "7c13f45df3dd39c0d470": "2026-12-18T21:20:01Z",
-    "87e5562c8973a0f602fa": "2026-12-18T21:20:01Z",
-    "73fe3d4cc4ff27413f0b": "2026-12-18T21:21:05Z",
-    "6af4ebffd236e1ef67cd": "2026-12-18T21:21:47Z",
-    "b6087a4322f8ff968799": "2026-12-18T21:21:47Z",
-    "3d481aad27acb33dbd10": "2026-12-18T21:21:47Z",
-    "d5556a30653071cdc60c": "2026-12-18T21:22:20Z",
-    "387acb5fa01e1f044fea": "2026-12-18T21:22:20Z",
-    "2aa971d981e099aaa6ad": "2026-12-18T21:22:20Z",
-    "507e6d1b716f69626fdd": "2026-12-18T21:22:39Z",
-    "601be61218e9422556f9": "2026-12-18T21:23:03Z",
-    "719b145be9a4106d55d6": "2026-12-18T21:23:03Z",
-    "6cda6e3f22216fdd43d4": "2026-12-18T21:23:03Z",
-    "34e3a201cc943e7fa328": "2026-12-18T21:23:53Z",
-    "23c86a7644729fdc2dc5": "2026-12-18T21:23:53Z",
-    "652b41afc42ce1ee8e6d": "2026-12-18T21:23:53Z",
-    "66bb5b8abb28d072ede6": "2026-12-18T21:24:24Z",
-    "6a97fecf79eb58e723c3": "2026-12-18T21:24:56Z",
-    "c98913df6df822f5a28a": "2026-12-18T21:24:56Z",
-    "f1343757794586c05230": "2026-12-18T21:25:20Z",
-    "060bb9f5c9ba92b9fa97": "2026-12-18T21:25:40Z",
-    "d1ffb8565b06ac7bed5c": "2026-12-18T21:26:12Z",
-    "58133cb20de6478a59d2": "2026-12-18T21:27:22Z",
     "8296dfbf2e8804a677a8": "2026-12-19T10:54:56Z",
     "eee274e978af3de3f927": "2026-12-19T10:54:56Z",
     "ebb3951d68a37e11ab99": "2026-12-19T10:54:56Z",
@@ -750,30 +689,31 @@
     "ce1d03f392803b25f17f": "2026-12-27T21:38:17Z",
     "faac1b97f0e5c05bfe48": "2026-12-27T21:38:17Z",
     "e8d9c4092fc3ac831fcb": "2026-12-27T21:38:36Z",
-    "653b0c2cd38ab0225726": "2026-12-17T23:43:41Z",
-    "a606b3ff1c7629f01f0b": "2026-12-17T23:44:39Z",
-    "69bbaac3e814c9c8f6b9": "2026-12-17T23:46:45Z",
-    "caa94eb4e3bd97c08e29": "2026-12-17T23:48:36Z",
-    "698d36f332ef4e52406c": "2026-12-17T23:50:16Z",
-    "40adfe81d720d540b761": "2026-12-17T23:51:03Z",
-    "1fbf1ee5444ce5448c74": "2026-12-17T23:51:37Z",
-    "1783147cd928b7918917": "2026-12-17T23:52:12Z",
-    "0b799f8378e395ff8f6b": "2026-12-17T23:56:15Z",
-    "330b6f5d06d49012cc66": "2026-12-18T15:44:48Z",
-    "f1f475870f5e05f724b4": "2026-12-18T15:46:08Z",
-    "98331485159e21fdda6c": "2026-12-18T15:47:55Z",
-    "bfda3b203cdf51750614": "2026-12-18T15:48:49Z",
-    "66455f01376677b99646": "2026-12-18T15:50:59Z",
-    "c7ecd66705ee84bd5e83": "2026-12-18T15:51:41Z",
-    "ad42e34d1b822b543c82": "2026-12-18T15:52:18Z",
-    "59adcdd9843cbc796868": "2026-12-18T15:54:09Z",
-    "a6391d1b7e104c13b8b6": "2026-12-18T15:55:17Z",
-    "a090ebc9004a7bf0fae1": "2026-12-18T15:57:01Z",
-    "d573906f498b27b16f11": "2026-12-18T15:58:09Z",
-    "360f70abc1383a1ec8e5": "2026-12-18T15:59:29Z",
-    "381d39844ded86d9c474": "2026-12-18T16:01:12Z",
-    "f6367024b10ef9a1b58f": "2026-12-18T16:03:02Z",
-    "0bbf75a65c4af95e5efb": "2026-12-18T16:03:57Z",
+    "80732ec694e94071ab5a": "2026-12-28T14:37:25Z",
+    "49e741297fa3df1fa4d5": "2026-12-28T14:37:25Z",
+    "cf4f60637fac42583dc8": "2026-12-28T14:37:25Z",
+    "88bfbcc16a13193e9330": "2026-12-28T14:37:57Z",
+    "8ebf2128b1bc72a95a46": "2026-12-28T14:37:57Z",
+    "290283c725c36539d450": "2026-12-28T14:37:57Z",
+    "5a0aa69a2ec9ce2a168a": "2026-12-28T14:38:36Z",
+    "06c9f262d641eec29005": "2026-12-28T14:39:01Z",
+    "62bcb39e52075c70c0c4": "2026-12-28T14:39:01Z",
+    "6dea104459b045c13a9c": "2026-12-28T14:39:01Z",
+    "90d0cf20119c0ed3257c": "2026-12-28T14:39:50Z",
+    "0c6587402b570ff054a6": "2026-12-28T14:40:03Z",
+    "67e8789fee35d66aa1e1": "2026-12-28T14:40:15Z",
+    "598a0c3460d078582428": "2026-12-28T14:40:51Z",
+    "8e84dd19ba6b7b9f2f99": "2026-12-28T14:41:07Z",
+    "2e5dd185f199ea583273": "2026-12-28T14:41:15Z",
+    "e6d8f4bca4b3e3bc1515": "2026-12-28T14:41:29Z",
+    "c2afc9cf570360838f7d": "2026-12-28T14:41:38Z",
+    "43124d145b09032bdacb": "2026-12-28T14:41:49Z",
+    "a08f46b25cb361cbbd0f": "2026-12-28T14:42:03Z",
+    "78a5468615f9458b971b": "2026-12-28T14:42:36Z",
+    "a7851643c42472f830af": "2026-12-28T14:42:46Z",
+    "db81f0d35ae1b74bb72b": "2026-12-28T14:42:57Z",
+    "b4e048537a6fdd8bfb7b": "2026-12-28T14:43:05Z",
+    "b313dd0f3f4d9833b74f": "2026-12-28T14:43:13Z",
     "35caf0661fe1be40ab3e": "2026-12-18T23:38:27Z",
     "a97cd3a5e83fcf8eb099": "2026-12-18T23:39:25Z",
     "90afbba0afe80f9dcb16": "2026-12-18T23:41:16Z",
@@ -1061,65 +1001,25 @@
     "081af78418bb01ca13ea": "2026-12-27T23:59:47Z",
     "634113b76215248a9c5b": "2026-12-28T00:00:54Z",
     "0de263e8d239321c7035": "2026-12-28T00:01:31Z",
-    "c9e11d9a69191561276c": "2026-12-28T00:02:11Z"
+    "c9e11d9a69191561276c": "2026-12-28T00:02:11Z",
+    "93da269edd87c86baab8": "2026-12-28T22:19:08Z",
+    "2ef32bb7940afeb8976d": "2026-12-28T22:20:49Z",
+    "27f24b163dd09718b73c": "2026-12-28T22:21:29Z",
+    "c499e01b8f4cf00d210e": "2026-12-28T22:23:05Z",
+    "4ea06fdd88ab0c96f76e": "2026-12-28T22:24:01Z",
+    "74a8ffaf0f7930a62985": "2026-12-28T22:24:54Z",
+    "d13cc621e22f77336a02": "2026-12-28T22:25:46Z",
+    "72ef09907a4640f0b514": "2026-12-28T22:26:41Z",
+    "2434973d7350174855e3": "2026-12-28T22:27:35Z",
+    "5e63b3d2f2749e0f1281": "2026-12-28T22:28:33Z",
+    "5169b5cb8b1f651ac01a": "2026-12-28T22:30:17Z",
+    "47d5c300c5e4b2bad117": "2026-12-28T22:31:54Z",
+    "907214f3d9e177bf4da2": "2026-12-28T22:32:31Z",
+    "8fc48f49d18e647bfa39": "2026-12-28T22:33:12Z",
+    "f645762a3cb5cbebd732": "2026-12-28T22:34:53Z",
+    "6c828296eb2052b1c0ea": "2026-12-28T22:35:19Z"
   },
   "sources": {
-    "twitch-vod:2951665012": {
-      "key": "twitch-vod:2951665012",
-      "url": "https://www.twitch.tv/videos/2951665012",
-      "platform": "twitch-vod",
-      "title": "Getting distracted by everything in GTA6 while we try and progress the main plot (CHAPTER 3) !finna #ad",
-      "creator": "Samwitch",
-      "duration": 20593.0,
-      "views": 25545,
-      "published": "2026-12-07T02:35:35Z",
-      "rights": "unspecified",
-      "anchors": [
-        14754.0,
-        7634.0,
-        14884.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2951925522": {
-      "key": "twitch-vod:2951925522",
-      "url": "https://www.twitch.tv/videos/2951925522",
-      "platform": "twitch-vod",
-      "title": "GTA 6 (Chapter 4 - Main Story) - Enshrouded this afternoon! - GAME AWARDS this Thursday! - !Emberville (Jan 7th for EeeAah!)",
-      "creator": "CohhCarnage",
-      "duration": 19544.0,
-      "views": 118097,
-      "published": "2026-12-07T12:34:33Z",
-      "rights": "unspecified",
-      "anchors": [
-        14176.0,
-        5886.0,
-        4719.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2952148071": {
-      "key": "twitch-vod:2952148071",
-      "url": "https://www.twitch.tv/videos/2952148071",
-      "platform": "twitch-vod",
-      "title": "🦐 GTA 6 - MORE STRIPPERS! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
-      "creator": "Shylily",
-      "duration": 22010.0,
-      "views": 180305,
-      "published": "2026-12-07T18:09:19Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2952385459": {
       "key": "twitch-vod:2952385459",
       "url": "https://www.twitch.tv/videos/2952385459",
@@ -1774,8 +1674,8 @@
       "rights": "unspecified",
       "anchors": [
         79445.0,
-        72416.0,
-        76204.0
+        76204.0,
+        72416.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1864,10 +1764,12 @@
       "title": "Christmas Stellar Blade Protag. CHAPTER THREE. First time playing a GTA game. (Grand Theft Auto 6 - Stream Eleven)",
       "creator": "andersonjph",
       "duration": 21445.0,
-      "views": 23712,
+      "views": 23880,
       "published": "2026-12-24T19:31:37Z",
       "rights": "unspecified",
-      "anchors": [],
+      "anchors": [
+        7240.0
+      ],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1877,17 +1779,13 @@
       "key": "twitch-vod:2968523638",
       "url": "https://www.twitch.tv/videos/2968523638",
       "platform": "twitch-vod",
-      "title": "JOYEUX NOEL!! GTA 6 EN COUPLE - ON FINIT AUJOURD'HUI?",
+      "title": "JOYEUX NOEL!! GTA 6 EN COUPLE - ON FINIT AUJOURD'HUI",
       "creator": "LauraXLuiz",
       "duration": 21786.0,
-      "views": 57494,
+      "views": 57561,
       "published": "2026-12-25T16:03:42Z",
       "rights": "unspecified",
-      "anchors": [
-        20588.0,
-        21040.0,
-        21554.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1961,6 +1859,62 @@
       "rights": "unspecified",
       "anchors": [
         3760.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2970348074": {
+      "key": "twitch-vod:2970348074",
+      "url": "https://www.twitch.tv/videos/2970348074",
+      "platform": "twitch-vod",
+      "title": "TODAY WE FINISH GTA 6",
+      "creator": "SnapsCube",
+      "duration": 26850.0,
+      "views": 21330,
+      "published": "2026-12-27T16:30:58Z",
+      "rights": "unspecified",
+      "anchors": [
+        25865.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2970424278": {
+      "key": "twitch-vod:2970424278",
+      "url": "https://www.twitch.tv/videos/2970424278",
+      "platform": "twitch-vod",
+      "title": "On the twelfth stream of GTA6, my true love gave to me, an ending to chapter three",
+      "creator": "andersonjph",
+      "duration": 26715.0,
+      "views": 23680,
+      "published": "2026-12-27T18:03:38Z",
+      "rights": "unspecified",
+      "anchors": [
+        16551.0,
+        26512.0,
+        24898.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2970861233": {
+      "key": "twitch-vod:2970861233",
+      "url": "https://www.twitch.tv/videos/2970861233",
+      "platform": "twitch-vod",
+      "title": "BABY I MISSED YOU SO BAD come back to me. | GTA6 | !sub !prime !discord !youtube",
+      "creator": "muvaellaivy",
+      "duration": 14057.0,
+      "views": 14662,
+      "published": "2026-12-28T02:48:57Z",
+      "rights": "unspecified",
+      "anchors": [
+        4651.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2119,16 +2073,6 @@
       },
       "theme": "discovery",
       "story": "The player explores nighttime convenience store locations, orders a rideshare across the map to Mariana County, climbs a radio tower, and activates a power switch in a control room.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2951665012",
-        "start": 14609.0,
-        "end": 14869.0
-      },
-      "theme": "mission",
-      "story": "Jason navigates the pool area, interacts with NPCs, dives into the pool, applies lotion to Sasha, and gets into a fist fight with Rodney.",
       "score": 92.0
     },
     {
@@ -2373,26 +2317,6 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2952148071",
-        "start": 13017.0,
-        "end": 13282.0
-      },
-      "theme": "mission",
-      "story": "Jason and Lucia arrive at the Sweetbay Inn motel searching for Benedict Halifax, checking multiple rooms and mistakenly interrupting guests before finally confronting Halifax in room 110 about missing property and credit cards.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2951925522",
-        "start": 4876.62,
-        "end": 5141.62
-      },
-      "theme": "mission",
-      "story": "Jason navigates the streets of Vice City on a motorcycle, travels across bridges to Starfish Island, breaks into private garages to check parked luxury cars, evades and fights suspicious security guards, and scopes out vehicles on a mission.",
-      "score": 90.0
-    },
-    {
-      "span": {
         "source": "twitch-vod:2969550783",
         "start": 3615.0,
         "end": 3875.0
@@ -2520,6 +2444,36 @@
       "theme": "driving",
       "story": "A chronological sequence of boat navigation, map checking, and phone interactions that leads into hilarious character interactions and spontaneous reactions.",
       "score": 88.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2970424278",
+        "start": 16406.0,
+        "end": 16726.0
+      },
+      "theme": "mission",
+      "story": "The player drives a car through the night streets while characters converse, followed by cutscenes and mission activities at a construction site involving Raul, Jason, and an excavator before reaching a game over screen.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2970348074",
+        "start": 25720.0,
+        "end": 25980.0
+      },
+      "theme": "chase",
+      "story": "Lucia drives a modified off-road vehicle and a motorcycle through North Mariana County, crashing into traffic, fleeing from police near the Mariana County Sheriff's Office, and navigating open roads while evading a wanted level.",
+      "score": 85.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2970861233",
+        "start": 4506.0,
+        "end": 4856.0
+      },
+      "theme": "mission",
+      "story": "Lucia and Jason navigate the nighttime streets of Vice City, handle phone calls from contacts, walk through neighborhoods, and converse with local residents while interacting with inventory and checking the map.",
+      "score": 85.0
     }
   ]
 }
