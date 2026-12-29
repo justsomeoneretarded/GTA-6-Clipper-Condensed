@@ -356,6 +356,43 @@
       ],
       "fingerprints": [],
       "date": "2026-12-26T14:13:39Z"
+    },
+    {
+      "id": "b71bee6173bdba7b68ef",
+      "ranges": [
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6025.0,
+          "end": 6065.0
+        },
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6075.0,
+          "end": 6115.0
+        },
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6120.0,
+          "end": 6165.0
+        },
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6180.0,
+          "end": 6230.0
+        },
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6250.0,
+          "end": 6295.0
+        },
+        {
+          "source": "twitch-vod:2968921338",
+          "start": 6315.0,
+          "end": 6365.0
+        }
+      ],
+      "fingerprints": [],
+      "date": "2026-12-29T05:50:36Z"
     }
   ],
   "rejected": [
@@ -468,6 +505,11 @@
       "id": "16165bd41c3b602c2dc5",
       "date": "2026-12-28T22:45:26Z",
       "reason": "The finished edit lacked verifiable GTA VI evidence. The video features GTA V modded roleplay gameplay instead of genuine Grand Theft Auto VI footage."
+    },
+    {
+      "id": "1c6c7550eae9500c2deb",
+      "date": "2026-12-29T05:34:41Z",
+      "reason": "The finished edit lacked verifiable GTA VI evidence. The clip features fan-made or modded content rather than verified Grand Theft Auto VI gameplay, making it ineligible under the scope requirements."
     }
   ]
 }
