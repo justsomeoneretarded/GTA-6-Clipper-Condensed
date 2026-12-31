@@ -393,34 +393,61 @@
       ],
       "fingerprints": [],
       "date": "2026-12-29T05:50:36Z"
+    },
+    {
+      "id": "8618eac59d5ba71e0f4e",
+      "ranges": [
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1618.0,
+          "end": 1650.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1650.0,
+          "end": 1698.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1698.0,
+          "end": 1720.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1720.0,
+          "end": 1758.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1772.0,
+          "end": 1798.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1798.0,
+          "end": 1830.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1830.0,
+          "end": 1850.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1850.0,
+          "end": 1878.0
+        },
+        {
+          "source": "twitch-vod:2971167715",
+          "start": 1878.0,
+          "end": 1952.0
+        }
+      ],
+      "fingerprints": [],
+      "date": "2026-12-31T03:43:46Z"
     }
   ],
   "rejected": [
-    {
-      "id": "6ab86ca781aeeda6529d",
-      "date": "2026-12-15T07:44:57Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage contains fan-made or modded content rather than official Grand Theft Auto VI gameplay, which does not meet the strict scope requirements."
-    },
-    {
-      "id": "dc95a2237a320446228e",
-      "date": "2026-12-15T07:51:57Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is generated from a heavily modified Grand Theft Auto V game rather than official Grand Theft Auto VI gameplay."
-    },
-    {
-      "id": "fc2008cf3a075d22c647",
-      "date": "2026-12-16T03:37:56Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The video contains modded GTA V gameplay presented as GTA VI rather than authentic source material."
-    },
-    {
-      "id": "7ab197894452b2de4217",
-      "date": "2026-12-16T22:51:12Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The edit contains GTA V modded roleplay footage instead of official Grand Theft Auto VI material."
-    },
-    {
-      "id": "de85debeaa3df8cb8a30",
-      "date": "2026-12-16T22:58:24Z",
-      "reason": "The finished edit lacked verifiable GTA VI evidence. The footage is from a modded GTAV roleplay session rather than authentic GTA VI gameplay, violating the core scope."
-    },
     {
       "id": "47d3416ac3181139715e",
       "date": "2026-12-18T00:03:00Z",
