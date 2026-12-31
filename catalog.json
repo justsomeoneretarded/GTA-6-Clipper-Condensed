@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T03:36:04Z",
+  "generated_at": "2026-12-31T18:53:21Z",
   "scanned": {
     "34c5c1c1c26b91b6fa28": "2026-12-21T23:42:27Z",
     "de5f0edb18120610aab0": "2026-12-21T23:42:27Z",
@@ -714,6 +714,48 @@
     "04342604edbf149930a1": "2026-12-30T23:01:14Z",
     "af4d57b3e9e7363b15c7": "2026-12-30T23:01:54Z",
     "9334f5a04a0bf2ca0886": "2026-12-30T23:02:41Z",
+    "93f2bd09169b38bd7939": "2026-12-31T13:19:10Z",
+    "e57c84d90bf3f6f41ce1": "2026-12-31T13:19:10Z",
+    "e84ec0dc1751090a5b2a": "2026-12-31T13:19:10Z",
+    "514535b6d798f2303cb9": "2026-12-31T13:19:36Z",
+    "ccb047850a504a048031": "2026-12-31T13:19:36Z",
+    "b1557c61dbc44f6c81a3": "2026-12-31T13:19:36Z",
+    "092f1c85a98b9ceb3a43": "2026-12-31T13:20:37Z",
+    "28ea3fd5d7a50da56ea4": "2026-12-31T13:21:03Z",
+    "7c0f1261ee2f5cd7d1fc": "2026-12-31T13:21:03Z",
+    "ac2a9822010438640aed": "2026-12-31T13:21:03Z",
+    "09b7de0e63f89630dfb4": "2026-12-31T13:21:34Z",
+    "0ba3ea6faae92a5bf0cd": "2026-12-31T13:21:34Z",
+    "a7c67c56652f07c79570": "2026-12-31T13:21:34Z",
+    "c848503b10bdd2631966": "2026-12-31T13:22:10Z",
+    "99e8387f068cfb50466d": "2026-12-31T13:22:41Z",
+    "b9d87b9d1be0069e5c27": "2026-12-31T13:22:41Z",
+    "3c334564e1c07753a9fd": "2026-12-31T13:22:41Z",
+    "e17a87738797907814ba": "2026-12-31T13:23:10Z",
+    "24c73eb356306688718c": "2026-12-31T13:23:10Z",
+    "22f4e8d55494424a6659": "2026-12-31T13:23:10Z",
+    "830901f3e9c5722c313d": "2026-12-31T13:24:17Z",
+    "b10c1b11c4932c48e4bf": "2026-12-31T13:25:02Z",
+    "e66f8c603f5458842ecb": "2026-12-31T13:25:02Z",
+    "ae71d4e3404ecbf17c3f": "2026-12-31T13:25:02Z",
+    "da8836062ee1a936c659": "2026-12-31T13:26:02Z",
+    "62c9cec16daaf77d546d": "2026-12-31T13:26:02Z",
+    "3615d6480309eeb0d44d": "2026-12-31T13:26:02Z",
+    "581d51ad54e0970d3ec6": "2026-12-31T13:27:10Z",
+    "699c434b4698ad94d97d": "2026-12-31T13:28:06Z",
+    "c2ff6c57e2c196af4099": "2026-12-31T13:28:06Z",
+    "262ef7bc4f3efb40ce8c": "2026-12-31T13:28:06Z",
+    "eb49619e47c7fc0e2900": "2026-12-31T13:28:38Z",
+    "f93de06d89bb29b1f484": "2026-12-31T13:28:38Z",
+    "32a3b94f8a6aa3bebc8c": "2026-12-31T13:28:38Z",
+    "7de50281e05b9284a09f": "2026-12-31T13:29:05Z",
+    "68cc027189f57dc7300e": "2026-12-31T13:29:40Z",
+    "bf1237925b6b284a4045": "2026-12-31T13:29:40Z",
+    "4c817e5cb7b91dfc5c50": "2026-12-31T13:29:40Z",
+    "d69eb69582c89ad7e01f": "2026-12-31T13:29:54Z",
+    "153ba811e42139f688d3": "2026-12-31T13:30:28Z",
+    "0f86e35941d5c58f7cc3": "2026-12-31T13:30:59Z",
+    "075f14a54bed478b371d": "2026-12-31T13:31:30Z",
     "73cf6d4b4e2b2290c7aa": "2026-12-22T01:54:42Z",
     "17c972660a42650b9eab": "2026-12-22T01:55:51Z",
     "58c7206bf0eeba5329af": "2026-12-22T01:56:46Z",
@@ -1017,45 +1059,25 @@
     "7cf085d1f04cc8debe78": "2026-12-31T03:31:28Z",
     "158e6da903be7c3fb250": "2026-12-31T03:33:20Z",
     "e9aa084390d40d222237": "2026-12-31T03:35:04Z",
-    "5fa3d9b894e8984f628d": "2026-12-31T03:36:04Z"
+    "5fa3d9b894e8984f628d": "2026-12-31T03:36:04Z",
+    "60291fd7351b03924d30": "2026-12-31T18:31:09Z",
+    "81d10b0ec107ac7e75fa": "2026-12-31T18:33:14Z",
+    "abc39ae18d08c0d93987": "2026-12-31T18:34:16Z",
+    "a61d1e70a27c857200e1": "2026-12-31T18:36:14Z",
+    "d5afdd6b22e1b809e737": "2026-12-31T18:38:16Z",
+    "7e79aec4b470c92088a7": "2026-12-31T18:40:11Z",
+    "11c9f4857d90b1f967f7": "2026-12-31T18:41:00Z",
+    "40df79cd063840370d60": "2026-12-31T18:42:50Z",
+    "96f1bb755dc40e54d178": "2026-12-31T18:43:47Z",
+    "2f9a77307bc5057a6eef": "2026-12-31T18:44:40Z",
+    "2a0de42fd7ae926aa11e": "2026-12-31T18:45:36Z",
+    "a0f74ee1e5a87742680f": "2026-12-31T18:46:36Z",
+    "eaca283a94c056e232fd": "2026-12-31T18:48:33Z",
+    "0445f01d2e7a55242108": "2026-12-31T18:50:29Z",
+    "70bb935e2fc10ce26867": "2026-12-31T18:52:26Z",
+    "3a8e93b2e008d67e6731": "2026-12-31T18:53:21Z"
   },
   "sources": {
-    "twitch-vod:2954627938": {
-      "key": "twitch-vod:2954627938",
-      "url": "https://www.twitch.tv/videos/2954627938",
-      "platform": "twitch-vod",
-      "title": "♡ Sneaky day off stream ♡ GTA 6 chapter 3 ♡ !newalerts !alertmenu !discord !wishlist !socials !communitysite !throne !newvlog ♡",
-      "creator": "Berticuss",
-      "duration": 25519.0,
-      "views": 74451,
-      "published": "2026-12-10T11:15:27Z",
-      "rights": "unspecified",
-      "anchors": [
-        10817.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2954647318": {
-      "key": "twitch-vod:2954647318",
-      "url": "https://www.twitch.tv/videos/2954647318",
-      "platform": "twitch-vod",
-      "title": "i love my bf+gf",
-      "creator": "fanfan",
-      "duration": 29920.0,
-      "views": 80381,
-      "published": "2026-12-10T12:00:52Z",
-      "rights": "unspecified",
-      "anchors": [
-        16101.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2955131284": {
       "key": "twitch-vod:2955131284",
       "url": "https://www.twitch.tv/videos/2955131284",
@@ -1903,6 +1925,42 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2973130443": {
+      "key": "twitch-vod:2973130443",
+      "url": "https://www.twitch.tv/videos/2973130443",
+      "platform": "twitch-vod",
+      "title": "💰 Se vienen los golpes gordos 🔫 || GTA VI",
+      "creator": "MenosTrece",
+      "duration": 18161.0,
+      "views": 47067,
+      "published": "2026-12-30T14:35:23Z",
+      "rights": "unspecified",
+      "anchors": [
+        13242.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2973543085": {
+      "key": "twitch-vod:2973543085",
+      "url": "https://www.twitch.tv/videos/2973543085",
+      "platform": "twitch-vod",
+      "title": "#AD | GTA 6 🌴 BACK IN VICE CITY — ONE LAST RIDE OF 2026 | Sponsored by Razer | !razer",
+      "creator": "Tminnzy",
+      "duration": 17360.0,
+      "views": 111577,
+      "published": "2026-12-30T23:01:29Z",
+      "rights": "unspecified",
+      "anchors": [
+        6020.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [],
@@ -2067,6 +2125,16 @@
       "theme": "chase",
       "story": "An extended sequence showing Lucia and Jason fleeing police in a speedboat through city canals and open water, shooting down helicopters, managing weapons, and eventually hiding on a garbage barge.",
       "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2973543085",
+        "start": 14060.2,
+        "end": 14340.2
+      },
+      "theme": "chase",
+      "story": "Lucia navigates a tense shootout with police in a dark, rainy alleyway, using police vehicle trunks to swap weapons and armor while evading a high-level wanted stars pursuit.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2330,23 +2398,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2954627938",
-        "start": 10672.0,
-        "end": 10972.0
+        "source": "twitch-vod:2973130443",
+        "start": 13097.0,
+        "end": 13357.0
       },
-      "theme": "mission",
-      "story": "Lucia and Jason search the motel rooms for Benedict Halifax to retrieve a stolen statue, questioning various occupants.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2954647318",
-        "start": 15956.0,
-        "end": 16281.0
-      },
-      "theme": "mission",
-      "story": "The characters explore the club, infiltrate the backstage area, interact with the staff, and proceed to rob the safe before being caught by bikers.",
-      "score": 90.0
+      "theme": "driving",
+      "story": "The player begins driving a sports car through the streets of Vice City, navigates through parking garages, exits the vehicle, engages in a street fight, retrieves a motorcycle, and attempts a rooftop stunt jump.",
+      "score": 88.0
     },
     {
       "span": {
