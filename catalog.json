@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T20:49:58Z",
+  "generated_at": "2027-01-02T02:11:00Z",
   "scanned": {
-    "f961674015ff369e51a4": "2026-12-22T22:13:51Z",
-    "7b56869146cedc29f3d4": "2026-12-22T22:13:51Z",
-    "4955594cc61cd3045520": "2026-12-22T22:13:51Z",
-    "f7218cddba4d717f866b": "2026-12-22T22:14:19Z",
-    "1c5d1d89cbd28ea07f23": "2026-12-22T22:14:19Z",
-    "4f930b6fff3b4da502ed": "2026-12-22T22:14:19Z",
-    "ae389840618ecda56a5b": "2026-12-22T22:14:42Z",
-    "2f391ca8875c81ce3170": "2026-12-22T22:15:09Z",
-    "7187066fc3347cca103f": "2026-12-22T22:15:09Z",
-    "5109ae7e24d8fa32b9b7": "2026-12-22T22:15:09Z",
-    "328678a138a83755d687": "2026-12-22T22:15:33Z",
-    "2ce7ec4b4ee42fc2fe1d": "2026-12-22T22:15:33Z",
-    "4f4b43540e451f67148a": "2026-12-22T22:15:33Z",
-    "073d63756b90c94e1e5c": "2026-12-22T22:15:59Z",
-    "2dd3b6a1b36696fcb335": "2026-12-22T22:16:22Z",
-    "5e131b5cc8bc7be5ae50": "2026-12-22T22:16:22Z",
-    "b8af9fcd8bd18c6f0751": "2026-12-22T22:16:22Z",
-    "4de27365c37993bc6780": "2026-12-22T22:16:42Z",
-    "1e3d3c1e5fe6d4773236": "2026-12-22T22:16:42Z",
-    "225cebef7fa067f7845c": "2026-12-22T22:16:42Z",
-    "74705a6b1e3613d378af": "2026-12-22T22:17:03Z",
-    "d5a17681123a0c578b0e": "2026-12-22T22:17:23Z",
-    "b015bc213162cf0b612c": "2026-12-22T22:17:23Z",
-    "94ffe3fe59986a8177fe": "2026-12-22T22:17:23Z",
-    "2208e73b1986f17ee96b": "2026-12-22T22:17:35Z",
-    "5c9afa0f485734aef279": "2026-12-22T22:17:35Z",
-    "d14fdf94e86be07f1a28": "2026-12-22T22:17:35Z",
-    "c5cef5403469be23c46b": "2026-12-22T22:18:01Z",
-    "a05ae2901486d45dad6b": "2026-12-22T22:18:16Z",
-    "6f8c8f4ece5c3492ef27": "2026-12-22T22:18:16Z",
-    "bc45525efdc8d97a443b": "2026-12-22T22:18:16Z",
-    "3f38e195ec18f826b727": "2026-12-22T22:18:43Z",
-    "7ce98c6fafaf72be6cba": "2026-12-22T22:18:43Z",
-    "37063babae8a844dfb10": "2026-12-22T22:18:43Z",
-    "3463202ec99bb6725462": "2026-12-22T22:19:05Z",
-    "0372ff4aa4d66ed6312c": "2026-12-22T22:19:32Z",
-    "8f1daeb0e61947cfbc6e": "2026-12-22T22:19:32Z",
-    "1669b50473f975daaead": "2026-12-22T22:19:32Z",
-    "fb0ffea9339391ab5a6b": "2026-12-22T22:19:36Z",
-    "9626d1d1b2d9811b6bdc": "2026-12-22T22:20:18Z",
-    "266f798c69d2cc356d74": "2026-12-22T22:20:46Z",
-    "39d25507a150524579ca": "2026-12-22T22:21:27Z",
     "847a8b4b6239fc5e5777": "2026-12-23T12:31:13Z",
     "d0a36710f18b942c7b74": "2026-12-23T12:31:13Z",
     "f798a0dadbb9db3670ac": "2026-12-23T12:31:13Z",
@@ -758,6 +716,42 @@
     "3548c2eb78d4df8d46ae": "2027-01-01T14:13:39Z",
     "218b78f6a030fe0ab93b": "2027-01-01T14:14:07Z",
     "3a8c9297cabd63d03d0e": "2027-01-01T14:15:05Z",
+    "d4c0d26b7885a9d36a7f": "2027-01-01T22:50:31Z",
+    "001ea796a7a5c629b2da": "2027-01-01T22:50:31Z",
+    "9c96b5b4e70a798706c2": "2027-01-01T22:50:31Z",
+    "42787c4830d17303e759": "2027-01-01T22:50:52Z",
+    "725240a92493d6bfab32": "2027-01-01T22:50:52Z",
+    "fc5544ca73df47a33151": "2027-01-01T22:50:52Z",
+    "9470421ed11f9125ae51": "2027-01-01T22:51:33Z",
+    "52db9e04a7bd6ae059a7": "2027-01-01T22:52:01Z",
+    "da85fc10ca87e62c013c": "2027-01-01T22:52:01Z",
+    "5037a2c8b80c6859385c": "2027-01-01T22:52:01Z",
+    "5859db9dc625b6135b6d": "2027-01-01T22:52:30Z",
+    "b72757603ea6996db853": "2027-01-01T22:52:30Z",
+    "814d395e22d6ac3e384e": "2027-01-01T22:52:30Z",
+    "231b43cc66684f167e9a": "2027-01-01T22:52:49Z",
+    "c3c4518bcf688aa7726b": "2027-01-01T22:53:12Z",
+    "7e95b38d24724b1de9e4": "2027-01-01T22:53:12Z",
+    "93567c7f5c95875bc4a7": "2027-01-01T22:53:12Z",
+    "5539125e7711e0b76100": "2027-01-01T22:53:36Z",
+    "55bacb9f9be68785143f": "2027-01-01T22:53:36Z",
+    "7d03074673c708997c2e": "2027-01-01T22:53:36Z",
+    "7817054fe7e0d3d44875": "2027-01-01T22:54:15Z",
+    "723b2057730ece5770fd": "2027-01-01T22:54:35Z",
+    "38c65b94da90116df201": "2027-01-01T22:54:35Z",
+    "eec5ba8bed306363c229": "2027-01-01T22:54:35Z",
+    "16a622a13cf8fdf6f432": "2027-01-01T22:54:58Z",
+    "31ce03b7cbceab217c3e": "2027-01-01T22:54:58Z",
+    "b4fe3e39f58acb949bde": "2027-01-01T22:54:58Z",
+    "f8c3ed762301c01036f6": "2027-01-01T22:55:22Z",
+    "0fb1844cc169a27785ad": "2027-01-01T22:55:52Z",
+    "ebea8d2cdaf677f9f928": "2027-01-01T22:56:36Z",
+    "2a19f75a1a44c03f2945": "2027-01-01T22:57:18Z",
+    "1c998f510fc71b85d486": "2027-01-01T22:57:41Z",
+    "31a73b3a0bd52313bc1b": "2027-01-01T22:58:07Z",
+    "d161f28f3cb40c3e5ca9": "2027-01-01T22:58:32Z",
+    "08593858f228e75f7fe9": "2027-01-01T22:58:57Z",
+    "d228fd2fb09ddc8bed20": "2027-01-01T22:59:42Z",
     "aed5cb308077b89930c1": "2026-12-23T01:48:07Z",
     "2e73f3f365040059b12f": "2026-12-23T01:49:11Z",
     "a7367119645ab689cc18": "2026-12-23T01:50:25Z",
@@ -1077,7 +1071,23 @@
     "239767ea3dabb89d575f": "2027-01-01T20:46:04Z",
     "8bb79268621c6420c60b": "2027-01-01T20:47:10Z",
     "a5bbb5faf8062c265cb1": "2027-01-01T20:49:08Z",
-    "40e9cecf821aa9a38813": "2027-01-01T20:49:58Z"
+    "40e9cecf821aa9a38813": "2027-01-01T20:49:58Z",
+    "bd2ca1101e9630077051": "2027-01-02T01:44:57Z",
+    "2c6098be3cf356b94e4d": "2027-01-02T01:46:22Z",
+    "32ee5cb321b484da7ce8": "2027-01-02T01:47:39Z",
+    "1f212fb5508ffad42a52": "2027-01-02T01:49:50Z",
+    "b88440af1e8fda60f0db": "2027-01-02T01:51:13Z",
+    "10110b9a44c8e975909c": "2027-01-02T01:53:30Z",
+    "ff8ad3117d7f97e1d31a": "2027-01-02T01:54:42Z",
+    "754126cd032b85e7fadf": "2027-01-02T01:55:55Z",
+    "37e4a9bc7ac2ba085c01": "2027-01-02T01:57:12Z",
+    "8f1f975b188bec950859": "2027-01-02T01:59:53Z",
+    "eba8f59eb24a5950558d": "2027-01-02T02:01:05Z",
+    "5eea724593bef32f5df4": "2027-01-02T02:04:36Z",
+    "7c814e6859d1fba6b03b": "2027-01-02T02:07:05Z",
+    "df328c0486b9258963c8": "2027-01-02T02:08:36Z",
+    "601de8ba793a79b1264e": "2027-01-02T02:09:48Z",
+    "f4c123f69adbf97466e3": "2027-01-02T02:11:00Z"
   },
   "sources": {
     "twitch-vod:2956248537": {
@@ -1421,25 +1431,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2965961011": {
-      "key": "twitch-vod:2965961011",
-      "url": "https://www.twitch.tv/videos/2965961011",
-      "platform": "twitch-vod",
-      "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
-      "creator": "IlloJuan",
-      "duration": 29820.0,
-      "views": 732206,
-      "published": "2026-12-22T17:09:01Z",
-      "rights": "unspecified",
-      "anchors": [
-        18347.0,
-        19567.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2966387840": {
       "key": "twitch-vod:2966387840",
       "url": "https://www.twitch.tv/videos/2966387840",
@@ -1473,22 +1464,6 @@
       "anchors": [
         5499.0
       ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2966581902": {
-      "key": "twitch-vod:2966581902",
-      "url": "https://www.twitch.tv/videos/2966581902",
-      "platform": "twitch-vod",
-      "title": "🦩On cherche les flamants roses 🦩 ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
-      "creator": "Sackzi",
-      "duration": 39115.0,
-      "views": 32623,
-      "published": "2026-12-23T07:27:59Z",
-      "rights": "unspecified",
-      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1754,7 +1729,7 @@
       "title": "Solving GTA 6 Mysteries - Dodo Rising Orca, Chimp, The Unknown Stuntman, Unique Pets",
       "creator": "DarkViperAU",
       "duration": 14375.0,
-      "views": 20537,
+      "views": 20546,
       "published": "2026-12-28T22:36:43Z",
       "rights": "unspecified",
       "anchors": [],
@@ -1951,11 +1926,48 @@
       "title": "🍀ROBBING EVERY BIG BANK IN A ROW! 🍀",
       "creator": "LuckyChamu",
       "duration": 25960.0,
-      "views": 38255,
+      "views": 38409,
       "published": "2027-01-01T01:20:56Z",
       "rights": "unspecified",
       "anchors": [
         2357.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2974574067": {
+      "key": "twitch-vod:2974574067",
+      "url": "https://www.twitch.tv/videos/2974574067",
+      "platform": "twitch-vod",
+      "title": "HAPPY NEW YEARS EVE BABY! UNBLOCK ME!  | GTA6 | !sub !prime !discord !youtube",
+      "creator": "muvaellaivy",
+      "duration": 21395.0,
+      "views": 21903,
+      "published": "2027-01-01T02:06:15Z",
+      "rights": "unspecified",
+      "anchors": [
+        14222.0,
+        4188.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2974810696": {
+      "key": "twitch-vod:2974810696",
+      "url": "https://www.twitch.tv/videos/2974810696",
+      "platform": "twitch-vod",
+      "title": "⭐️#1 ROBBING POV IN GTA 6⭐️LEONIDA'S STEALTHIEST⭐️!geo !monster !ace !whatnot !socials",
+      "creator": "Zyro",
+      "duration": 20439.0,
+      "views": 14578,
+      "published": "2027-01-01T10:19:10Z",
+      "rights": "unspecified",
+      "anchors": [
+        19575.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2408,6 +2420,26 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2974574067",
+        "start": 14103.667,
+        "end": 14367.0
+      },
+      "theme": "mission",
+      "story": "Lucia attempts to shut down the drill in an industrial zone, operating valves and climbing towers while chaos erupts around her and Tyler.",
+      "score": 88.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2974810696",
+        "start": 19430.0,
+        "end": 19690.0
+      },
+      "theme": "driving",
+      "story": "The streamer attempts to transport a wrecked sports car across Leonida, leading to chaotic traffic interactions, crashes, and eventually getting wasted after climbing on a stranger's truck.",
+      "score": 88.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2973130443",
         "start": 13097.0,
         "end": 13357.0
@@ -2494,26 +2526,6 @@
       },
       "theme": "mission",
       "story": "Jason and Rosebud infiltrate the Vice City Oceanarium at night to locate a prison cell, sneaking past security, knocking out guards, and exploring the animal enclosures while exchanging eccentric dialogue.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2966581902",
-        "start": 28166.0,
-        "end": 28435.0
-      },
-      "theme": "discovery",
-      "story": "Jason and Lucia explore locations, navigate the map, ride motorcycles through traffic, and experience accidents on the highway.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2965961011",
-        "start": 24402.0,
-        "end": 24662.0
-      },
-      "theme": "mission",
-      "story": "The characters plan a mission in the bank lobby, walk outside, drive a van to a residential area, sneak around a house, and find a target.",
       "score": 88.0
     }
   ]
