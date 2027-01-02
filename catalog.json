@@ -1,28 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-02T02:11:00Z",
+  "generated_at": "2027-01-02T16:13:52Z",
   "scanned": {
-    "847a8b4b6239fc5e5777": "2026-12-23T12:31:13Z",
-    "d0a36710f18b942c7b74": "2026-12-23T12:31:13Z",
-    "f798a0dadbb9db3670ac": "2026-12-23T12:31:13Z",
-    "0d2c14969aad997fc64f": "2026-12-23T12:32:26Z",
-    "38b5cb7b7cdc50e2ed46": "2026-12-23T12:32:41Z",
-    "e281735836f68824a18a": "2026-12-23T12:32:56Z",
-    "e0f1ba7d1a2dc569be53": "2026-12-23T12:34:19Z",
-    "b5645120941c5c85a4fe": "2026-12-23T12:34:26Z",
-    "013d2a892cd50b7bca28": "2026-12-23T12:34:52Z",
-    "6ff3cddb7fb331e654ae": "2026-12-23T12:34:59Z",
-    "db911310093adfc7daa1": "2026-12-23T12:35:13Z",
-    "c42bf10cd7f0fcebdfd7": "2026-12-23T12:35:23Z",
-    "66c32ec7b9b339a5833f": "2026-12-23T12:35:43Z",
-    "966d8e271ef905fa3147": "2026-12-23T12:36:30Z",
-    "7abd6bf5d0f811916a4c": "2026-12-23T12:36:43Z",
-    "4e94f766a3c561666390": "2026-12-23T12:37:09Z",
-    "3528295d3668a19dbc4f": "2026-12-23T12:37:27Z",
-    "d00680ed73ca27740e08": "2026-12-23T12:37:41Z",
-    "f2aeb56136d2b49f6b09": "2026-12-23T12:37:59Z",
-    "30ef76256f04ebd84b98": "2026-12-23T12:38:16Z",
-    "8ee28230a8101591b94b": "2026-12-23T12:38:58Z",
     "b931ee23152bcacc85b4": "2026-12-23T22:01:06Z",
     "6b6484f462a54af5a628": "2026-12-23T22:01:06Z",
     "52ca2e666f8b3c7c0d1b": "2026-12-23T22:01:06Z",
@@ -752,28 +731,49 @@
     "d161f28f3cb40c3e5ca9": "2027-01-01T22:58:32Z",
     "08593858f228e75f7fe9": "2027-01-01T22:58:57Z",
     "d228fd2fb09ddc8bed20": "2027-01-01T22:59:42Z",
-    "aed5cb308077b89930c1": "2026-12-23T01:48:07Z",
-    "2e73f3f365040059b12f": "2026-12-23T01:49:11Z",
-    "a7367119645ab689cc18": "2026-12-23T01:50:25Z",
-    "6655512519499cc7273c": "2026-12-23T01:52:34Z",
-    "a29f13222074f35fbd80": "2026-12-23T01:54:41Z",
-    "90b4c2f6d541ae4bd9c0": "2026-12-23T01:56:36Z",
-    "075f6ca6d55f487cfe7c": "2026-12-23T01:57:20Z",
-    "2989d9a255667d81cd9c": "2026-12-23T01:59:42Z",
-    "ec83c64e452ec3379e27": "2026-12-23T02:00:40Z",
-    "5ed79250b7309119dac8": "2026-12-23T02:01:38Z",
-    "a54f12538a411a32a2a1": "2026-12-23T02:02:41Z",
-    "ae2026ec6d892ad0e9c4": "2026-12-23T02:04:38Z",
-    "469480f08dbd4f78c65a": "2026-12-23T02:05:38Z",
-    "fd00dd7859682273c40b": "2026-12-23T02:06:38Z",
-    "476d80d4037f2c5b1956": "2026-12-23T02:07:35Z",
-    "5e465fa2cf7e21b43be1": "2026-12-23T02:09:33Z",
-    "79ee58e6a31cdb18eabd": "2026-12-23T15:45:00Z",
-    "d3ed5566a30304ad8726": "2026-12-23T15:46:14Z",
-    "30c00f61fa3364e4c7fe": "2026-12-23T15:47:20Z",
-    "3112979ed7997440345a": "2026-12-23T15:48:27Z",
-    "e60679657d5b5cc3fdbe": "2026-12-23T15:49:39Z",
-    "589a9a4f5526000d8d83": "2026-12-23T15:51:55Z",
+    "ee155b56997f22f098a8": "2027-01-02T12:27:49Z",
+    "1ff94dec3a39fb34607c": "2027-01-02T12:27:49Z",
+    "670e1cc14f3073181173": "2027-01-02T12:27:49Z",
+    "422570714ef405332987": "2027-01-02T12:28:12Z",
+    "01dd7bb7bf0e57810bb5": "2027-01-02T12:28:12Z",
+    "fa8638e7d752c91bd955": "2027-01-02T12:28:12Z",
+    "bc91ddda082acfe1962b": "2027-01-02T12:28:58Z",
+    "c09b658a3d3f60ce854c": "2027-01-02T12:29:16Z",
+    "dc75fc2da87b955009c2": "2027-01-02T12:29:16Z",
+    "ab5912d70ca55a5fb511": "2027-01-02T12:29:16Z",
+    "ad95df7ca1b79041e544": "2027-01-02T12:29:46Z",
+    "cf0d52f40b3cc094d7e1": "2027-01-02T12:29:46Z",
+    "5ce492a5542f08d4e8ca": "2027-01-02T12:29:46Z",
+    "273e87e7b4c6efa45347": "2027-01-02T12:30:14Z",
+    "e0e2c75ab8ffa18a62c4": "2027-01-02T12:30:36Z",
+    "d6b5e454862cc302f575": "2027-01-02T12:30:36Z",
+    "2e96c1d3317e682f7a1f": "2027-01-02T12:30:36Z",
+    "a976fcae40b35c40cbb4": "2027-01-02T12:31:14Z",
+    "3e2ebbaaf0cefbbc3be1": "2027-01-02T12:31:14Z",
+    "ea0d855b39c820ca685c": "2027-01-02T12:31:14Z",
+    "0efe80f19d14373b5a3d": "2027-01-02T12:31:45Z",
+    "527bd3b06a503c923b61": "2027-01-02T12:32:14Z",
+    "81a0a7717c893893fd2a": "2027-01-02T12:32:14Z",
+    "e78b9984cd8916475799": "2027-01-02T12:32:14Z",
+    "6c08242bab2053f4bf54": "2027-01-02T12:32:41Z",
+    "ac99666e237ab1be738e": "2027-01-02T12:32:41Z",
+    "4b654b9018d488160705": "2027-01-02T12:32:41Z",
+    "981ce9775cc6e33144dd": "2027-01-02T12:33:06Z",
+    "fb0b125c86c5495af377": "2027-01-02T12:33:27Z",
+    "9a702ebc05c464cdfa4c": "2027-01-02T12:33:27Z",
+    "279ec469d2ee63592738": "2027-01-02T12:33:27Z",
+    "6b7d90109875e89deafe": "2027-01-02T12:33:47Z",
+    "08a725c29d1fab507fd8": "2027-01-02T12:33:47Z",
+    "08a313cc38bc7703c88e": "2027-01-02T12:33:47Z",
+    "0535902fe12b877bc588": "2027-01-02T12:34:16Z",
+    "bf2bc34c87c568c98091": "2027-01-02T12:34:53Z",
+    "d4ed8aa80f4a2fb6bf74": "2027-01-02T12:34:53Z",
+    "4ad2a09691b754184da7": "2027-01-02T12:34:53Z",
+    "3e37a393dfc0010f482b": "2027-01-02T12:35:07Z",
+    "df8915e9b8555581ca4c": "2027-01-02T12:35:07Z",
+    "178aeb757e3c351c1c06": "2027-01-02T12:35:34Z",
+    "79456a33a99de1ba5b92": "2027-01-02T12:36:00Z",
+    "fbd59415403e6ba254b2": "2027-01-02T12:36:43Z",
     "e28aec3fefa38b8a3124": "2026-12-23T15:54:33Z",
     "76a25d1e8274af89dea4": "2026-12-23T15:55:46Z",
     "8cb5d99d03a4166a62e4": "2026-12-23T15:56:59Z",
@@ -1087,28 +1087,25 @@
     "7c814e6859d1fba6b03b": "2027-01-02T02:07:05Z",
     "df328c0486b9258963c8": "2027-01-02T02:08:36Z",
     "601de8ba793a79b1264e": "2027-01-02T02:09:48Z",
-    "f4c123f69adbf97466e3": "2027-01-02T02:11:00Z"
+    "f4c123f69adbf97466e3": "2027-01-02T02:11:00Z",
+    "61508f19a1e27c442ebd": "2027-01-02T15:54:37Z",
+    "35b693cfc26db0f020bc": "2027-01-02T15:55:14Z",
+    "e7783ed9f082106dbcf2": "2027-01-02T15:56:26Z",
+    "184c096264cc7cc28e40": "2027-01-02T15:57:38Z",
+    "3d78927013d2f7a34343": "2027-01-02T15:58:41Z",
+    "bbe152bd1d5eb79cc5f0": "2027-01-02T15:59:41Z",
+    "b7c466479fa03dc7478c": "2027-01-02T16:00:45Z",
+    "3f611309d15e5d257c4d": "2027-01-02T16:01:48Z",
+    "40aae111a359571d4760": "2027-01-02T16:03:44Z",
+    "f16b2fa6e2785d6ad294": "2027-01-02T16:04:24Z",
+    "2f8db16a99b682397956": "2027-01-02T16:06:24Z",
+    "388a51023043f9dc9fd6": "2027-01-02T16:08:34Z",
+    "2bbcc40c4b94d8ff93eb": "2027-01-02T16:10:21Z",
+    "7fbe0392ae060690ef7c": "2027-01-02T16:12:23Z",
+    "1f5e1c3de24ade303a9e": "2027-01-02T16:12:55Z",
+    "2c44bc0a3271607efc2c": "2027-01-02T16:13:52Z"
   },
   "sources": {
-    "twitch-vod:2956248537": {
-      "key": "twitch-vod:2956248537",
-      "url": "https://www.twitch.tv/videos/2956248537",
-      "platform": "twitch-vod",
-      "title": "CATCHING UP ON GAME AWARDS | DAY 7 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
-      "creator": "AdrianaChechik_",
-      "duration": 13140.0,
-      "views": 60773,
-      "published": "2026-12-12T02:39:12Z",
-      "rights": "unspecified",
-      "anchors": [
-        12558.0,
-        12888.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2956765594": {
       "key": "twitch-vod:2956765594",
       "url": "https://www.twitch.tv/videos/2956765594",
@@ -1527,22 +1524,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-vod:2967685083": {
-      "key": "twitch-vod:2967685083",
-      "url": "https://www.twitch.tv/videos/2967685083",
-      "platform": "twitch-vod",
-      "title": "🌴 Vuelven las palmeras y los tiritos 🌴 || GTA VI",
-      "creator": "MenosTrece",
-      "duration": 17637.0,
-      "views": 50081,
-      "published": "2026-12-24T14:10:56Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-vod:2967720350": {
       "key": "twitch-vod:2967720350",
       "url": "https://www.twitch.tv/videos/2967720350",
@@ -1557,22 +1538,6 @@
         3746.0,
         9560.0
       ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2967895452": {
-      "key": "twitch-vod:2967895452",
-      "url": "https://www.twitch.tv/videos/2967895452",
-      "platform": "twitch-vod",
-      "title": "Christmas Stellar Blade Protag. CHAPTER THREE. First time playing a GTA game. (Grand Theft Auto 6 - Stream Eleven)",
-      "creator": "andersonjph",
-      "duration": 21445.0,
-      "views": 23982,
-      "published": "2026-12-24T19:31:37Z",
-      "rights": "unspecified",
-      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1872,12 +1837,10 @@
       "title": "💰 Se vienen los golpes gordos 🔫 || GTA VI",
       "creator": "MenosTrece",
       "duration": 18161.0,
-      "views": 47067,
+      "views": 47650,
       "published": "2026-12-30T14:35:23Z",
       "rights": "unspecified",
-      "anchors": [
-        13242.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1968,6 +1931,60 @@
       "rights": "unspecified",
       "anchors": [
         19575.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2975246899": {
+      "key": "twitch-vod:2975246899",
+      "url": "https://www.twitch.tv/videos/2975246899",
+      "platform": "twitch-vod",
+      "title": "SILLY GIRL PLAYS GTA6 (CHAPTER 3)",
+      "creator": "ohkatiemarie",
+      "duration": 26192.0,
+      "views": 18228,
+      "published": "2027-01-01T21:16:22Z",
+      "rights": "unspecified",
+      "anchors": [
+        6963.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2975285812": {
+      "key": "twitch-vod:2975285812",
+      "url": "https://www.twitch.tv/videos/2975285812",
+      "platform": "twitch-vod",
+      "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
+      "creator": "DarkViperAU",
+      "duration": 15324.0,
+      "views": 24678,
+      "published": "2027-01-01T22:02:51Z",
+      "rights": "unspecified",
+      "anchors": [
+        12086.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2975416018": {
+      "key": "twitch-vod:2975416018",
+      "url": "https://www.twitch.tv/videos/2975416018",
+      "platform": "twitch-vod",
+      "title": "🎊 Happy New Year! 🥂 Gaming with Friends is a great start to 2027 🥳 GTA VI later!",
+      "creator": "TeaWithMandy",
+      "duration": 27728.0,
+      "views": 16788,
+      "published": "2027-01-02T00:43:15Z",
+      "rights": "unspecified",
+      "anchors": [
+        25424.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2137,6 +2154,36 @@
       "theme": "chase",
       "story": "An extended sequence showing Lucia and Jason fleeing police in a speedboat through city canals and open water, shooting down helicopters, managing weapons, and eventually hiding on a garbage barge.",
       "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2975285812",
+        "start": 11941.0,
+        "end": 12351.0
+      },
+      "theme": "mission",
+      "story": "A chronological playthrough excerpt showing safehouse exploration, cutscenes, helicopter scouting, and mission dialogue in GTA VI.",
+      "score": 90.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2975246899",
+        "start": 6818.0,
+        "end": 7138.0
+      },
+      "theme": "mission",
+      "story": "Jason navigates the mansion pool area, applies lotion to characters, and gets involved in a chaotic confrontation with Rodney.",
+      "score": 90.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2975285812",
+        "start": 12370.32,
+        "end": 12635.32
+      },
+      "theme": "mission",
+      "story": "Helicopter reconnaissance over Vice City docks leading to the discovery of cocaine shipments and tactical dialogue between crew members.",
+      "score": 90.0
     },
     {
       "span": {
@@ -2410,13 +2457,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2956248537",
-        "start": 12413.0,
-        "end": 12678.0
+        "source": "twitch-vod:2975416018",
+        "start": 25279.0,
+        "end": 25579.0
       },
-      "theme": "mission",
-      "story": "Lucia transports a caged chimp named Clive on a forklift to a dock meeting spot with Jeremy, leading to an amusing rescue interaction and a chaotic escape.",
-      "score": 90.0
+      "theme": "discovery",
+      "story": "The streamer explores the zoo with Lucia and Jason, reacting to hilarious voiced NPC bird dialogue, testing out weapons and items, and experimenting with the in-game photo mode on a cockatoo.",
+      "score": 88.0
     },
     {
       "span": {
@@ -2496,36 +2543,6 @@
       },
       "theme": "driving",
       "story": "Jason and Lucia experiment with pushing each other in a shopping cart along the roads of Leonida, leading to multiple comedic wipeouts and funny streamer commentary.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2966702715",
-        "start": 91917.0,
-        "end": 92182.0
-      },
-      "theme": "mission",
-      "story": "Lucia reviews phone messages about jobs and vehicle status, rides a motorcycle through the countryside of Port Gellhorn while managing in-game menus, visits a motel gym to complete a workout minigame on a bench press and kettlebells, then switches to a quad bike to meet Dunk at a trailer for a painkiller mission.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2967685083",
-        "start": 3327.0,
-        "end": 3587.0
-      },
-      "theme": "mission",
-      "story": "The characters arrive at the Megamundo party, navigate the corporate event, and interact with executives before ascending to a meeting.",
-      "score": 88.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2967895452",
-        "start": 6181.0,
-        "end": 6501.0
-      },
-      "theme": "mission",
-      "story": "Jason and Rosebud infiltrate the Vice City Oceanarium at night to locate a prison cell, sneaking past security, knocking out guards, and exploring the animal enclosures while exchanging eccentric dialogue.",
       "score": 88.0
     }
   ]
